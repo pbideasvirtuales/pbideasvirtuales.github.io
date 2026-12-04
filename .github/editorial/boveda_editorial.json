@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-03",
-  "last_blog": "christmas_radio_blog",
-  "last_run_at": "2026-12-03T12:49:12.707707-03:00",
-  "remaining_count": 40,
+  "last_published": "2026-12-04",
+  "last_blog": "electric_blog",
+  "last_run_at": "2026-12-04T18:27:24.871166-03:00",
+  "remaining_count": 37,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -626,6 +626,33 @@
       "published_at": "2026-12-03T12:49:12.707707-03:00",
       "url": "https://pbideasvirtuales.github.io/christmas_radio_blog/broke-pipe-organ-1818-austria-how-guitar-chords-created-silent-night.html",
       "remaining_after": 40
+    },
+    {
+      "slug": "premix-concrete-bags-vs-site-mix-1-2-3-yield-cost-calculation",
+      "title": "60-lb & 80-lb Premix Concrete Bags vs. Site-Mix 1:2:3: Yield, Cost & Batching Math",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T18:27:24.871166-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/premix-concrete-bags-vs-site-mix-1-2-3-yield-cost-calculation.html",
+      "remaining_after": 37
+    },
+    {
+      "slug": "overland-rv-spare-parts-field-repair-kit-fuses-sharkbite-pex-survival",
+      "title": "The Overland RV Spare Parts Kit: 12 Essentials That Prevent Stranded Desert Breakdowns",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T18:27:24.871166-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/overland-rv-spare-parts-field-repair-kit-fuses-sharkbite-pex-survival.html",
+      "remaining_after": 37
+    },
+    {
+      "slug": "troubleshooting-tripping-rcd-gfci-breakers-isolation-testing-leakage",
+      "title": "Troubleshooting Tripping RCD / GFCI Breakers: Half-Split Isolation & Neutral-Ground Faults",
+      "blog": "electric_blog",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T18:27:24.871166-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/troubleshooting-tripping-rcd-gfci-breakers-isolation-testing-leakage.html",
+      "remaining_after": 37
     }
   ],
   "queue": [
@@ -762,18 +789,6 @@
       "body_html": "\n        <p>Pon a tres o cuatro mexicanos juntos en una estación del tren en Tokio, en una plaza lluviosa de Madrid o en las gradas calientes de un Mundial de Futbol. No hace falta director de orquesta ni ensayo previo: basta que alguien lance el primer suspiro —<em>\"¡Ay, ay, ay, ay!\"</em>— para que diez mil gargantas desconocidas estallen al unísono en el himno emocional más contagioso de América Latina: <strong>\"¡Canta y no llores!\"</strong></p>\n\n        <h2>1. Una Declaración de Amor en Xochimilco (1882)</h2>\n        <p>Su autor no fue un artista famoso de teatro elegante, sino un humilde profesor rural oriundo de Tulyehualco, Xochimilco: <strong>Quirino Mendoza y Cortés</strong>. En <strong>1882</strong>, el joven maestro conoció a una muchacha originaria de la Sierra de Puebla llamada Catalina Martínez, dueña de una sonrisa inolvidable marcada por un pequeño lunar junto al labio.</p>\n        <p>Enamorado hasta los huesos, don Quirino entrelazó antiguas coplas populares andaluzas (\"De la Sierra Morena, Cielito Lindo, vienen bajando...\") con el compás alegre del huapango huasteco, conquistando el corazón de Catalina con quien vivió felizmente casado más de seis décadas!</p>\n\n        <h2>2. Filosofía Mexicana en Tres Palabras: \"Canta y No Llores\"</h2>\n        <p>A diferencia de himnos solemnes de guerra, <em>Cielito Lindo</em> resume el secreto de resistencia emocional del pueblo mexicano frente a cualquier tormenta económica, distancia o derrota deportiva: <strong>porque cantando se alegran, cielito lindo, los corazones</strong>.</p>\n        <p>Donde quiera que estés hoy fuera de casa, lleva siempre la música viva y las crónicas de nuestra tierra contigo dentro de <strong>Radios de México FM AM En Vivo</strong>.</p>\n        "
     },
     {
-      "blog": "carpentry_blog",
-      "slug": "premix-concrete-bags-vs-site-mix-1-2-3-yield-cost-calculation",
-      "title": "60-lb & 80-lb Premix Concrete Bags vs. Site-Mix 1:2:3: Yield, Cost & Batching Math",
-      "hero_img": "assets/te23_premix_bags_vs_sitemix.webp",
-      "hero_caption": "An 80-lb premix concrete bag yields only 0.60 cubic feet—knowing exact bag counts prevents running short mid-pour on footings and fence posts.",
-      "summary": "Stop guessing how many bags of concrete a patio slab or post hole requires. Compare 60-lb vs. 80-lb premix yields against 94-lb Portland cement site mixes and ready-mix trucks.",
-      "keywords": "80 lb concrete bag yield cubic feet, 60 lb concrete bag calculator, premix vs site mix concrete cost, concrete slab bag estimator",
-      "faq_q": "How many 80-lb bags of premix concrete equal one cubic yard?",
-      "faq_a": "One 80-lb bag of standard premix concrete yields approximately 0.60 cubic feet (about 0.017 cubic meters). Since 1 cubic yard equals 27 cubic feet, you need 27 / 0.60 = 45 bags of 80-lb premix per cubic yard—or 60 bags if using 60-lb bags (which yield 0.45 cubic feet each).",
-      "body_html": "<p>Running out of concrete halfway through pouring a shed footing or deck pier is a classic DIY nightmare—creating a weak cold joint between cured and fresh concrete. Whether you should haul bagged premix, batch sand and gravel by the bucket, or call a ready-mix truck comes down to exact <strong>Volumetric Yield Math</strong>.</p>\n\n        <h2>1. Real Bag Yields: 60-lb vs. 80-lb Premix</h2>\n        <p>Manufacturers rate dry-bagged concrete by cured volume when mixed strictly with the specified water amount:</p>\n        <table style=\"width:100%; border-collapse: collapse; margin: 16px 0;\">\n            <thead>\n                <tr style=\"background: rgba(245, 158, 11, 0.15); text-align: left;\">\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Bag Weight</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Yield per Bag</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Bags per 1 yd&sup3; (27 ft&sup3;)</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Typical Use Case</th>\n                </tr>\n            </thead>\n            <tbody>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>60 lb (27.2 kg)</strong></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>0.45 ft&sup3;</code> (12.7 L)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">60 bags</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Fence posts, small repairs, solo lifting</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>80 lb (36.3 kg)</strong></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>0.60 ft&sup3;</code> (17.0 L)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">45 bags</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Deck piers, small pads, curbs</td>\n                </tr>\n            </tbody>\n        </table>\n\n        <h2>2. Why Site-Mixing Saves Money (and Why Ready-Mix Wins Big Pours)</h2>\n        <p>For pours under <code>0.5 yd&sup3;</code> (about 22 bags of 80-lb premix), bagged concrete wins on convenience because aggregates are pre-dried and graded. Between <code>0.5 yd&sup3; and 1.5 yd&sup3;</code>, bulk-delivering washed concrete sand and 3/4\" crushed stone alongside <strong>94-lb (1 ft&sup3;) Portland cement bags</strong> in a <code>1:2:3</code> mix cuts material costs significantly—remembering to multiply raw bulk aggregate volume by <code>1.35</code> to account for void compaction.</p>\n        <p>Once a slab exceeds <strong>1.5 to 2.0 cubic yards</strong> (more than 68 to 90 heavy 80-lb bags), mixing by hand or small drum mixer risks uneven curing between early and late batches. Ordering a ready-mix truck guarantees uniform slump, air entrainment, and 4,000 PSI structural consistency in a single continuous pour.</p>\n\n        <h2>3. Zero-Cost Field Check Before Ordering</h2>\n        <p>Measure form depth in at least six spots across your subbase—a mere <code>1/2-inch</code> dip in gravel grade over a 12' x 12' patio steals <code>6 ft&sup3;</code> of extra concrete (10 extra 80-lb bags!). Always add a <code>5% to 10%</code> waste cushion before loading your truck.</p>\n        <p>Calculate exact slab cubic yards, 60-lb/80-lb premix bag counts, or 10L mason buckets in seconds inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong> before heading to the lumberyard.</p>"
-    },
-    {
       "blog": "christmas_radio_blog",
       "slug": "bing-crosby-ampex-magnetic-tape-revolution-holiday-radio-1947",
       "title": "How Bing Crosby &amp; Secret German Tape Machines Transformed Holiday Radio Forever in 1947",
@@ -796,18 +811,6 @@
       "faq_q": "Why do building codes require 135-degree rebar hooks instead of 90-degree hooks in seismic concrete columns?",
       "faq_a": "Under ACI 318 seismic detailing rules, lateral shaking can crack and spall off the outer concrete cover. A 90-degree tie hook relies on that outer cover to stay closed—once the cover pops off, the tie opens and vertical rebar buckles outward explosively. A 135-degree seismic hook bends inward into the confined concrete core with a minimum 6db (at least 3-inch) extension, staying locked even after outer spalling.",
       "body_html": "<p>In reinforced concrete design, thick vertical rebar handles compression and bending, while thin horizontal hoops—called <strong>Ties</strong> in columns and <strong>Stirrups</strong> in beams—look almost secondary on a blueprint. Yet post-earthquake structural forensics consistently show the same failure: when transverse ties open up, vertical bars bow outward like crushed drinking straws and entire floors collapse.</p>\n\n        <h2>1. What Column Ties Actually Do</h2>\n        <p>Horizontal ties perform three structural jobs simultaneously:</p>\n        <ul>\n            <li><strong>Prevent Longitudinal Buckling:</strong> Slim vertical bars under heavy axial load will buckle sideways unless laterally restrained at tight intervals.</li>\n            <li><strong>Confine the Concrete Core:</strong> Like hoops around a wooden barrel, closed ties squeeze the concrete core triaxially, dramatically raising ductility before crushing.</li>\n            <li><strong>Resist Diagonal Shear Cracks:</strong> During wind gusts or seismic racking, horizontal shear tries to split columns diagonally at <code>45&deg;</code>; closely spaced ties bridge those cracks.</li>\n        </ul>\n\n        <h2>2. 90&deg; Hooks vs. 135&deg; Seismic Hooks (ACI 318)</h2>\n        <p>Standard non-seismic gravity columns sometimes use <code>90&deg;</code> overlapping hooks tucked inside the outer cover. However, the moment cyclic lateral load spalls off the outer <code>1-1/2\"</code> concrete cover, a <code>90&deg;</code> bend loses anchorage and springs open.</p>\n        <p>Under <strong>ACI 318</strong> seismic provisions, closed hoops require <strong>135&deg; hooks at both ends</strong> projecting straight into the confined concrete core by at least <code>6 bar diameters (6db)</code> and never less than <code>3 inches (75 mm)</code>. Additionally, alternating hook corners around the column perimeter prevents creating a single vertical line of weakness.</p>\n\n        <h2>3. Critical Spacing Rules (Lo Zones vs. Mid-Height)</h2>\n        <p>Maximum vertical spacing in standard tied columns cannot exceed the smallest of <code>16 longitudinal bar diameters</code>, <code>48 tie bar diameters</code>, or the <code>least column dimension</code>—and no unsupported vertical bar can sit more than <code>6 inches</code> clear from a supported bar corner. In seismic frames, ties are tightened dramatically inside the top and bottom <strong>Plastic Hinge Zones</strong> (typically every <code>4\" to 6\" / 10–15 cm</code>) where bending moments peak near floor slabs.</p>\n        <p>Check structural plans from a licensed engineer, verify clear cover spacers, and estimate exact linear rebar, <code>40d</code> lap splices, and column stirrup counts (@6\" / 15 cm) inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "overland-rv-spare-parts-field-repair-kit-fuses-sharkbite-pex-survival",
-      "title": "The Overland RV Spare Parts Kit: 12 Essentials That Prevent Stranded Desert Breakdowns",
-      "hero_img": "assets/rv20_kit_herramientas_repuestos_rescate.webp",
-      "hero_caption": "A $4 push-to-connect PEX cap or a $15 water pump pressure switch can save a 2,000-mile family road trip 150 miles from the nearest hardware store.",
-      "summary": "Forget hauling a 200-lb mechanic chest—pack lightweight, high-failure-rate RV spares that rescue trips in 10 minutes: SharkBite PEX caps, Eternabond tape, fuses, and anode sockets.",
-      "keywords": "RV emergency spare parts repair kit, overland camper tool list, SharkBite PEX cap RV leak repair, 1-1/16 anode rod socket",
-      "faq_q": "What is the fastest roadside fix if an RV 1/2-inch PEX water pipe splits miles from a town?",
-      "faq_a": "Keep two 1/2-inch push-to-connect caps (such as SharkBite) and a compact PEX tubing cutter in your glovebox. Turn off the 12V pump, slice the split line squarely, and push the cap onto the intact upstream pipe—instantly isolating that branch in 30 seconds so the rest of your RV water system stays usable.",
-      "body_html": "<p>Breakdowns rarely happen inside hardware-store parking lots; they happen Sunday evening on BLM desert land when a tiny <code>$3</code> part turns a dream trip into an early drive home. Experienced boondockers don't overload payload with duplicate heavy tools—they pack surgical, high-probability spares.</p>\n\n        <h2>1. Plumbing Rescue (Stop Flooding Fast)</h2>\n        <ul>\n            <li><strong>Two 1/2\" Push-to-Connect End Caps &amp; Couplings:</strong> If an outdoor shower valve freezes or a sink line rubs through, slice and cap the burst branch in 30 seconds so you keep shower and toilet water running.</li>\n            <li><strong>Water Pump Check Valve &amp; Strainer Screen:</strong> Cleans road grit or fixes phantom night-time pump pulsing.</li>\n            <li><strong><code>1-1/16\"</code> Deep Socket + Teflon Tape:</strong> Fits Suburban water heater anode rods and drain plugs cleanly without stripping soft brass/nylon threads.</li>\n        </ul>\n\n        <h2>2. Electrical &amp; Roof Emergencies</h2>\n        <ul>\n            <li><strong>Assorted ATO/ATC Blade Fuses, Maxi Fuses &amp; Thermal Auto-Reset Breakers:</strong> Always carry spare <code>30A</code> trailer brake fuses and <code>15A</code> furnace fuses.</li>\n            <li><strong>True-RMS Multimeter + Self-Fusing Silicone Tape:</strong> Diagnoses dead 12V circuits and wraps chafed wires or leaking radiator hoses under pressure.</li>\n            <li><strong>10-Foot Roll of Eternabond Roof Tape:</strong> Sticks instantaneously over punctured EPDM/TPO roofs even in light drizzle after a low tree-branch scrape.</li>\n        </ul>\n\n        <h2>3. Tire, Hitch &amp; Torque Essentials</h2>\n        <p>Always carry a <strong>1/2\" Torque Wrench</strong> with the exact lug-nut socket for your trailer wheels (verify lug torque at 25, 50, and 100 miles after any tire change), spare hitch cotter pins, heavy zip ties, and an extra <strong>7-way trailer cord plug</strong>. Keep your rig balanced and inspect departure safety checklists offline inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
     },
     {
       "blog": "christmas_radio_blog",
@@ -844,18 +847,6 @@
       "faq_q": "How much clearance must be left above an indoor mini-split air handler head below the ceiling?",
       "faq_a": "Manufacturers typically mandate a minimum of 5 to 6 inches (12 to 15 cm) of clear open space between the top of the indoor evaporator unit and the ceiling. Because mini-splits pull warm room air into their top intake grille, mounting the unit flush against the ceiling chokes return airflow, lowers efficiency, and forces cold discharge air to short-circuit back into the intake.",
       "body_html": "<p>Inverter mini-split heat pumps achieve astonishing efficiency (<code>SEER2 20+</code>)—unless installers mount the indoor head or outdoor condenser in dead-air pockets that blind the unit's temperature sensors and starve coil airflow.</p>\n\n        <h2>1. The Top-Intake Ceiling Clearance Rule</h2>\n        <p>Unlike central registers, a wall-mounted mini-split draws room air through the <strong>top grille</strong> and blows chilled air downward across the room. Squeezing the head barely 1 inch below ceiling crown molding chokes return suction. Cold supply air bounces off nearby walls straight back into the top intake, tricking the <strong>return-air thermistor</strong> into believing the room is already <code>68&deg;F</code>—causing rapid <strong>short-cycling</strong> while the far side of the room stays muggy.</p>\n        <ul>\n            <li>Leave at least <strong>6 inches (15 cm)</strong> clear above the unit and <strong>6 to 12 inches</strong> clear on left/right sides.</li>\n            <li>Never mount directly above heat-emitting TVs, lamps, or sunlit windows, which falsely elevate sensor readings and force the compressor to run nonstop.</li>\n        </ul>\n\n        <h2>2. Outdoor Condenser Heat Rejection Clearances</h2>\n        <p>An outdoor condenser dumps indoor heat outside. Boxing it tightly under a low deck, inside a solid privacy fence, or against a wall closer than <strong>6 to 12 inches</strong> at the rear and <strong>24 to 48 inches</strong> in front causes hot exhaust air to recirculate back into the coil—driving head pressures sky-high and burning out inverter boards on <code>100&deg;F</code> afternoons.</p>\n\n        <h2>3. Condensate Drain Slope &amp; Zero-Cost Check</h2>\n        <p>Ensure the condensate drain tube maintains a continuous downward slope (at least <code>1%–2%</code>) with zero upward U-bends before exiting the wall, preventing stagnant slimy water from overflowing down your sheetrock. Right-size your room's exact cooling BTU/h or Frigorías before buying any unit using the HVAC Calculator inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "troubleshooting-tripping-rcd-gfci-breakers-isolation-testing-leakage",
-      "title": "Troubleshooting Tripping RCD / GFCI Breakers: Half-Split Isolation & Neutral-Ground Faults",
-      "hero_img": "assets/el19_buscar_fuga_tierra_salta_diferencial.webp",
-      "hero_caption": "When a 30mA RCD or 5mA GFCI trips instantaneously even with appliances unplugged, a wet outdoor junction or pinched neutral-to-ground wire is usually to blame.",
-      "summary": "Stop resetting a tripping RCD or GFCI blindly. Master the systematic 'Divide-and-Conquer' circuit isolation method, why neutral-to-ground faults trip RCDs with loads off, and water heater checks.",
-      "keywords": "RCD GFCI trips immediately nothing plugged in, neutral to ground fault tripping RCD, divide and conquer troubleshooting ground fault, differential breaker 30mA",
-      "faq_q": "Why can an RCD or GFCI breaker trip even when every appliance on the circuit is switched off?",
-      "faq_a": "An RCD/GFCI compares current flowing out on the Hot wire against current returning on the Neutral wire. Even with loads switched off on that branch, if a damp junction box or pinched screw creates a Neutral-to-Ground connection, return current from OTHER active circuits sharing the panel's main neutral bus splits partly down that faulted ground path—creating an immediate current imbalance that trips the RCD.",
-      "body_html": "<p>Nothing frustrates a homeowner or electrician faster than an <strong>RCD (30mA)</strong> or <strong>GFCI (5mA)</strong> safety breaker that snaps off unpredictably—or refuses to stay latched for even half a second after resetting.</p>\n\n        <h2>1. Why Neutral-to-Ground Faults Trip With Everything Off</h2>\n        <p>Every standard branch breaker cuts only the Hot conductor while leaving the Neutral tied into the panel's common neutral bar. If a picture-hanging nail pierces Romex insulation and bridges <strong>Neutral to bare Copper Ground</strong>, current returning from <em>other</em> working circuits inside the panel splits along that unintended shortcut to ground. The RCD's internal current transformer detects that missing return milliamps and trips instantaneously—even when the affected branch has zero load plugged in.</p>\n\n        <h2>2. Systematic Troubleshooting (Zero-Cost Isolation)</h2>\n        <ol>\n            <li><strong>Unplug Everything Physically:</strong> Turning power strips off isn't enough if a single-pole switch leaves Neutral bridged! Physically unplug toaster ovens, sump pumps, outdoor landscape transformers, and fridge cords.</li>\n            <li><strong>Check Suspect Wet Zones First:</strong> 80% of random RCD trips come from <strong>outdoor garden outlets/lights</strong> filled with rain/ants, <strong>submersible pump cables</strong>, or cracked <strong>electric water heater heating elements</strong> leaking current into tank water.</li>\n            <li><strong>Isolate Branch Breakers (2-Pole vs. 1-Pole):</strong> Switch OFF all branch MCBs downstream of the tripping RCD, reset the RCD, then snap branch breakers ON one at a time until the fault triggers. (Remember: if switching OFF all single-pole MCBs STILL trips the RCD immediately, you likely have a <strong>Neutral-to-Ground fault</strong>, requiring a qualified electrician to lift neutrals cleanly one by one and meg-test insulation with power isolated).</li>\n        </ol>\n\n        <h2>3. Never Bypass a Tripping Safety Device</h2>\n        <p>Swapping out a sensitive 30mA RCD for a plain non-RCD breaker removes life-saving electrocution protection while leaving decaying wet insulation smoldering inside walls. Fix the root insulation fault cleanly.</p>\n        <p>Review MCB vs. RCD protection curves and safe circuit layout calculations inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1114,9 +1105,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-03",
-    "carpentry_blog": "2026-12-03",
-    "rv_camper_blog": "2026-12-03",
+    "electric_blog": "2026-12-04",
+    "carpentry_blog": "2026-12-04",
+    "rv_camper_blog": "2026-12-04",
     "country_radio_blog": "2026-12-01",
     "christmas_radio_blog": "2026-12-03",
     "radios_mexico_blog": "2026-11-28"
