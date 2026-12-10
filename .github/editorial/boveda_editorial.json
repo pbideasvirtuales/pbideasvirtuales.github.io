@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-08",
-  "last_blog": "electric_blog",
-  "last_run_at": "2026-12-08T21:01:33.789517-03:00",
-  "remaining_count": 23,
+  "last_published": "2026-12-10",
+  "last_blog": "christmas_radio_blog",
+  "last_run_at": "2026-12-10T01:04:03.738414-03:00",
+  "remaining_count": 19,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -779,6 +779,42 @@
       "published_at": "2026-12-08T21:01:33.789517-03:00",
       "url": "https://pbideasvirtuales.github.io/electric_blog/series-vs-parallel-battery-bank-wiring-diagonal-busbar-balance.html",
       "remaining_after": 23
+    },
+    {
+      "slug": "brick-masonry-mortar-types-n-s-m-o-why-hard-mortar-cracks-brick",
+      "title": "Bricklaying Mortar Types (M, S, N, O): Why Using High-Strength Mortar Destroys Old Brick",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T01:04:03.738414-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/brick-masonry-mortar-types-n-s-m-o-why-hard-mortar-cracks-brick.html",
+      "remaining_after": 19
+    },
+    {
+      "slug": "home-blackout-solar-battery-backup-sizing-lifepo4-inverter-runtime",
+      "title": "Whole-Home Blackout Backup Sizing: LiFePO4 Battery Runtime Math & Transfer Switch Safety",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T01:04:03.738414-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/home-blackout-solar-battery-backup-sizing-lifepo4-inverter-runtime.html",
+      "remaining_after": 19
+    },
+    {
+      "slug": "dc-fuse-interrupt-ratings-aic-anl-mega-vs-class-t-lifepo4-batteries",
+      "title": "DC Fuse AIC Ratings: Why Standard ANL Fuses Explode on LiFePO4 Short Circuits (Use Class-T)",
+      "blog": "electric_blog",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T01:04:03.738414-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/dc-fuse-interrupt-ratings-aic-anl-mega-vs-class-t-lifepo4-batteries.html",
+      "remaining_after": 19
+    },
+    {
+      "slug": "candle-in-the-window-irish-hospitality-signal-of-refuge",
+      "title": "Why Families Still Place Candles in Windows at Christmas: Hidden Origin of Safe Refuge",
+      "blog": "christmas_radio_blog",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T01:04:03.738414-03:00",
+      "url": "https://pbideasvirtuales.github.io/christmas_radio_blog/candle-in-the-window-irish-hospitality-signal-of-refuge.html",
+      "remaining_after": 19
     }
   ],
   "queue": [
@@ -793,18 +829,6 @@
       "faq_q": "Why is Jimmie Rodgers universally revered as 'The Father of Country Music'?",
       "faq_a": "Rather than singing stiff old-world mountain ballads, Jimmie Rodgers fused African-American railway blues chord progressions, jazz horns, Hawaiian steel slide, and his playful 'Blue Yodel' cry—inventing the restless working-man solo troubadour persona copied by Hank Williams, Johnny Cash, and Merle Haggard.",
       "body_html": "\n        <p>Almost every enduring country singer—from Hank Williams and Gene Autry down to Johnny Cash and Willie Nelson—points straight upward along their musical family tree toward a lean railroader coughing onto a 1927 studio floor: <strong>Jimmie Rodgers</strong>, known forever as <em>The Singing Brakeman</em>.</p>\n\n        <h2>1. Born Along Muddy Southern Boxcars</h2>\n        <p>At age fourteen, Meridian, Mississippi native Jimmie signed onto New Orleans &amp; Northeastern rail gangs hauling water buckets alongside Black gandy-dancers pounding tracks. Learning open-chord guitar tunings and gritty 12-bar blues rhythms directly off railroad boxcars, Rodgers didn't discriminate by genre—wrapping hobo ballads, jazz clarinets (including a young Louis Armstrong session!), and sudden high haunting Swiss-style falsetto cries into what America stamped <strong>\"Blue Yodels.\"</strong></p>\n\n        <h2>2. Recording on a Cot to Save His Family Before Passing</h2>\n        <p>Stricken with devastating tuberculosis at 27 that forced him off rail brakes, Jimmie raced fiercely against death between 1927 and May 1933—recording over 110 unforgettable sides in barely six years. Weakened down to 110 pounds during his final New York studio days, he insisted engineers haul a nurse's cot straight behind the microphone so he could lay down <em>\"Years Ago\"</em> between rests, dying just thirty-six hours later at age 35—securing royalties for his daughter and laying the unshakable stone on which the Country Music Hall of Fame still stands.</p>\n        <p>Explore the roots chronicles and timeless stations keeping this frontier spirit singing 24/7 on <strong>Country Radio: Live Music</strong>.</p>\n        "
-    },
-    {
-      "blog": "christmas_radio_blog",
-      "slug": "candle-in-the-window-irish-hospitality-signal-of-refuge",
-      "title": "Why Families Still Place Candles in Windows at Christmas: Hidden Origin of Safe Refuge",
-      "hero_img": "assets/his19_velaenlaventana_aquihayrefugio.webp",
-      "hero_caption": "During centuries of religious persecution and dark winter travel, a single glowing window candle signaled quietly: 'The door is unlatched—weary strangers and wandering priests find shelter here.'",
-      "summary": "Ever noticed warm electric tapers glowing softly inside winter front windows? Discover the defiant, compassionate history stretching from Penal-era Ireland across global Christmas customs.",
-      "keywords": "candle in window Christmas origin Irish history, hidden priest refuge Penal Laws, holiday warmth family hospitality, peaceful christmas streaming",
-      "faq_q": "What did a lit single candle placed in an Irish cottage window on Christmas Eve originally signify?",
-      "faq_a": "During Britain's harsh 18th-century Penal Laws banning Catholic Mass, poor Irish cottagers placed one candle inside front windowpanes on Christmas Eve, quietly leaving front latches unlocked so persecuted traveling priests—or weary penniless strangers echoing Mary and Joseph—knew safety and hot supper waited inside.",
-      "body_html": "\n        <p>Stroll quietly through snow-dusted neighborhoods in Boston, Dublin, Montreal, or Chicago on a December evening and you'll notice delicate single amber candles framed inside dark attic and living-room panes. Most shoppers treat them merely as tasteful colonial aesthetics—unaware they preserve one of history's bravest silent signals of sanctuary.</p>\n\n        <h2>1. Courage Beneath 18th-Century Penal Darkness</h2>\n        <p>Under harsh historical <strong>Penal Laws</strong> outlawing Catholic worship across Ireland, priests operated underground by night like hunted fugitives. On Christmas Eve, risk-accepting cottagers slid unlocked wooden door bolts ajar, swept warm hearth ashes clean, set spare mugs of milk and bread crusts on wooden tables, and lit <strong>one bright tallow candle squarely against front glass</strong>.</p>\n        <p>To patrolling soldiers, it looked like simple seasonal decor; to exhausted fugitives—and chilled travelers roaming muddy roads mimicking Joseph and Mary knocked away at Bethlehem—that lonely flame proclaimed without words: <em>\"No shelter is closed under this roof tonight.\"</em></p>\n\n        <h2>2. Bringing Hearth Peace Back Into Busy Modern Homes</h2>\n        <p>As December stress accelerates across busy modern errands, recreating a deliberate evening pause—dimming phone notifications, lighting a warm corner lamp, and letting gentle acoustic nostalgia fill the kitchen—keeps that exact spirit glowing alive. Let <strong>Christmas Radio: Holiday Music</strong> keep your household hearth warm 24/7.</p>\n        "
     },
     {
       "blog": "radios_mexico_blog",
@@ -916,18 +940,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "brick-masonry-mortar-types-n-s-m-o-why-hard-mortar-cracks-brick",
-      "title": "Bricklaying Mortar Types (M, S, N, O): Why Using High-Strength Mortar Destroys Old Brick",
-      "hero_img": "assets/te30_bricklaying_mortar_bonds.webp",
-      "hero_caption": "Mortar must act as a sacrificial cushion softer than the brick itself—overly rigid Portland-heavy Type S or M mortar traps water and spalls historic brick faces off.",
-      "summary": "Learn ASTM C270 mortar classifications (M, S, N, O), standard modular brick sizing (7 bricks/sq.ft), running vs. Flemish bond patterns, and why softer lime mortar preserves masonry.",
-      "keywords": "ASTM C270 mortar types M S N O, brick mortar compressive strength spalling, US modular brick per square foot, repointing historic brick mortar",
-      "faq_q": "Why should you never repoint soft historic clay bricks with high-strength Type S or Type M mortar?",
-      "faq_a": "Mortar must always be softer and more vapor-permeable than the bricks it binds. High-cement Type M (2,500 psi) and Type S (1,800 psi) mortars are rigid and dense; when seasonal moisture freezes or thermal expansion pushes against the wall, unyielding mortar forces stress into the softer clay brick, causing the brick faces to fracture and flake off (spalling).",
-      "body_html": "<p>Ask a weekend DIYer which mortar mix to buy for repairing an old brick porch or garden wall, and nine times out of ten they grab the bag labeled <em>\"High Strength\"</em>—assuming stronger is always safer. In masonry engineering, that instinct destroys thousands of historic facades every winter.</p>\n\n        <h2>1. ASTM C270 Mortar Classes Explained</h2>\n        <p>Under <strong>ASTM C270</strong>, masonry mortars are classified by minimum 28-day laboratory compressive strength and flexibility:</p>\n        <table style=\"width:100%; border-collapse: collapse; margin: 16px 0;\">\n            <thead>\n                <tr style=\"background: rgba(245, 158, 11, 0.15); text-align: left;\">\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Mortar Type</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Min. Lab Strength (28-day)</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Best Application</th>\n                </tr>\n            </thead>\n            <tbody>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>Type M</strong></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>2,500 psi</code> (17.2 MPa)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Below-grade foundations, retaining walls, heavy stone</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>Type S</strong></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>1,800 psi</code> (12.4 MPa)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Exterior structural CMU, high-wind brick veneer</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>Type N</strong></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>750 psi</code> (5.2 MPa)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">General above-grade brick walls &amp; chimneys</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>Type O</strong></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>350 psi</code> (2.4 MPa)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Interior non-load walls &amp; historic soft-brick repointing</td>\n                </tr>\n            </tbody>\n        </table>\n\n        <h2>2. The Sacrificial Joint Principle</h2>\n        <p>Mortar is designed to be the <strong>sacrificial component</strong> of a wall: cheaper to repoint every 50 years than replacing irreplaceable bricks. High-lime mortars (Type N or Type O) stay slightly flexible, breathe vapor outward so moisture escapes before freezing, and even self-heal hairline micro-cracks via carbonation.</p>\n\n        <h2>3. Estimating US Modular Bricks Quickly</h2>\n        <p>A standard <strong>US Modular Brick</strong> measures <code>3-5/8\" &times; 2-1/4\" &times; 7-5/8\"</code>. With a <code>3/8\"</code> mortar joint, each brick module occupies <code>8\" &times; 2-2/3\"</code> on the wall face—requiring right around <strong>6.75 to 7 bricks per square foot</strong> (plus 5% cutting waste).</p>\n        <p>Calculate modular brick counts, hollow/solid clay brick totals, and exact mortar sand/lime/cement buckets in <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "cold-formed-steel-stud-framing-20-gauge-vs-25-gauge-screw-rules",
       "title": "Metal Stud Framing vs. Wood: 20-Gauge vs. 25-Gauge Steel & Self-Tapping Screw Rules",
       "hero_img": "assets/te32_drywall_steel_vs_wood_studs.webp",
@@ -937,18 +949,6 @@
       "faq_q": "What type of drywall screw is required for 20-gauge steel studs versus 25-gauge steel studs?",
       "faq_a": "Thin 25-gauge non-structural interior steel studs (approx. 0.018 inches) require fine-thread sharp-point screws meeting ASTM C1002. Thicker 20-gauge structural steel studs (0.033 inches or thicker) are too tough for sharp-point screws to pierce reliably without spinning out, so they require fine-thread self-drilling S-12 drill-point screws meeting ASTM C954.",
       "body_html": "<p>In basements, commercial tenant buildouts, and high-humidity bathrooms, cold-formed galvanized steel studs offer huge advantages over wood: they never warp, rot, twist, or feed termites, and every stud leaves the factory dead straight. However, fastening metal framing with the wrong screws or orientation creates noisy, rattling walls.</p>\n\n        <h2>1. Gauge Thickness: 25-Gauge vs. 20-Gauge</h2>\n        <p>Remember that in sheet metal, <strong>smaller gauge numbers mean thicker steel</strong>:</p>\n        <ul>\n            <li><strong>25-Gauge (<code>~0.018\" / 0.45 mm</code>):</strong> Ultra-light non-load-bearing partition steel. Cuts effortlessly with aviation snips and accepts sharp-point fine-thread screws.</li>\n            <li><strong>20-Gauge (<code>~0.033\" / 0.84 mm</code>):</strong> Stiffer heavy-duty interior or exterior curtain-wall framing. Mandatory around tall partitions, heavy door jambs, and tile backer zones.</li>\n        </ul>\n\n        <h2>2. Matching Screws to Steel Thickness</h2>\n        <p>Never drive coarse-thread wood screws into steel studs—coarse threads strip out thin sheet metal immediately. Match your fastener to the stud gauge:</p>\n        <ul>\n            <li><strong>Framing Stud-to-Track:</strong> Use low-profile <code>#8 &times; 1/2\"</code> wafer/pan-head framing screws so screw heads sit flat and never bulge drywall panels outward.</li>\n            <li><strong>Drywall to 25-Gauge:</strong> Fine-thread <strong>Sharp-Point (Type S / ASTM C1002)</strong> screws.</li>\n            <li><strong>Drywall to 20-Gauge:</strong> Fine-thread <strong>Self-Drilling S-12 Tip (ASTM C954)</strong> screws, penetrating through the steel flange by at least <code>3/8 inch</code>.</li>\n        </ul>\n\n        <h2>3. Pro Orientation Trick: Open Flanges Same Direction</h2>\n        <p>Stand every C-stud with its open lip facing the <strong>same direction</strong> along the wall (usually toward where you start hanging drywall). That way, as you fasten the trailing edge of each drywall sheet, you drive into the stiff webbed side first rather than bending the unsupported flexible flange lip inward! Also align factory punchouts at uniform height so electrical conduit pulls cleanly without snagging.</p>\n        <p>Compute metal studs, top/bottom tracks, drywall sheets, and T1/T2 screw counts fast in <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "home-blackout-solar-battery-backup-sizing-lifepo4-inverter-runtime",
-      "title": "Whole-Home Blackout Backup Sizing: LiFePO4 Battery Runtime Math & Transfer Switch Safety",
-      "hero_img": "assets/ho08_respaldo_solar_baterias_apagones.webp",
-      "hero_caption": "Running a refrigerator, Wi-Fi router, LED lights, and CPAP overnight consumes roughly 2,000 Wh—knowing real inverter idle draw prevents dead batteries at 3 AM.",
-      "summary": "Building a solar battery backup for grid blackouts? Learn how to audit essential Watt-hours, account for inverter tare losses, and never backfeed home breaker panels illegally.",
-      "keywords": "home blackout battery backup sizing, LiFePO4 solar backup kWh calculator, inverter standby tare loss, NEC transfer switch safety",
-      "faq_q": "How big of a LiFePO4 battery bank is needed to run a household refrigerator and Wi-Fi for 24 hours during a blackout?",
-      "faq_a": "A modern Energy Star household refrigerator typically consumes 1,200 to 1,800 Wh per 24 hours (cycling intermittently), while a Wi-Fi router, LED lights, and phone charging add roughly 400 to 600 Wh. Adding ~15% inverter efficiency and standby idle loss brings total 24-hour energy demand to roughly 2,200 to 2,800 Wh—handled cleanly by a single 24V 100Ah (2,560 Wh) or 48V 100Ah (5,120 Wh) LiFePO4 battery.",
-      "body_html": "<p>Grid outages no longer require noisy, smelly gasoline generators running outside your bedroom window all night. Compact <strong>LiFePO4 Solar Backup Systems</strong> run silently indoors—yet buyers routinely miscalculate battery capacity by forgetting one silent thief: <strong>Inverter Standby Tare Draw</strong>.</p>\n\n        <h2>1. Auditing Essential Loads (Not Whole-House Luxuries)</h2>\n        <p>Trying to back up electric dryers or central 4-ton air conditioners on batteries costs tens of thousands of dollars. Instead, build a smart <strong>Critical Loads</strong> budget:</p>\n        <ul>\n            <li><strong>Modern Refrigerator:</strong> Runs <code>120–180W</code> while compressor cycles (~35% duty cycle) = <code>~1,400 Wh/day</code>.</li>\n            <li><strong>Wi-Fi Router + Laptop + LED Lights + CPAP (no heated humidifier):</strong> ~<code>600 Wh/day</code>.</li>\n            <li><strong>Hidden Inverter Idle Draw:</strong> A large 3,000W inverter consumes <code>25W to 50W</code> continuously just staying turned ON—burning <code>600 to 1,200 Wh/day</code> even with zero loads plugged in!</li>\n        </ul>\n        <p>Total realistic daily reserve: <code>~2,600 to 3,200 Wh</code>, plus solar panels rated for your local Peak Sun Hours to replenish the bank every morning.</p>\n\n        <h2>2. Critical Legal Safety: Zero Backfeeding</h2>\n        <p><strong>NEVER</strong> plug an inverter or portable generator into a standard wall outlet using a homemade double-male extension cord (\"suicide cord\")! Without a listed <strong>Transfer Switch</strong> or panel <strong>Mechanical Interlock Kit</strong> (required by NEC Article 702), power backfeeds straight up utility transformers to lethal high voltage—endangering line workers and destroying your inverter the second grid power snaps back on.</p>\n        <p>Build an exact appliance Watt-hour audit, battery Ah bank size, and Peak Sun Hour solar array estimate offline inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -973,18 +973,6 @@
       "faq_q": "How can you check for a hidden plumbing leak in your home in 15 minutes without tools?",
       "faq_a": "Turn off every faucet, ice maker, washing machine, and irrigation valve inside and outside your house. Walk out to your street water meter box, note the exact position of the small red or black low-flow leak indicator triangle/dial, and wait 15 minutes without using any water. If that low-flow dial spins or advances even slightly, water is actively leaking somewhere downstream of the meter.",
       "body_html": "<p>A burst pipe under a kitchen sink announces itself immediately, whereas a pinhole under a concrete slab or a silently weeping toilet tank can drain <strong>tens of thousands of gallons</strong> before a massive water bill arrives in the mail.</p>\n\n        <h2>1. Step 1: The Zero-Cost Water Meter Triangle Test</h2>\n        <ol>\n            <li>Shut off all water-using appliances (including refrigerator ice makers and automatic lawn sprinklers).</li>\n            <li>Open your curbside water meter lid and look closely at the small triangular or star-shaped <strong>Low-Flow Leak Indicator</strong> on the meter face.</li>\n            <li>If it is rotating slowly right now—or if the main needle moves after waiting 15 to 30 minutes—you have an active leak.</li>\n        </ol>\n\n        <h2>2. Step 2: Isolate House vs. Underground Yard Main</h2>\n        <p>Walk inside and close your home's <strong>Main Shut-Off Valve</strong> (usually in the garage, basement, or utility closet). Return to the street meter and watch the low-flow dial again:</p>\n        <ul>\n            <li><strong>Meter Stops Completely:</strong> Your underground yard pipe is intact; the leak is <strong>inside the house</strong>.</li>\n            <li><strong>Meter Keeps Spinning:</strong> The leak is buried in the <strong>underground service line</strong> between the street meter and your house foundation!</li>\n        </ul>\n\n        <h2>3. Step 3: Catch the #1 Silent Culprit (Toilet Flappers)</h2>\n        <p>Before tearing into drywall, drop <strong>5 to 10 drops of dark food coloring</strong> (blue or red) into every toilet tank around the house—wait 20 minutes without flushing. If colored water seeps into the clean toilet bowl, a degraded <code>$8</code> rubber flapper valve is silently dumping treated water straight into the sewer 24 hours a day.</p>\n        <p>Monitor plumbing slopes, water pressure checks, and emergency home maintenance guides offline inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "dc-fuse-interrupt-ratings-aic-anl-mega-vs-class-t-lifepo4-batteries",
-      "title": "DC Fuse AIC Ratings: Why Standard ANL Fuses Explode on LiFePO4 Short Circuits (Use Class-T)",
-      "hero_img": "assets/so05_fusibles_dc_anl_mega_clase_t.webp",
-      "hero_caption": "A shorted lithium bank can unleash over 10,000 Amps in milliseconds—low-AIC automotive fuses can sustain a molten plasma arc and shatter instead of clearing the fault.",
-      "summary": "Amperage isn't the only number stamped on a DC fuse. Understand Ampere Interrupting Capacity (AIC), why LiFePO4 packs demand 20,000A AIC Class-T fuses within 7 inches of the post, and ANL/MEGA limits.",
-      "keywords": "Class-T fuse 20000A AIC LiFePO4, ANL vs MEGA vs Class T fuse, DC short circuit interrupting capacity, ABYC 7 inch battery fuse rule",
-      "faq_q": "Why do LiFePO4 battery installations require a Class-T fuse instead of a standard ANL or MEGA fuse?",
-      "faq_a": "LiFePO4 cells have ultra-low internal resistance, enabling massive parallel banks (especially 24V and 48V systems) to dump 5,000 to 20,000+ Amps during a dead short circuit. Standard ANL and MEGA fuses typically have low Ampere Interrupting Capacity (AIC) around 1,500A to 2,700A—above that current, the melted fuse metal vaporizes into conductive plasma and sustains an explosive fire arc. Class-T fuses are rated at 20,000A+ DC AIC and quench catastrophic lithium faults cleanly.",
-      "body_html": "<p>Ask someone building an off-grid solar system how they sized their main battery fuse, and they usually answer: <em>\"I have a 200A inverter, so I bought a 250A ANL fuse from the car stereo shop.\"</em> They checked continuous ampacity—but completely missed the deadliest specification in DC protection: <strong>AIC (Ampere Interrupting Capacity)</strong>.</p>\n\n        <h2>1. What Happens When a Fuse Fails to Interrupt</h2>\n        <p>When a heavy wrench accidentally bridges a <code>48V</code> or large parallel <code>12V LiFePO4</code> busbar, internal cell resistance is so tiny (under 1 milliohm!) that instantaneous short-circuit fault current can spike past <strong>10,000 to 20,000 Amps</strong>. Unlike AC voltage, DC never crosses zero volts—meaning once an electric arc ignites across a blown fuse gap, it keeps burning like a welding torch unless quenched violently inside arc-suppressing silica sand.</p>\n        <table style=\"width:100%; border-collapse: collapse; margin: 16px 0;\">\n            <thead>\n                <tr style=\"background: rgba(0, 230, 118, 0.12); text-align: left;\">\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">DC Fuse Type</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Typical Max DC Voltage</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Interrupting Rating (AIC)</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Safe Application</th>\n                </tr>\n            </thead>\n            <tbody>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>MEGA / MIDI</strong></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>32V DC</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>~2,000 A</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">12V–24V small AGM banks, alternators</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>ANL</strong></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>32V–80V DC</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>~2,700–6,000 A</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Moderate 12V AGM / small single lithium</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>Class-T (Sand-Filled)</strong></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>125V–160V DC</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>20,000 A+ DC</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><strong>Mandatory</strong> for multi-battery LiFePO4 &amp; 48V banks</td>\n                </tr>\n            </tbody>\n        </table>\n\n        <h2>2. The 7-Inch Rule &amp; Sizing to the Cable (<code>Ib &le; In &le; Iz</code>)</h2>\n        <p>Remember: fuses protect <strong>wires from catching fire</strong>, not inverters! Under marine/RV safety standards (ABYC E-11 / NFPA 1192), mount your main Class-T fuse as close to the positive battery post as physically possible—within <strong>7 inches</strong> (or up to 40 inches if enclosed in protective sheath)—and verify fuse amp rating stays below your copper cable's ampacity limit.</p>\n        <p>Verify exact cable ampacity and DC fuse coordination (<code>Ib &le; In &le; Iz</code>) inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1063,13 +1051,13 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-08",
-    "carpentry_blog": "2026-12-08",
-    "rv_camper_blog": "2026-12-08",
+    "electric_blog": "2026-12-10",
+    "carpentry_blog": "2026-12-10",
+    "rv_camper_blog": "2026-12-10",
     "country_radio_blog": "2026-12-07",
-    "christmas_radio_blog": "2026-12-03",
+    "christmas_radio_blog": "2026-12-10",
     "radios_mexico_blog": "2026-12-05"
   },
-  "last_radio_published": "2026-12-07",
-  "last_radio_blog": "country_radio_blog"
+  "last_radio_published": "2026-12-10",
+  "last_radio_blog": "christmas_radio_blog"
 }
