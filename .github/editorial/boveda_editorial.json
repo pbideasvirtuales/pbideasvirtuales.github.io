@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-10",
-  "last_blog": "christmas_radio_blog",
-  "last_run_at": "2026-12-10T01:04:03.738414-03:00",
-  "remaining_count": 55,
+  "last_published": "2026-12-11",
+  "last_blog": "electric_blog",
+  "last_run_at": "2026-12-11T03:32:49.852275-03:00",
+  "remaining_count": 52,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -815,6 +815,33 @@
       "published_at": "2026-12-10T01:04:03.738414-03:00",
       "url": "https://pbideasvirtuales.github.io/christmas_radio_blog/candle-in-the-window-irish-hospitality-signal-of-refuge.html",
       "remaining_after": 19
+    },
+    {
+      "slug": "cold-formed-steel-stud-framing-20-gauge-vs-25-gauge-screw-rules",
+      "title": "Metal Stud Framing vs. Wood: 20-Gauge vs. 25-Gauge Steel & Self-Tapping Screw Rules",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T03:32:49.852275-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/cold-formed-steel-stud-framing-20-gauge-vs-25-gauge-screw-rules.html",
+      "remaining_after": 52
+    },
+    {
+      "slug": "hidden-plumbing-leak-diagnostics-water-meter-spin-test-toilet-dye",
+      "title": "Hidden Plumbing Leak Diagnostics: The Water Meter Spin Test & Silent Toilet Flap Trap",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T03:32:49.852275-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/hidden-plumbing-leak-diagnostics-water-meter-spin-test-toilet-dye.html",
+      "remaining_after": 52
+    },
+    {
+      "slug": "mppt-vs-pwm-solar-charge-controllers-buck-converter-efficiency",
+      "title": "MPPT vs. PWM Solar Charge Controllers: How Buck Conversion Unlocks 30% More Harvest",
+      "blog": "electric_blog",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T03:32:49.852275-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/mppt-vs-pwm-solar-charge-controllers-buck-converter-efficiency.html",
+      "remaining_after": 52
     }
   ],
   "queue": [
@@ -940,18 +967,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "cold-formed-steel-stud-framing-20-gauge-vs-25-gauge-screw-rules",
-      "title": "Metal Stud Framing vs. Wood: 20-Gauge vs. 25-Gauge Steel & Self-Tapping Screw Rules",
-      "hero_img": "assets/te32_drywall_steel_vs_wood_studs.webp",
-      "hero_caption": "Using sharp-point drywall screws on 20-gauge structural steel studs burns out screw tips and strips holes—heavier steel demands S-12 drill-point ASTM C954 fasteners.",
-      "summary": "Framing interior partitions or basements with cold-formed steel studs? Learn the difference between 25-gauge non-structural and 20-gauge steel, knockout alignment, and pan-head vs. bugle screws.",
-      "keywords": "20 gauge vs 25 gauge metal studs, ASTM C1002 vs C954 drywall screws, steel stud framing spacing rules, cold formed steel framing guide",
-      "faq_q": "What type of drywall screw is required for 20-gauge steel studs versus 25-gauge steel studs?",
-      "faq_a": "Thin 25-gauge non-structural interior steel studs (approx. 0.018 inches) require fine-thread sharp-point screws meeting ASTM C1002. Thicker 20-gauge structural steel studs (0.033 inches or thicker) are too tough for sharp-point screws to pierce reliably without spinning out, so they require fine-thread self-drilling S-12 drill-point screws meeting ASTM C954.",
-      "body_html": "<p>In basements, commercial tenant buildouts, and high-humidity bathrooms, cold-formed galvanized steel studs offer huge advantages over wood: they never warp, rot, twist, or feed termites, and every stud leaves the factory dead straight. However, fastening metal framing with the wrong screws or orientation creates noisy, rattling walls.</p>\n\n        <h2>1. Gauge Thickness: 25-Gauge vs. 20-Gauge</h2>\n        <p>Remember that in sheet metal, <strong>smaller gauge numbers mean thicker steel</strong>:</p>\n        <ul>\n            <li><strong>25-Gauge (<code>~0.018\" / 0.45 mm</code>):</strong> Ultra-light non-load-bearing partition steel. Cuts effortlessly with aviation snips and accepts sharp-point fine-thread screws.</li>\n            <li><strong>20-Gauge (<code>~0.033\" / 0.84 mm</code>):</strong> Stiffer heavy-duty interior or exterior curtain-wall framing. Mandatory around tall partitions, heavy door jambs, and tile backer zones.</li>\n        </ul>\n\n        <h2>2. Matching Screws to Steel Thickness</h2>\n        <p>Never drive coarse-thread wood screws into steel studs—coarse threads strip out thin sheet metal immediately. Match your fastener to the stud gauge:</p>\n        <ul>\n            <li><strong>Framing Stud-to-Track:</strong> Use low-profile <code>#8 &times; 1/2\"</code> wafer/pan-head framing screws so screw heads sit flat and never bulge drywall panels outward.</li>\n            <li><strong>Drywall to 25-Gauge:</strong> Fine-thread <strong>Sharp-Point (Type S / ASTM C1002)</strong> screws.</li>\n            <li><strong>Drywall to 20-Gauge:</strong> Fine-thread <strong>Self-Drilling S-12 Tip (ASTM C954)</strong> screws, penetrating through the steel flange by at least <code>3/8 inch</code>.</li>\n        </ul>\n\n        <h2>3. Pro Orientation Trick: Open Flanges Same Direction</h2>\n        <p>Stand every C-stud with its open lip facing the <strong>same direction</strong> along the wall (usually toward where you start hanging drywall). That way, as you fasten the trailing edge of each drywall sheet, you drive into the stiff webbed side first rather than bending the unsupported flexible flange lip inward! Also align factory punchouts at uniform height so electrical conduit pulls cleanly without snagging.</p>\n        <p>Compute metal studs, top/bottom tracks, drywall sheets, and T1/T2 screw counts fast in <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "hanging-4x8-drywall-sheets-screw-spacing-dimple-depth-irc-r702",
       "title": "Hanging 4x8 Drywall Sheets: Horizontal vs. Vertical Layout, IRC Spacing & Screw Dimples",
       "hero_img": "assets/te33_hanging_drywall_sheets_screws.webp",
@@ -961,18 +976,6 @@
       "faq_q": "Should 4x8 drywall sheets be hung horizontally or vertically on wood-framed walls?",
       "faq_a": "On standard residential wood-framed walls (8 to 9 feet tall), hanging drywall horizontally (perpendicular to the vertical studs) is superior because it bridges slight stud bow across multiple framing members, minimizes visible vertical butt joints, and places the factory-tapered seam conveniently at waist height for cleaner taping.",
       "body_html": "<p>Bad drywall installation ruins the work of even the finest taper and painter. If sheets are hung carelessly, butt joints telegraph through semi-gloss paint like speed bumps and screw heads pop right through fresh primer six months later.</p>\n\n        <h2>1. Why Horizontal Hanging Beats Vertical on Wood Walls</h2>\n        <p>When hanging <code>4&times;8 ft</code> (or <code>4&times;12 ft</code>) gypsum board on wood framing, running sheets <strong>horizontally perpendicular to the studs</strong> delivers three mechanical benefits: every sheet spans multiple studs to bridge minor lumber crown, the continuous factory-tapered horizontal seam is vastly easier to hide flat than upright butt joints, and you cut total linear taping feet by roughly 25%.</p>\n        <p>Always hang the <strong>ceiling first</strong> so wall sheets press up snug beneath ceiling edges, supporting the perimeter. Keep wall sheets <code>1/2 inch</code> above concrete slabs to block floor moisture wicking.</p>\n\n        <h2>2. IRC Table R702.3.5 Screw Spacing &amp; Edge Limits</h2>\n        <ul>\n            <li><strong>Walls (16\" O.C.):</strong> Max <code>16 inches</code> O.C. in the field; max <code>8 inches</code> O.C. along sheet edges (kept at least <code>3/8 inch</code> back from cut/tapered edges).</li>\n            <li><strong>Ceilings (16\" O.C.):</strong> Max <code>12 inches</code> O.C. in the field; max <code>7 to 8 inches</code> O.C. along edges (or pair with construction adhesive on joists to slash fastener pops).</li>\n            <li><strong>Staggered Seams:</strong> Never align vertical end joints on opposite sides of a wall or across adjacent rows—stagger by at least one stud bay (<code>16\"</code> or <code>24\"</code>) to avoid continuous crack planes.</li>\n        </ul>\n\n        <h2>3. The Paper-Skin Rule (Dimple Depth)</h2>\n        <p>A drywall screw holds the board strictly by pinching the <strong>heavy outer kraft paper</strong>—the gypsum chalk core itself has almost zero shear resistance! Using a proper <code>#2</code> Phillips dimpler bit, drive the head roughly <code>1/32\"</code> below the surface without ripping the paper. If a screw punches through the paper, leave it out or remove it and drive a fresh screw <code>1-1/2\"</code> away.</p>\n        <p>Estimate exact 4x8 gypsum sheets, 1-sided or 2-sided partition coverage, screw boxes, and joint compound inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "hidden-plumbing-leak-diagnostics-water-meter-spin-test-toilet-dye",
-      "title": "Hidden Plumbing Leak Diagnostics: The Water Meter Spin Test & Silent Toilet Flap Trap",
-      "hero_img": "assets/ho10_fugas_agua_ocultas_llave_paso.webp",
-      "hero_caption": "A silent worn toilet flapper leaking just 1/2 gallon per minute wastes 21,600 gallons a month—learn the 15-minute zero-cost water meter test to catch slab leaks early.",
-      "summary": "Sky-high water bills or unexplained damp baseboards? Learn how to run a zero-cost water meter sweep-hand leak test, isolate indoor vs. outdoor yard leaks, and spot failing toilet flappers.",
-      "keywords": "hidden water leak test meter spin, silent toilet flapper dye test, isolate slab leak main shutoff valve, high water bill troubleshooting",
-      "faq_q": "How can you check for a hidden plumbing leak in your home in 15 minutes without tools?",
-      "faq_a": "Turn off every faucet, ice maker, washing machine, and irrigation valve inside and outside your house. Walk out to your street water meter box, note the exact position of the small red or black low-flow leak indicator triangle/dial, and wait 15 minutes without using any water. If that low-flow dial spins or advances even slightly, water is actively leaking somewhere downstream of the meter.",
-      "body_html": "<p>A burst pipe under a kitchen sink announces itself immediately, whereas a pinhole under a concrete slab or a silently weeping toilet tank can drain <strong>tens of thousands of gallons</strong> before a massive water bill arrives in the mail.</p>\n\n        <h2>1. Step 1: The Zero-Cost Water Meter Triangle Test</h2>\n        <ol>\n            <li>Shut off all water-using appliances (including refrigerator ice makers and automatic lawn sprinklers).</li>\n            <li>Open your curbside water meter lid and look closely at the small triangular or star-shaped <strong>Low-Flow Leak Indicator</strong> on the meter face.</li>\n            <li>If it is rotating slowly right now—or if the main needle moves after waiting 15 to 30 minutes—you have an active leak.</li>\n        </ol>\n\n        <h2>2. Step 2: Isolate House vs. Underground Yard Main</h2>\n        <p>Walk inside and close your home's <strong>Main Shut-Off Valve</strong> (usually in the garage, basement, or utility closet). Return to the street meter and watch the low-flow dial again:</p>\n        <ul>\n            <li><strong>Meter Stops Completely:</strong> Your underground yard pipe is intact; the leak is <strong>inside the house</strong>.</li>\n            <li><strong>Meter Keeps Spinning:</strong> The leak is buried in the <strong>underground service line</strong> between the street meter and your house foundation!</li>\n        </ul>\n\n        <h2>3. Step 3: Catch the #1 Silent Culprit (Toilet Flappers)</h2>\n        <p>Before tearing into drywall, drop <strong>5 to 10 drops of dark food coloring</strong> (blue or red) into every toilet tank around the house—wait 20 minutes without flushing. If colored water seeps into the clean toilet bowl, a degraded <code>$8</code> rubber flapper valve is silently dumping treated water straight into the sewer 24 hours a day.</p>\n        <p>Monitor plumbing slopes, water pressure checks, and emergency home maintenance guides offline inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -997,18 +1000,6 @@
       "faq_q": "Why do refrigerators need a 3-to-5 minute restart delay protector after a brief power outage?",
       "faq_a": "While a refrigerator runs, refrigerant pressure on the discharge side of the compressor sits above 150 PSI while the suction side sits near 15 PSI. If power flickers off and snaps back on within seconds, the compressor motor cannot overcome that locked high pressure differential. The rotor stalls at Locked Rotor Amps (5x to 8x normal current), overheating the motor windings and tripping thermal overloads until insulation fails.",
       "body_html": "<p>During summer grid strain or stormy evenings, lights often blink off for two seconds and snap back on—or sag down to dim yellow brownout voltage. Homeowners see the fridge light turn right back on and assume everything is fine, unaware that those rapid flickers quietly torture the most expensive part in the kitchen: the <strong>Hermetic Compressor</strong>.</p>\n\n        <h2>1. The High-Side Pressure Lockout Physics</h2>\n        <p>Inside your refrigerator's sealed copper loop, the compressor acts as a high-pressure piston pump creating a massive pressure difference between the hot condenser coils and cold evaporator coils. When power cuts out normally via the thermostat, the system rests for 10 to 20 minutes while pressure equalizes through the capillary tube.</p>\n        <p>If a grid flicker cuts power for 3 seconds and snaps voltage straight back on before pressure equalizes, the small single-phase motor tries to push its piston against a solid wall of <code>150+ PSI</code> gas. It stalls instantly at <strong>Locked Rotor Amps (LRA)</strong>—drawing 5 to 8 times normal current and baking internal winding enamel.</p>\n\n        <h2>2. Why Brownouts (Low Voltage) Are Worse Than Surges</h2>\n        <p>Unlike sensitive microchips harmed by spikes, induction motors are killed by <strong>Undervoltage (Brownouts)</strong>. Because mechanical shaft power equals <code>Volts &times; Amps</code>, when grid voltage drops from <code>120V</code> down to <code>92V</code> (or <code>230V</code> down to <code>175V</code>), the compressor draws wildly elevated current just to keep spinning—burning start relays and windings.</p>\n\n        <h2>3. The $20 Fix: Voltage Protector with 3-to-5 Minute Delay</h2>\n        <p>Plug every fridge, chest freezer, and RV shore connection into an appliance-grade <strong>Under/Over-Voltage Protector</strong> equipped with two mandatory safeguards: automatic cutoff if voltage drifts outside safe bounds (e.g. <code>&lt; 95V</code> or <code>&gt; 135V</code> on 120V grids) AND a strict <strong>3-to-5 minute equalization delay timer</strong> before re-energizing.</p>\n        <p>Protect both RV shore pedestals and home appliances using our voltage, inverter, and survival checklists inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "mppt-vs-pwm-solar-charge-controllers-buck-converter-efficiency",
-      "title": "MPPT vs. PWM Solar Charge Controllers: How Buck Conversion Unlocks 30% More Harvest",
-      "hero_img": "assets/so07_regulador_solar_mppt_vs_pwm.webp",
-      "hero_caption": "A PWM controller drags an 18V or 36V solar panel straight down to battery voltage—an MPPT buck converter trades excess panel voltage for extra charging amps.",
-      "summary": "Stop wasting roof solar wattage on outdated PWM regulators. Learn the DC-DC buck-converter physics behind MPPT tracking, why stringing panels in series slashes wire costs, and cold-morning headroom.",
-      "keywords": "MPPT vs PWM solar charge controller explained, solar panel buck converter extra amps, series string solar Voc headroom, off grid solar sizing",
-      "faq_q": "Why does an MPPT solar charge controller generate up to 30% more power than a PWM controller?",
-      "faq_a": "A PWM controller acts like a fast electronic switch connecting solar panels straight to the battery—clamping panel voltage down to ~13.5V and wasting all excess voltage headroom above battery level as uncollected power. An MPPT controller functions as a smart DC-to-DC buck converter: it lets panels operate at their optimal peak power voltage (e.g., 36V) and steps voltage down to ~14V while boosting output charging Amps proportionally.",
-      "body_html": "<p>Wiring a <code>400W</code> residential rooftop solar panel (<code>Vmp &approx; 34V</code>) onto a <code>12V</code> battery through a cheap <code>$20 PWM</code> charge controller is like driving a sports car stuck permanently in first gear—you lose nearly <strong>60% of your panel's rated power</strong> before a single watt reaches the battery!</p>\n\n        <h2>1. PWM: The Simple Voltage Clamp</h2>\n        <p>A <strong>Pulse Width Modulation (PWM)</strong> controller contains no voltage transformer. When switched closed, it pulls panel operating voltage straight down to match the battery terminals (say, <code>13.2V</code>). On a <code>200W</code> 12V-nominal panel rated at <code>18.5V Vmp &times; 10.8A Imp</code>, the panel still only pushes ~<code>10.8A</code>—delivering just <code>13.2V &times; 10.8A = 142 Watts</code>. The remaining 58 Watts evaporate unharvested.</p>\n\n        <h2>2. MPPT: Smart DC-to-DC Buck Conversion</h2>\n        <p>A <strong>Maximum Power Point Tracking (MPPT)</strong> controller sweeps the solar array's IV curve continuously to lock onto peak wattage (<code>Vmp &times; Imp = 200W</code>), then uses high-frequency inductors to convert excess volts into <strong>extra charging current</strong>:</p>\n        <p><code>200W / 13.2V &times; 96% efficiency &approx; 14.5 Amps</code>—recovering up to <strong>30% more daily energy</strong>, especially on chilly mornings and cloudy afternoons when panel voltage peaks.</p>\n\n        <h2>3. Bonus Advantage: Thinner Roof Cables</h2>\n        <p>Because MPPT controllers accept high input voltages (<code>100V</code> to <code>250V DC</code>), you can wire rooftop panels in <strong>series</strong>—doubling or tripling string voltage while cutting solar roof wire current and voltage drop dramatically! Just verify that total string Open-Circuit Voltage (<code>Voc</code>) corrected for your coldest winter dawn stays safely below the MPPT's maximum voltage limit.</p>\n        <p>Calculate optimal PV array cable gauges and percentage drop cleanly in DC mode inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1483,9 +1474,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-10",
-    "carpentry_blog": "2026-12-10",
-    "rv_camper_blog": "2026-12-10",
+    "electric_blog": "2026-12-11",
+    "carpentry_blog": "2026-12-11",
+    "rv_camper_blog": "2026-12-11",
     "country_radio_blog": "2026-12-07",
     "christmas_radio_blog": "2026-12-10",
     "radios_mexico_blog": "2026-12-05"
