@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-11",
-  "last_blog": "electric_blog",
-  "last_run_at": "2026-12-11T03:32:49.852275-03:00",
-  "remaining_count": 52,
+  "last_published": "2026-12-12",
+  "last_blog": "radios_mexico_blog",
+  "last_run_at": "2026-12-12T03:30:03.715055-03:00",
+  "remaining_count": 48,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -842,6 +842,42 @@
       "published_at": "2026-12-11T03:32:49.852275-03:00",
       "url": "https://pbideasvirtuales.github.io/electric_blog/mppt-vs-pwm-solar-charge-controllers-buck-converter-efficiency.html",
       "remaining_after": 52
+    },
+    {
+      "slug": "hanging-4x8-drywall-sheets-screw-spacing-dimple-depth-irc-r702",
+      "title": "Hanging 4x8 Drywall Sheets: Horizontal vs. Vertical Layout, IRC Spacing & Screw Dimples",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-12",
+      "published_at": "2026-12-12T03:30:03.715055-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/hanging-4x8-drywall-sheets-screw-spacing-dimple-depth-irc-r702.html",
+      "remaining_after": 48
+    },
+    {
+      "slug": "refrigerator-brownout-voltage-protector-compressor-restart-delay-timer",
+      "title": "Refrigerator Brownout Protection: Why Rapid Power Flickers Burn Out Hermetic Compressors",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-12",
+      "published_at": "2026-12-12T03:30:03.715055-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/refrigerator-brownout-voltage-protector-compressor-restart-delay-timer.html",
+      "remaining_after": 48
+    },
+    {
+      "slug": "solar-pv-mc4-connectors-cross-mating-fire-risk-nec-690-33",
+      "title": "Solar PV Cable & MC4 Connectors: Why Mixing 'Compatible' Brands Causes Rooftop Fires (NEC 690.33)",
+      "blog": "electric_blog",
+      "published_date": "2026-12-12",
+      "published_at": "2026-12-12T03:30:03.715055-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/solar-pv-mc4-connectors-cross-mating-fire-risk-nec-690-33.html",
+      "remaining_after": 48
+    },
+    {
+      "slug": "jose-alfredo-jimenez-el-poeta-que-nunca-supo-tocar-un-instrumento",
+      "title": "El Misterio de José Alfredo Jiménez: Componer Mil Himnos Universales Sin Saber Tocar Ni Una Nota",
+      "blog": "radios_mexico_blog",
+      "published_date": "2026-12-12",
+      "published_at": "2026-12-12T03:30:03.715055-03:00",
+      "url": "https://pbideasvirtuales.github.io/radios_mexico_blog/jose-alfredo-jimenez-el-poeta-que-nunca-supo-tocar-un-instrumento.html",
+      "remaining_after": 48
     }
   ],
   "queue": [
@@ -856,18 +892,6 @@
       "faq_q": "Why is Jimmie Rodgers universally revered as 'The Father of Country Music'?",
       "faq_a": "Rather than singing stiff old-world mountain ballads, Jimmie Rodgers fused African-American railway blues chord progressions, jazz horns, Hawaiian steel slide, and his playful 'Blue Yodel' cry—inventing the restless working-man solo troubadour persona copied by Hank Williams, Johnny Cash, and Merle Haggard.",
       "body_html": "\n        <p>Almost every enduring country singer—from Hank Williams and Gene Autry down to Johnny Cash and Willie Nelson—points straight upward along their musical family tree toward a lean railroader coughing onto a 1927 studio floor: <strong>Jimmie Rodgers</strong>, known forever as <em>The Singing Brakeman</em>.</p>\n\n        <h2>1. Born Along Muddy Southern Boxcars</h2>\n        <p>At age fourteen, Meridian, Mississippi native Jimmie signed onto New Orleans &amp; Northeastern rail gangs hauling water buckets alongside Black gandy-dancers pounding tracks. Learning open-chord guitar tunings and gritty 12-bar blues rhythms directly off railroad boxcars, Rodgers didn't discriminate by genre—wrapping hobo ballads, jazz clarinets (including a young Louis Armstrong session!), and sudden high haunting Swiss-style falsetto cries into what America stamped <strong>\"Blue Yodels.\"</strong></p>\n\n        <h2>2. Recording on a Cot to Save His Family Before Passing</h2>\n        <p>Stricken with devastating tuberculosis at 27 that forced him off rail brakes, Jimmie raced fiercely against death between 1927 and May 1933—recording over 110 unforgettable sides in barely six years. Weakened down to 110 pounds during his final New York studio days, he insisted engineers haul a nurse's cot straight behind the microphone so he could lay down <em>\"Years Ago\"</em> between rests, dying just thirty-six hours later at age 35—securing royalties for his daughter and laying the unshakable stone on which the Country Music Hall of Fame still stands.</p>\n        <p>Explore the roots chronicles and timeless stations keeping this frontier spirit singing 24/7 on <strong>Country Radio: Live Music</strong>.</p>\n        "
-    },
-    {
-      "blog": "radios_mexico_blog",
-      "slug": "jose-alfredo-jimenez-el-poeta-que-nunca-supo-tocar-un-instrumento",
-      "title": "El Misterio de José Alfredo Jiménez: Componer Mil Himnos Universales Sin Saber Tocar Ni Una Nota",
-      "hero_img": "assets/ley15_josealfredojimenez_reydolores.webp",
-      "hero_caption": "Hijo de Dolores Hidalgo, Guanajuato, José Alfredo silbaba sus versos completos en cantinas y servilletas sin leer jamás una partitura musical.",
-      "summary": "Ni guitarra ni piano ni solfeo académico: conoce cómo el ex-mesero y ex-portero de futbol de Guanajuato revolucionó la canción ranchera con el silbido más inspirado de México.",
-      "keywords": "Jose Alfredo Jimenez biografia sin instrumento, El Rey Dolores Hidalgo historia canciones, musica ranchera mexicana clasica, radios de guanajuato mexico",
-      "faq_q": "¿Cómo componía sus grandes éxitos musicales José Alfredo Jiménez si no tocaba guitarra ni piano?",
-      "faq_a": "José Alfredo poseía un oído melódico privilegiado. Escribía letras intensas de puño y letra sobre servilletas o recibos, memorizaba la melodía completa en su cabeza y se la tarareaba o silbaba directamente a arreglistas profesionales como Rubén Fuentes o los hermanos Záizar para que anotaran los acordes del mariachi.",
-      "body_html": "\n        <p>En cualquier conservatorio musical del mundo parece un imposible absoluto: escribir más de <strong>mil canciones</strong> traducidas y cantadas hasta en Japón, Europa y toda Latinoamérica sin dominar jamás tres acordes básicos de guitarra ni distinguir una clave de sol en un pentagrama. Ese misterio prodigioso llevó nombre y apellido de pueblo: <strong>José Alfredo Jiménez</strong>.</p>\n\n        <h2>1. Mesero de Tenampa y Portero Antes Que Rey</h2>\n        <p>Nacido en la cuna de la Independencia (<strong>Dolores Hidalgo, Guanajuato</strong>), tras perder a su padre boticario siendo niño, el joven José Alfredo emigró a la capital trabajando en todo: lavaplatos, mesero en el mítico restaurante <em>La Sirena</em> (y cercano al entorno mariachero de Garibaldi) e incluso defendiendo el arco como <strong>portero profesional</strong> en la primera división del Marte y Oviedo al lado de Antonio \"La Tota\" Carbajal!</p>\n\n        <h2>2. Silbando Obra Maestra Tras Obra Maestra</h2>\n        <p>Mientras caminaba de madrugada por avenidas capitalinas o servía mesas, versos enteros le estallaban de golpe en el pecho: <em>\"Con dinero y sin dinero, hago siempre lo que quiero...\"</em> o la desgarradora dignidad de <em>\"Ella\"</em>.</p>\n        <ul>\n            <li>Anotaba poemas crudos, directos y filosóficos sin palabras rebuscadas.</li>\n            <li>Sentado junto al brillante arreglista del Mariachi Vargas, <strong>Rubén Fuentes</strong>, José Alfredo simplemente <strong>silbaba la tonada entera</strong> especificando dónde entraban las trompetas tristes o los violines dulces! El propio Fuentes confesó años después que sus melodías desafiaban armonías escolares con una belleza instintiva irrepetible.</li>\n        </ul>\n        <p>Lleva las guitarras y los gritos del Rey a cada tarde en tu teléfono escuchando las mejores estaciones regionales en <strong>Radios de México FM AM En Vivo</strong>.</p>\n        "
     },
     {
       "blog": "country_radio_blog",
@@ -967,18 +991,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "hanging-4x8-drywall-sheets-screw-spacing-dimple-depth-irc-r702",
-      "title": "Hanging 4x8 Drywall Sheets: Horizontal vs. Vertical Layout, IRC Spacing & Screw Dimples",
-      "hero_img": "assets/te33_hanging_drywall_sheets_screws.webp",
-      "hero_caption": "Tearing the outer paper face destroys a drywall screw's holding power by over 75%—set your clutch bit to leave an unbroken 1/32-inch dimple.",
-      "summary": "Eliminate cracked butt joints, sagging ceilings, and popping screw heads. Master horizontal perpendicular drywall hanging, IRC R702.3.5 fastener spacing, and paper-intact dimpling.",
-      "keywords": "drywall screw spacing IRC R702.3.5, horizontal vs vertical drywall hanging, drywall dimple depth paper tear, 4x8 sheetrock layout",
-      "faq_q": "Should 4x8 drywall sheets be hung horizontally or vertically on wood-framed walls?",
-      "faq_a": "On standard residential wood-framed walls (8 to 9 feet tall), hanging drywall horizontally (perpendicular to the vertical studs) is superior because it bridges slight stud bow across multiple framing members, minimizes visible vertical butt joints, and places the factory-tapered seam conveniently at waist height for cleaner taping.",
-      "body_html": "<p>Bad drywall installation ruins the work of even the finest taper and painter. If sheets are hung carelessly, butt joints telegraph through semi-gloss paint like speed bumps and screw heads pop right through fresh primer six months later.</p>\n\n        <h2>1. Why Horizontal Hanging Beats Vertical on Wood Walls</h2>\n        <p>When hanging <code>4&times;8 ft</code> (or <code>4&times;12 ft</code>) gypsum board on wood framing, running sheets <strong>horizontally perpendicular to the studs</strong> delivers three mechanical benefits: every sheet spans multiple studs to bridge minor lumber crown, the continuous factory-tapered horizontal seam is vastly easier to hide flat than upright butt joints, and you cut total linear taping feet by roughly 25%.</p>\n        <p>Always hang the <strong>ceiling first</strong> so wall sheets press up snug beneath ceiling edges, supporting the perimeter. Keep wall sheets <code>1/2 inch</code> above concrete slabs to block floor moisture wicking.</p>\n\n        <h2>2. IRC Table R702.3.5 Screw Spacing &amp; Edge Limits</h2>\n        <ul>\n            <li><strong>Walls (16\" O.C.):</strong> Max <code>16 inches</code> O.C. in the field; max <code>8 inches</code> O.C. along sheet edges (kept at least <code>3/8 inch</code> back from cut/tapered edges).</li>\n            <li><strong>Ceilings (16\" O.C.):</strong> Max <code>12 inches</code> O.C. in the field; max <code>7 to 8 inches</code> O.C. along edges (or pair with construction adhesive on joists to slash fastener pops).</li>\n            <li><strong>Staggered Seams:</strong> Never align vertical end joints on opposite sides of a wall or across adjacent rows—stagger by at least one stud bay (<code>16\"</code> or <code>24\"</code>) to avoid continuous crack planes.</li>\n        </ul>\n\n        <h2>3. The Paper-Skin Rule (Dimple Depth)</h2>\n        <p>A drywall screw holds the board strictly by pinching the <strong>heavy outer kraft paper</strong>—the gypsum chalk core itself has almost zero shear resistance! Using a proper <code>#2</code> Phillips dimpler bit, drive the head roughly <code>1/32\"</code> below the surface without ripping the paper. If a screw punches through the paper, leave it out or remove it and drive a fresh screw <code>1-1/2\"</code> away.</p>\n        <p>Estimate exact 4x8 gypsum sheets, 1-sided or 2-sided partition coverage, screw boxes, and joint compound inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "type-x-firecode-drywall-vs-greenboard-vs-cement-backer-board-rules",
       "title": "Type X Fire-Code Drywall vs. Greenboard vs. Cement Backer Board: Where Each Is Legal",
       "hero_img": "assets/te35_greenboard_firecode_cement_board.webp",
@@ -988,18 +1000,6 @@
       "faq_q": "Is moisture-resistant greenboard allowed behind shower or tub surround tile?",
       "faq_a": "No. Under modern building codes (IRC R702.4.2), standard paper-faced moisture-resistant gypsum ('greenboard') is prohibited as a tile backer in wet areas like tub/shower surrounds and steam rooms because persistent vapor softens the paper and gypsum core, causing tile delamination and black mold. Use Portland cement backer board, fiber-cement board, or coated foam waterproof backer panels.",
       "body_html": "<p>Every drywall aisle stocks white, green, purple, and rough gray sheets—and mixing them up causes failed final inspections or moldy bathroom teardowns within two years. Knowing the exact chemistry inside each panel keeps your project compliant and waterproof.</p>\n\n        <h2>1. Type X (5/8\" Fire-Rated Gypsum) — Mandatory in Garages</h2>\n        <p>Standard <code>1/2\"</code> drywall burns through rapidly once paper chars. <strong>5/8\" Type X gypsum board</strong> embeds non-combustible <strong>glass fibers</strong> throughout the core so the panel stays intact for a full <strong>1-hour fire-resistance rating</strong> (when installed per UL/IRC R302.6). Residential codes strictly require <code>5/8\" Type X</code> on attached garage walls separating living spaces and on ceilings beneath habitable bedrooms above a garage.</p>\n\n        <h2>2. Greenboard &amp; Purple Board — Damp Walls Only</h2>\n        <p>Moisture-resistant drywall uses wax-impregnated gypsum and treated paper to handle humid air in powder rooms, laundry rooms, or kitchen walls outside direct spray zones. However, paper still feeds mold if soaked continuously—never use greenboard inside a tiled shower alcove or on sag-prone <code>24\" O.C.</code> ceilings unless specifically rated sag-resistant.</p>\n\n        <h2>3. Cement Backer Board — The True Wet-Zone Base</h2>\n        <p>In showers and tub surrounds, <strong>Cement Backer Board</strong> (e.g. WonderBoard / Durock) combines Portland cement, sand, and fiberglass mesh with zero paper food for mold. Remember: cement board is <strong>water-durable, NOT waterproof</strong>! Water passes right through cement pores, so you must either staple a <code>6-mil</code> poly sheet behind it OR roll a liquid waterproofing membrane (like RedGard or Kerdi) across the front before setting porcelain tile.</p>\n        <p>Calculate 4x8 wall sheets, cement board panels, and fasteners cleanly inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "refrigerator-brownout-voltage-protector-compressor-restart-delay-timer",
-      "title": "Refrigerator Brownout Protection: Why Rapid Power Flickers Burn Out Hermetic Compressors",
-      "hero_img": "assets/ho13_sobretension_protectores_heladera.webp",
-      "hero_caption": "Restarting a refrigerator compressor 5 seconds after a power flicker slams the piston against trapped high-side refrigerant pressure—stalling the rotor and cooking windings.",
-      "summary": "A power surge isn't the only threat to your fridge or freezer. Understand locked-rotor current during brownouts, high head-pressure restarts, and why a 3-to-5 minute delay timer saves motors.",
-      "keywords": "refrigerator surge protector delay timer, brownout low voltage compressor burnout, locked rotor amps refrigerator restart delay, undervoltage protection",
-      "faq_q": "Why do refrigerators need a 3-to-5 minute restart delay protector after a brief power outage?",
-      "faq_a": "While a refrigerator runs, refrigerant pressure on the discharge side of the compressor sits above 150 PSI while the suction side sits near 15 PSI. If power flickers off and snaps back on within seconds, the compressor motor cannot overcome that locked high pressure differential. The rotor stalls at Locked Rotor Amps (5x to 8x normal current), overheating the motor windings and tripping thermal overloads until insulation fails.",
-      "body_html": "<p>During summer grid strain or stormy evenings, lights often blink off for two seconds and snap back on—or sag down to dim yellow brownout voltage. Homeowners see the fridge light turn right back on and assume everything is fine, unaware that those rapid flickers quietly torture the most expensive part in the kitchen: the <strong>Hermetic Compressor</strong>.</p>\n\n        <h2>1. The High-Side Pressure Lockout Physics</h2>\n        <p>Inside your refrigerator's sealed copper loop, the compressor acts as a high-pressure piston pump creating a massive pressure difference between the hot condenser coils and cold evaporator coils. When power cuts out normally via the thermostat, the system rests for 10 to 20 minutes while pressure equalizes through the capillary tube.</p>\n        <p>If a grid flicker cuts power for 3 seconds and snaps voltage straight back on before pressure equalizes, the small single-phase motor tries to push its piston against a solid wall of <code>150+ PSI</code> gas. It stalls instantly at <strong>Locked Rotor Amps (LRA)</strong>—drawing 5 to 8 times normal current and baking internal winding enamel.</p>\n\n        <h2>2. Why Brownouts (Low Voltage) Are Worse Than Surges</h2>\n        <p>Unlike sensitive microchips harmed by spikes, induction motors are killed by <strong>Undervoltage (Brownouts)</strong>. Because mechanical shaft power equals <code>Volts &times; Amps</code>, when grid voltage drops from <code>120V</code> down to <code>92V</code> (or <code>230V</code> down to <code>175V</code>), the compressor draws wildly elevated current just to keep spinning—burning start relays and windings.</p>\n\n        <h2>3. The $20 Fix: Voltage Protector with 3-to-5 Minute Delay</h2>\n        <p>Plug every fridge, chest freezer, and RV shore connection into an appliance-grade <strong>Under/Over-Voltage Protector</strong> equipped with two mandatory safeguards: automatic cutoff if voltage drifts outside safe bounds (e.g. <code>&lt; 95V</code> or <code>&gt; 135V</code> on 120V grids) AND a strict <strong>3-to-5 minute equalization delay timer</strong> before re-energizing.</p>\n        <p>Protect both RV shore pedestals and home appliances using our voltage, inverter, and survival checklists inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1024,18 +1024,6 @@
       "faq_q": "Should a Carbon Monoxide (CO) detector be mounted near the floor or higher up on the wall?",
       "faq_a": "Contrary to the myth that CO sinks like propane, carbon monoxide has a molecular weight of 28.01 g/mol—nearly identical to dry air (28.97 g/mol). CO mixes evenly throughout warm room air and slightly rises in warm flue plumes. Under NFPA 72 guidelines, mount CO alarms at chest-to-eye height or on the ceiling (checking manufacturer instructions) near sleeping areas, rather than hiding them behind furniture on the floor.",
       "body_html": "<p>Known everywhere as the <em>\"Silent Killer,\"</em> <strong>Carbon Monoxide (CO)</strong> is colorless, odorless, tasteless, and non-irritating—meaning victims slip smoothly from mild fatigue into unconsciousness without ever coughing or smelling smoke.</p>\n\n        <h2>1. Blue Flame vs. Orange Flame (Combustion Chemistry)</h2>\n        <p>When natural gas, propane, wood, or diesel burns with ample oxygen, carbon reacts completely into harmless <code>CO&#8322;</code> and water vapor—burning with a crisp, steady <strong>blue flame</strong>. Starve that burner of fresh intake air, clog the heat exchanger with dust, or vent combustion fumes into a poorly drafted chimney, and incomplete combustion produces deadly <strong>CO</strong> alongside lazy yellow/orange soot flames.</p>\n\n        <h2>2. Real Exposure Limits &amp; Symptoms (EPA / ASHRAE / OSHA)</h2>\n        <table style=\"width:100%; border-collapse: collapse; margin: 16px 0;\">\n            <thead>\n                <tr style=\"background: rgba(16, 185, 129, 0.15); text-align: left;\">\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Concentration (PPM)</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Agency Benchmark / Physiological Impact</th>\n                </tr>\n            </thead>\n            <tbody>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>9 ppm</code> (8-hr avg)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">EPA &amp; ASHRAE maximum safe indoor residential target</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>35 ppm</code> (1-hr max)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">EPA 1-hour ambient limit / NIOSH 8-hr TWA limit</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>200 ppm</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Headache, fatigue, dizziness &amp; nausea within 2–3 hours</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>400–800+ ppm</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Life-threatening within 1–3 hours; rapid unconsciousness above 800 ppm</td>\n                </tr>\n            </tbody>\n        </table>\n\n        <h2>3. Essential Safety Rules for Homes &amp; Campers</h2>\n        <ul>\n            <li><strong>Never Run Generators Near Windows or Under Awnings:</strong> Keep portable generators at least <strong>20 feet</strong> outdoors downwind of doors and vents.</li>\n            <li><strong>Check Detector Expiration Dates:</strong> Electrochemical CO sensors wear out after <strong>5 to 7 years</strong> (or 10 years on newer sealed models)—press the test button monthly and replace expired units immediately.</li>\n            <li><strong>Separate LP Gas &amp; CO Alarms in RVs:</strong> Propane is heavier than air and requires a detector mounted near the <strong>floor</strong>; CO mixes evenly in air and belongs higher near sleeping bunks.</li>\n        </ul>\n        <p>Review gas, heater altitude, and ventilation safety checklists anytime offline inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "solar-pv-mc4-connectors-cross-mating-fire-risk-nec-690-33",
-      "title": "Solar PV Cable & MC4 Connectors: Why Mixing 'Compatible' Brands Causes Rooftop Fires (NEC 690.33)",
-      "hero_img": "assets/so10_conectores_mc4_cable_solar_uv.webp",
-      "hero_caption": "Two 'MC4-compatible' plugs from different factories may click together tightly—yet microscopic 0.1mm pin tolerance gaps overheat and ignite DC series arcs on rooftops.",
-      "summary": "Rooftop solar fires rarely start inside panels—they start inside poorly crimped or cross-mated MC4 connectors. Learn NEC 690.33 intermateability rules, UV PV wire jackets, and crimping checks.",
-      "keywords": "mixing MC4 connector brands fire hazard, NEC 690.33 intermateable PV connectors, USE-2 vs PV wire UV rating, crimping solar MC4 pins properly",
-      "faq_q": "Why does NEC 690.33 prohibit plugging two different brands of 'MC4-compatible' solar connectors together?",
-      "faq_a": "Even though knockoff plugs claim 'MC4-compatible,' subtle differences in plastic barrel dimensions, O-ring compression, and inner metal pin spring tension prevent gas-tight contact. Under thermal expansion on hot roofs, micro-gaps oxidize, raising contact resistance until sustained DC series arcs melt the housing and ignite roof decking. NEC 690.33(C) requires mating connectors to be identical brand/type unless explicitly UL-listed together.",
-      "body_html": "<p>Walk onto a commercial solar forensic investigation after a rooftop fire, and inspectors look immediately at one tiny component barely two inches long: the <strong>PV DC Connector</strong>. Out of millions of watts installed globally, cross-mated and badly crimped plugs rank at the absolute top of solar fire causes.</p>\n\n        <h2>1. The \"MC4-Compatible\" Fallacy (NEC 690.33)</h2>\n        <p>True <strong>MC4</strong> is a registered trademark of Stäubli Electrical Connectors. Dozens of third-party factories sell cheaper <em>\"MC4-compatible\"</em> plugs that physically snap onto Stäubli panel leads with a satisfying click—yet contain different alloy springs, thinner plating, and looser IP68 waterproof O-ring tolerances.</p>\n        <p>Under <strong>NEC Section 690.33(C)</strong> and UL 6703, mating different brands is a code violation unless both manufacturers publish joint intermateability listing certificates. When mismatch tolerances loosen after 500 hot-day/cold-night cycles, moisture enters, pins corrode, and <code>400V DC</code> leaps across the pin gap in a blowtorch-hot series arc.</p>\n\n        <h2>2. Crimp Rules &amp; UV-Rated PV Wire</h2>\n        <ul>\n            <li><strong>Never Pliers—Always Ratchet Crimpers:</strong> Squeezing an open-barrel solar pin with regular wire pliers creates a loose oval joint. Use a dedicated MC4 ratchet die crimper and perform a firm tug test on every finished pin.</li>\n            <li><strong>True <code>PV Wire</code> vs. Indoor Cable:</strong> Exposed roof leads must use cross-linked polyethylene (XLPE) sunlight-resistant <strong>PV Wire</strong> (or USE-2 where permitted)—standard building THHN cracks to bare copper under direct UV rays within two summers.</li>\n            <li><strong>Keep Plugs Out of Standing Water:</strong> Zip-tie connectors neatly up beneath module frames using UV-resistant stainless or nylon-12 clips so rain puddles never submerge them.</li>\n        </ul>\n        <p>Size string PV wire gauges, amperages, and DC voltage drop accurately inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "electric_blog",
@@ -1474,13 +1462,13 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-11",
-    "carpentry_blog": "2026-12-11",
-    "rv_camper_blog": "2026-12-11",
+    "electric_blog": "2026-12-12",
+    "carpentry_blog": "2026-12-12",
+    "rv_camper_blog": "2026-12-12",
     "country_radio_blog": "2026-12-07",
     "christmas_radio_blog": "2026-12-10",
-    "radios_mexico_blog": "2026-12-05"
+    "radios_mexico_blog": "2026-12-12"
   },
-  "last_radio_published": "2026-12-10",
-  "last_radio_blog": "christmas_radio_blog"
+  "last_radio_published": "2026-12-12",
+  "last_radio_blog": "radios_mexico_blog"
 }
