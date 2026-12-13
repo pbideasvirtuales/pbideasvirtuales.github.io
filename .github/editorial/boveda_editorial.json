@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-12",
-  "last_blog": "radios_mexico_blog",
-  "last_run_at": "2026-12-12T03:30:03.715055-03:00",
-  "remaining_count": 48,
+  "last_published": "2026-12-13",
+  "last_blog": "electric_blog",
+  "last_run_at": "2026-12-13T02:10:38.304175-03:00",
+  "remaining_count": 45,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -878,6 +878,33 @@
       "published_at": "2026-12-12T03:30:03.715055-03:00",
       "url": "https://pbideasvirtuales.github.io/radios_mexico_blog/jose-alfredo-jimenez-el-poeta-que-nunca-supo-tocar-un-instrumento.html",
       "remaining_after": 48
+    },
+    {
+      "slug": "type-x-firecode-drywall-vs-greenboard-vs-cement-backer-board-rules",
+      "title": "Type X Fire-Code Drywall vs. Greenboard vs. Cement Backer Board: Where Each Is Legal",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-13",
+      "published_at": "2026-12-13T02:10:38.304175-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/type-x-firecode-drywall-vs-greenboard-vs-cement-backer-board-rules.html",
+      "remaining_after": 45
+    },
+    {
+      "slug": "carbon-monoxide-incomplete-combustion-ppm-thresholds-alarm-placement",
+      "title": "Carbon Monoxide (CO) Physics: Incomplete Combustion, PPM Thresholds & Safe Alarm Placement",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-13",
+      "published_at": "2026-12-13T02:10:38.304175-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/carbon-monoxide-incomplete-combustion-ppm-thresholds-alarm-placement.html",
+      "remaining_after": 45
+    },
+    {
+      "slug": "pure-sine-vs-modified-sine-wave-inverters-thd-surge-ground-bonding",
+      "title": "Pure Sine vs. Modified Sine Inverters: THD, Surge Power &amp; Neutral-Ground Bonding Rules",
+      "blog": "electric_blog",
+      "published_date": "2026-12-13",
+      "published_at": "2026-12-13T02:10:38.304175-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/pure-sine-vs-modified-sine-wave-inverters-thd-surge-ground-bonding.html",
+      "remaining_after": 45
     }
   ],
   "queue": [
@@ -991,18 +1018,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "type-x-firecode-drywall-vs-greenboard-vs-cement-backer-board-rules",
-      "title": "Type X Fire-Code Drywall vs. Greenboard vs. Cement Backer Board: Where Each Is Legal",
-      "hero_img": "assets/te35_greenboard_firecode_cement_board.webp",
-      "hero_caption": "Using moisture-resistant 'greenboard' behind tiled showers is a costly mistake—codes prohibit paper-faced gypsum under wet shower tile in favor of cementitious backer board.",
-      "summary": "Don't fail framing or tile inspections by putting the wrong board in your garage or shower. Compare 5/8\" Type X fire-rated gypsum, moisture-resistant green/purple board, and cement backer.",
-      "keywords": "Type X drywall fire code garage IRC R302, greenboard vs cement board shower, 5/8 gypsum fire rating, wet area tile backer code",
-      "faq_q": "Is moisture-resistant greenboard allowed behind shower or tub surround tile?",
-      "faq_a": "No. Under modern building codes (IRC R702.4.2), standard paper-faced moisture-resistant gypsum ('greenboard') is prohibited as a tile backer in wet areas like tub/shower surrounds and steam rooms because persistent vapor softens the paper and gypsum core, causing tile delamination and black mold. Use Portland cement backer board, fiber-cement board, or coated foam waterproof backer panels.",
-      "body_html": "<p>Every drywall aisle stocks white, green, purple, and rough gray sheets—and mixing them up causes failed final inspections or moldy bathroom teardowns within two years. Knowing the exact chemistry inside each panel keeps your project compliant and waterproof.</p>\n\n        <h2>1. Type X (5/8\" Fire-Rated Gypsum) — Mandatory in Garages</h2>\n        <p>Standard <code>1/2\"</code> drywall burns through rapidly once paper chars. <strong>5/8\" Type X gypsum board</strong> embeds non-combustible <strong>glass fibers</strong> throughout the core so the panel stays intact for a full <strong>1-hour fire-resistance rating</strong> (when installed per UL/IRC R302.6). Residential codes strictly require <code>5/8\" Type X</code> on attached garage walls separating living spaces and on ceilings beneath habitable bedrooms above a garage.</p>\n\n        <h2>2. Greenboard &amp; Purple Board — Damp Walls Only</h2>\n        <p>Moisture-resistant drywall uses wax-impregnated gypsum and treated paper to handle humid air in powder rooms, laundry rooms, or kitchen walls outside direct spray zones. However, paper still feeds mold if soaked continuously—never use greenboard inside a tiled shower alcove or on sag-prone <code>24\" O.C.</code> ceilings unless specifically rated sag-resistant.</p>\n\n        <h2>3. Cement Backer Board — The True Wet-Zone Base</h2>\n        <p>In showers and tub surrounds, <strong>Cement Backer Board</strong> (e.g. WonderBoard / Durock) combines Portland cement, sand, and fiberglass mesh with zero paper food for mold. Remember: cement board is <strong>water-durable, NOT waterproof</strong>! Water passes right through cement pores, so you must either staple a <code>6-mil</code> poly sheet behind it OR roll a liquid waterproofing membrane (like RedGard or Kerdi) across the front before setting porcelain tile.</p>\n        <p>Calculate 4x8 wall sheets, cement board panels, and fasteners cleanly inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "cavity-wall-insulation-r-value-compression-loss-stc-acoustic-decoupling",
       "title": "Wall Insulation Physics: Why Jamming R-19 into a 2x4 Cavity Ruins Both R-Value & Soundproofing",
       "hero_img": "assets/te36_wall_insulation_r_value_acoustic.webp",
@@ -1012,30 +1027,6 @@
       "faq_q": "Does stuffing thick R-19 fiberglass insulation into a 3.5-inch 2x4 wall give you higher R-value than R-13?",
       "faq_a": "No—it wastes money and reduces insulating performance. Fiberglass works by trapping millions of microscopic still air pockets. When you compress a 6-1/4 inch R-19 batt down to 3-1/2 inches inside a 2x4 wall, you squeeze out the trapped air and increase solid glass contact conduction, reducing its effective rating to roughly R-13 while bowing drywall outward.",
       "body_html": "<p>One of the most persistent construction myths is that squeezing an oversized fiberglass batt into a shallow stud bay buys extra winter warmth. In thermal physics, insulation relies on <strong>Immobilized Air (Low Conductivity)</strong>—not fiber mass.</p>\n\n        <h2>1. The Compression Trap: R-19 Inside a 2x4 Cavity</h2>\n        <p>A standard <code>2x4</code> wall stud measures <code>3-1/2 inches</code> deep, whereas an <code>R-19</code> fiberglass batt measures <code>6-1/4 inches</code> thick. Compressing that batt by 44% squeezes out still air voids and forces glass fibers closer together, creating conductive heat paths. You end up paying more for <code>R-19</code> while achieving only about <strong>R-13</strong>—and pushing drywall faces unevenly off the studs!</p>\n        <ul>\n            <li><strong>2x4 Wall (3-1/2\"):</strong> Use purpose-fit <code>R-13</code> fiberglass or high-density <code>R-15</code> mineral wool batts.</li>\n            <li><strong>2x6 Wall (5-1/2\"):</strong> Use full-loft <code>R-19</code> to <code>R-23</code> batts—and always split batts cleanly around electrical outlet boxes rather than cramming behind them.</li>\n        </ul>\n\n        <h2>2. Acoustic STC Math: Why Framing Carries Voice Vibration</h2>\n        <p>Want a dead-quiet bedroom or home office? Packing batts inside a standard wood wall only raises <strong>Sound Transmission Class (STC)</strong> modestly (from ~<code>STC 34</code> to ~<code>STC 39</code>) because low-frequency sound waves vibrate straight through solid wood studs like drum bridges! To break <code>STC 50+</code>:</p>\n        <ol>\n            <li>Fill the cavity with dense <strong>Mineral Wool (Rockwool)</strong> to damp hollow cavity resonance.</li>\n            <li>Mechanically decouple one wall side using <strong>Resilient Channels (RC-1)</strong> or staggered <code>2x4</code> studs on a <code>2x6</code> plate.</li>\n            <li>Hang <strong>5/8\" Type X</strong> (or double drywall with acoustic damping compound) and seal perimeter gaps with acoustical caulk—a single 1/8\" gap under a baseboard wipes out 10 STC points!</li>\n        </ol>\n        <p>Size 16\" and 24\" O.C. wall bays, stud counts, and drywall layers accurately with <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "carbon-monoxide-incomplete-combustion-ppm-thresholds-alarm-placement",
-      "title": "Carbon Monoxide (CO) Physics: Incomplete Combustion, PPM Thresholds & Safe Alarm Placement",
-      "hero_img": "assets/ho16_seguridad_monoxido_ventilacion_hogar.webp",
-      "hero_caption": "Carbon monoxide binds to blood hemoglobin over 200 times more strongly than oxygen—understanding PPM limits and venting rules keeps campers and homes safe.",
-      "summary": "Why blue gas flames turn orange and lethal in winter. Review EPA and ASHRAE carbon monoxide PPM limits, symptoms by concentration, and why floor-only CO detector placement is a myth.",
-      "keywords": "carbon monoxide ppm thresholds EPA ASHRAE, incomplete combustion yellow flame CO, where to mount CO detector height, RV and home CO safety",
-      "faq_q": "Should a Carbon Monoxide (CO) detector be mounted near the floor or higher up on the wall?",
-      "faq_a": "Contrary to the myth that CO sinks like propane, carbon monoxide has a molecular weight of 28.01 g/mol—nearly identical to dry air (28.97 g/mol). CO mixes evenly throughout warm room air and slightly rises in warm flue plumes. Under NFPA 72 guidelines, mount CO alarms at chest-to-eye height or on the ceiling (checking manufacturer instructions) near sleeping areas, rather than hiding them behind furniture on the floor.",
-      "body_html": "<p>Known everywhere as the <em>\"Silent Killer,\"</em> <strong>Carbon Monoxide (CO)</strong> is colorless, odorless, tasteless, and non-irritating—meaning victims slip smoothly from mild fatigue into unconsciousness without ever coughing or smelling smoke.</p>\n\n        <h2>1. Blue Flame vs. Orange Flame (Combustion Chemistry)</h2>\n        <p>When natural gas, propane, wood, or diesel burns with ample oxygen, carbon reacts completely into harmless <code>CO&#8322;</code> and water vapor—burning with a crisp, steady <strong>blue flame</strong>. Starve that burner of fresh intake air, clog the heat exchanger with dust, or vent combustion fumes into a poorly drafted chimney, and incomplete combustion produces deadly <strong>CO</strong> alongside lazy yellow/orange soot flames.</p>\n\n        <h2>2. Real Exposure Limits &amp; Symptoms (EPA / ASHRAE / OSHA)</h2>\n        <table style=\"width:100%; border-collapse: collapse; margin: 16px 0;\">\n            <thead>\n                <tr style=\"background: rgba(16, 185, 129, 0.15); text-align: left;\">\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Concentration (PPM)</th>\n                    <th style=\"padding: 8px; border: 1px solid #334155;\">Agency Benchmark / Physiological Impact</th>\n                </tr>\n            </thead>\n            <tbody>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>9 ppm</code> (8-hr avg)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">EPA &amp; ASHRAE maximum safe indoor residential target</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>35 ppm</code> (1-hr max)</td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">EPA 1-hour ambient limit / NIOSH 8-hr TWA limit</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>200 ppm</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Headache, fatigue, dizziness &amp; nausea within 2–3 hours</td>\n                </tr>\n                <tr>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\"><code>400–800+ ppm</code></td>\n                    <td style=\"padding: 8px; border: 1px solid #334155;\">Life-threatening within 1–3 hours; rapid unconsciousness above 800 ppm</td>\n                </tr>\n            </tbody>\n        </table>\n\n        <h2>3. Essential Safety Rules for Homes &amp; Campers</h2>\n        <ul>\n            <li><strong>Never Run Generators Near Windows or Under Awnings:</strong> Keep portable generators at least <strong>20 feet</strong> outdoors downwind of doors and vents.</li>\n            <li><strong>Check Detector Expiration Dates:</strong> Electrochemical CO sensors wear out after <strong>5 to 7 years</strong> (or 10 years on newer sealed models)—press the test button monthly and replace expired units immediately.</li>\n            <li><strong>Separate LP Gas &amp; CO Alarms in RVs:</strong> Propane is heavier than air and requires a detector mounted near the <strong>floor</strong>; CO mixes evenly in air and belongs higher near sleeping bunks.</li>\n        </ul>\n        <p>Review gas, heater altitude, and ventilation safety checklists anytime offline inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "pure-sine-vs-modified-sine-wave-inverters-thd-surge-ground-bonding",
-      "title": "Pure Sine vs. Modified Sine Inverters: THD, Surge Power &amp; Neutral-Ground Bonding Rules",
-      "hero_img": "assets/so09_inversor_onda_pura_vs_modificada.webp",
-      "hero_caption": "Modified sine inverters output harsh stepped square waves exceeding 25% Total Harmonic Distortion (THD)—overheating transformer cores, microwaves, and variable-speed motors.",
-      "summary": "Why modified-sine waveforms confuse digital multimeters, roast induction motors, and require careful neutral-to-ground bonding in mobile and off-grid inverter setups.",
-      "keywords": "pure sine vs modified sine inverter THD, inverter neutral ground bonding relay, surge watts vs continuous inverter rating, off grid inverter harmonic distortion",
-      "faq_q": "Why does an AC induction motor or microwave oven overheat when powered by a modified sine wave inverter?",
-      "faq_a": "A modified sine wave is actually a stepped square wave with dead-time pauses and sharp vertical voltage transitions rich in odd harmonics (typically 25% to 40% Total Harmonic Distortion). Those high-frequency harmonics produce excessive eddy currents and magnetic hysteresis heat inside laminated motor and microwave transformer cores, cutting efficiency and burning out windings.",
-      "body_html": "<p>Two <code>2,000W</code> inverters sitting side by side on a shelf can carry wildly different price tags—and the hidden difference lives inside the <strong>waveform geometry</strong> leaving the AC outlet.</p><h2>1. Pure Sine (&lt;3% THD) vs. Modified Square Wave</h2><p>Utility grid power oscillates smoothly as a clean 50/60 Hz sine curve with Total Harmonic Distortion (THD) under 3%. A cheap <strong>Modified Sine Wave</strong> inverter simply switches DC bus voltage abruptly into flat positive, zero, and negative steps—packing 25%–40% THD into every cycle.</p><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(0,230,118,0.12); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Parameter</th><th style=\"padding:8px; border:1px solid #334155;\">Pure Sine Inverter</th><th style=\"padding:8px; border:1px solid #334155;\">Modified Sine Inverter</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>THD Distortion</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>&lt; 3%</code></td><td style=\"padding:8px; border:1px solid #334155;\"><code>25%–40%</code></td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Inductive Motors &amp; Compressors</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Cool, full torque</td><td style=\"padding:8px; border:1px solid #334155;\">Hums loudly, runs hot, loses torque</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Tool Battery Chargers / CPAP</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Safe</td><td style=\"padding:8px; border:1px solid #334155;\">Can melt input TRIACs or capacitive droppers</td></tr></tbody></table><h2>2. Continuous vs. Surge Ratings &amp; Bonding</h2><p>Inverters rate <strong>Continuous Watts</strong> (thermal limit over hours) and <strong>Surge Watts</strong> (2x capacity for milliseconds to start fridge compressors). Also verify <strong>Neutral-to-Ground (N-G) Bonding</strong>: an off-grid mobile inverter needs an internal N-G bond so downstream GFCI outlets can detect ground faults, whereas an inverter wired to a shore panel with an automatic transfer relay must open its internal bond when grid power is connected to avoid dual-bond ground loops.</p><p>Size DC inverter battery cables, Class-T fuses, and AC branch drops cleanly inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1462,9 +1453,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-12",
-    "carpentry_blog": "2026-12-12",
-    "rv_camper_blog": "2026-12-12",
+    "electric_blog": "2026-12-13",
+    "carpentry_blog": "2026-12-13",
+    "rv_camper_blog": "2026-12-13",
     "country_radio_blog": "2026-12-07",
     "christmas_radio_blog": "2026-12-10",
     "radios_mexico_blog": "2026-12-12"
