@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-14",
-  "last_blog": "country_radio_blog",
-  "last_run_at": "2026-12-14T01:21:11.745193-03:00",
-  "remaining_count": 41,
+  "last_published": "2026-12-15",
+  "last_blog": "electric_blog",
+  "last_run_at": "2026-12-15T07:45:45.027712-03:00",
+  "remaining_count": 38,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -941,6 +941,33 @@
       "published_at": "2026-12-14T01:21:11.745193-03:00",
       "url": "https://pbideasvirtuales.github.io/country_radio_blog/jimmie-rodgers-the-singing-brakeman-yodeling-railroad-revolution.html",
       "remaining_after": 41
+    },
+    {
+      "slug": "three-coat-stucco-plaster-screeding-metal-lath-weep-screed-astm-c926",
+      "title": "Three-Coat Stucco &amp; Plaster Screeding: Metal Lath Furring, Weep Screeds &amp; ASTM C926 Cure",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T07:45:45.027712-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/three-coat-stucco-plaster-screeding-metal-lath-weep-screed-astm-c926.html",
+      "remaining_after": 38
+    },
+    {
+      "slug": "mounting-heavy-tvs-cabinets-toggle-bolts-vs-stud-lag-shear-strength",
+      "title": "Mounting Heavy TVs &amp; Cabinets: Toggle Bolts vs. Plastic Anchors vs. Stud Lag Shear Math",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T07:45:45.027712-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/mounting-heavy-tvs-cabinets-toggle-bolts-vs-stud-lag-shear-strength.html",
+      "remaining_after": 38
+    },
+    {
+      "slug": "true-rms-multimeter-mastery-cat-iii-iv-safety-loz-ghost-voltage",
+      "title": "True-RMS Multimeter Mastery: CAT III/IV Safety Ratings, LoZ Mode &amp; High-Energy Fuses",
+      "blog": "electric_blog",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T07:45:45.027712-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/true-rms-multimeter-mastery-cat-iii-iv-safety-loz-ghost-voltage.html",
+      "remaining_after": 38
     }
   ],
   "queue": [
@@ -1041,18 +1068,6 @@
       "body_html": "<p>Few Christmas carols swell with such soaring emotional majesty as <strong>\"O Holy Night\"</strong>—yet behind its towering cathedral crescendo lies one of the most delightfully unexpected partnerships in music history, spanning a southern French vineyard and a lonely Massachusetts radio tower.</p>\n\n        <h2>1. A Stagecoach Poem &amp; An Opera Master (1847)</h2>\n        <p>In late 1847, the parish priest of Roquemaure in southern France asked town commissionaire and wine merchant <strong>Placide Cappeau</strong>—a man known locally more for skeptical freethinking than church attendance—to write a festive poem for Midnight Mass celebrating the church's newly restored organ. Riding a bumpy stagecoach toward Paris, Cappeau opened the Gospel of Luke and scribbled <em>\"Minuit, chrétiens\" (Cantique de Noël)</em>.</p>\n        <p>Knowing poetry needed thunderous music, Cappeau carried his lines straight to his celebrated Parisian friend <strong>Adolphe Adam</strong>—composer of the immortal ballet <em>Giselle</em> and a man of Jewish heritage who nonetheless felt deeply moved by the universal hope inside the verses. Within days, Adam crafted a dramatic melody climbing triumphantly to that unforgettable high note on <em>\"Fall on your knees!\"</em> Later translated into English in 1855 by Boston abolitionist <strong>John Sullivan Dwight</strong>—who resonated fiercely with <em>\"Chains shall He break, for the slave is our brother\"</em>—the hymn crossed the Atlantic.</p>\n\n        <h2>2. Christmas Eve 1906: Music Breaks Morse Silence Forever</h2>\n        <p>Up until December 24, 1906, radio waves carried only stark telegraph dots and dashes across ocean shipping lanes. Working at Brant Rock, Massachusetts with a high-frequency rotary alternator, inventor <strong>Reginald Fessenden</strong> switched on a microphone at 9:00 PM. Hundreds of miles offshore, stunned ship wireless operators ripped off headphones thinking they were hallucinating: first a human voice read Luke's Nativity account, and then Fessenden picked up his violin and played <strong>\"O Holy Night\"</strong> across the dark Atlantic—birthing broadcast radio itself on Christmas Eve.</p>\n        <p>Celebrate that timeless moment whenever sacred choirs and classic carols fill your home on <strong>Christmas Radio: Holiday Music</strong>.</p>"
     },
     {
-      "blog": "carpentry_blog",
-      "slug": "three-coat-stucco-plaster-screeding-metal-lath-weep-screed-astm-c926",
-      "title": "Three-Coat Stucco &amp; Plaster Screeding: Metal Lath Furring, Weep Screeds &amp; ASTM C926 Cure",
-      "hero_img": "assets/te31_wall_plaster_stucco_screeding.webp",
-      "hero_caption": "Stapling expanded metal lath flat against plywood prevents mortar embedment—furring dimples must hold lath 1/4 inch off the sheathing so scratch coats lock mechanically.",
-      "summary": "Prevent delaminating stucco walls, spiderweb shrinkage cracks, and trapped wall rot. Master ASTM C926 3-coat thickness, weep screed drainage, and hydration curing.",
-      "keywords": "three coat stucco ASTM C926, expanded metal lath furring 1/4 inch, stucco weep screed IRC R703, plaster screeding darby cure",
-      "faq_q": "Why must stucco metal lath be spaced 1/4 inch away from the exterior wall sheathing?",
-      "faq_a": "Expanded diamond metal lath must be self-furred (or mounted over furring nails) at least 1/4 inch off the weather-resistive barrier so wet scratch-coat mortar squeezes cleanly behind the steel mesh and encapsulates it completely. If lath sits flat against sheathing, mortar only coats the front face and shears off in sheets.",
-      "body_html": "<p>Traditional three-coat Portland cement stucco lasts a century when lath, drainage, and coat timing are respected—or traps rainwater and flakes off inside five years when shortcuts replace building code basics.</p><h2>1. Drainage Plane &amp; Weep Screed (IRC R703.7)</h2><p>Stucco is porous; driving rain penetrates hairline pores and drains down the back face. Install two layers of Grade D building paper (or drainable housewrap) behind self-furred <code>2.5 lb/yd&sup2;</code> or <code>3.4 lb/yd&sup2;</code> galvanized metal lath, terminating at a perforated corrosion-resistant <strong>Weep Screed</strong> seated at least <code>4 inches</code> above soil or <code>2 inches</code> above paved concrete.</p><h2>2. The Three-Coat Stack (7/8 Inch Nominal)</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(245,158,11,0.15); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Coat Layer</th><th style=\"padding:8px; border:1px solid #334155;\">Target Thickness</th><th style=\"padding:8px; border:1px solid #334155;\">Purpose &amp; Cure Window</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Scratch Coat</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>3/8&quot;</code> (10 mm)</td><td style=\"padding:8px; border:1px solid #334155;\">Encapsulates lath; combed horizontally; moist-cure 48 hrs</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Brown Coat</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>3/8&quot;</code> (10 mm)</td><td style=\"padding:8px; border:1px solid #334155;\">Screeded dead flat with straightedge; wait 7+ days before finish</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Finish Coat</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>1/8&quot;</code> (3 mm)</td><td style=\"padding:8px; border:1px solid #334155;\">Color/texture layer applied after brown coat shrinkage completes</td></tr></tbody></table><h2>3. Screeding &amp; Mist Curing</h2><p>Use an aluminum <strong>darby or feather-edge rod</strong> across screed guides to plane the brown coat true before floating. Mist scratch and brown coats lightly with water for 48 hours after set so Portland cement hydrates evenly without map cracking.</p><p>Estimate mortar sand, cement bags, wall surface area, and waste margins cleanly in <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
       "blog": "country_radio_blog",
       "slug": "patsy-cline-1961-crash-and-one-take-recording-of-crazy",
       "title": "Patsy Cline: How a Near-Fatal 1961 Wreck &amp; Crutches Forged Country's Greatest Vocal Take",
@@ -1101,18 +1116,6 @@
       "body_html": "<p>Nothing exposes sloppy framing and rushed mudding faster than morning sunlight grazing sideways across a freshly painted hallway. Industry specification <strong>GA-214 / ASTM C840</strong> defines six exact finish levels so builders and painters agree before a single knife hits the wall.</p><h2>1. GA-214 Finish Levels Compared</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(245,158,11,0.15); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Level</th><th style=\"padding:8px; border:1px solid #334155;\">Coats &amp; Spec</th><th style=\"padding:8px; border:1px solid #334155;\">Where Specified</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Level 1–2</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Tape embedded + 1 wipe coat</td><td style=\"padding:8px; border:1px solid #334155;\">Fire-rated attic plenums, garages, tile backer zones</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Level 3</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Tape + 2 coats (screws 2 coats)</td><td style=\"padding:8px; border:1px solid #334155;\">Heavy/medium knockdown textures or commercial wallcoverings</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Level 4</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Tape + 3 smooth feathered coats</td><td style=\"padding:8px; border:1px solid #334155;\">Standard flat/matte residential paint</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Level 5</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Level 4 + 100% wall skim coat</td><td style=\"padding:8px; border:1px solid #334155;\">Gloss/semi-gloss paint, tall windows, grazing LED wall washers</td></tr></tbody></table><h2>2. Paper Tape vs. Mesh &amp; Compound Chemistry</h2><p><strong>Paper tape</strong> provides immense tensile strength across butt joints and folds crisply into inside corners; embed it with All-Purpose mud (high glue content), then feather wide coats with Lightweight Topping mud for easy sanding. Use powdered <strong>Setting-Type (&ldquo;Hot Mud&rdquo;)</strong> (plaster of Paris chemical cure in 20/45/90 min) for deep gaps or fiberglass mesh patches because it cures with zero shrinkage.</p><h2>3. Zero-Cost Raking Light Check</h2><p>Before priming, hold a bare work light flat against the drywall looking down the wall plane—every ridge or hollow casts sharp shadows you can sand out cleanly in minutes instead of repainting later.</p><p>Estimate sheetrock panels, screws, and joint compound buckets accurately inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
     },
     {
-      "blog": "rv_camper_blog",
-      "slug": "mounting-heavy-tvs-cabinets-toggle-bolts-vs-stud-lag-shear-strength",
-      "title": "Mounting Heavy TVs &amp; Cabinets: Toggle Bolts vs. Plastic Anchors vs. Stud Lag Shear Math",
-      "hero_img": "assets/ho11_colgar_pesos_pared_tarugos_plomo.webp",
-      "hero_caption": "Articulating TV arms act as giant pry-bars multiplying pull-out tension on drywall anchors—structural loads belong into centered wood/steel studs or heavy-duty snap toggles.",
-      "summary": "Stop trusting cheap conical plastic wall plugs with expensive TVs and kitchen cabinets. Understand pull-out leverage vs. shear loads, snap-toggle specs, and stud nail-plate safety.",
-      "keywords": "mounting heavy TV drywall toggle bolt vs stud, articulating TV mount leverage pull out, plastic drywall anchor weight limit fail, NEC 1-1/4 inch nail plate",
-      "faq_q": "Why are standard ribbed plastic drywall anchors dangerous for articulated swing-arm TV mounts?",
-      "faq_a": "When a TV mount extends 20 inches off the wall, gravity creates a huge cantilever lever arm that multiplies outward pull-out tension on the top fasteners far beyond the TV's static weight. Standard expansion plastic plugs depend on brittle 1/2-inch gypsum chalk and easily rip straight out of hollow drywall.",
-      "body_html": "<p>Hanging a picture frame vertically pulls straight downward in <strong>shear</strong>, whereas hanging an articulating TV arm or upper kitchen cabinet adds brutal outward <strong>cantilever tension</strong> trying to pry the top screws straight out of the wall.</p><h2>1. Know Your Wall Substrate First</h2><ul><li><strong>Wood Studs (Best for Heavy Arms):</strong> Use a deep-scan stud finder (and confirm with a small finish nail or magnet on drywall screws). Pre-drill pilot holes (<code>3/16&quot;</code> for <code>5/16&quot;</code> lag screws) dead into the <strong>center</strong> of the <code>1-1/2&quot;</code> stud face so lags don't split out the edge.</li><li><strong>Hollow Drywall / Steel Studs (Snap-Toggles):</strong> Never use flared nylon plugs for cantilevered loads. Heavy-duty metal channel anchors (such as <code>1/4&quot;-20</code> SnapToggle bolts) spread clamping force across a wide steel bar behind the gypsum or C-stud flange.</li><li><strong>Brick &amp; Concrete:</strong> Drill masonry bits slightly deeper than the sleeve anchor, vacuum dust out completely, and anchor into solid brick/block web rather than soft crumbly mortar joints.</li></ul><h2>2. Hidden Wire &amp; Pipe Protection (The 1-1/4&quot; Rule)</h2><p>Under <strong>NEC 300.4</strong> and plumbing codes, wires and PEX pipes bored through stud centers sit behind steel nail plates when closer than <strong>1-1/4 inches</strong> from the stud face. Never force a lag bolt that suddenly hits solid steel resistance—you just found a protective nail plate guarding a live Romex cable or copper pipe!</p><p>Verify cabinet plumb, level alignment, and mounting spacing cleanly with <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
       "blog": "country_radio_blog",
       "slug": "ryman-auditorium-nashville-mother-church-of-country-music",
       "title": "The Ryman Auditorium: How a 1892 Riverboat Captain's Revival Tabernacle Became Country's Mother Church",
@@ -1147,18 +1150,6 @@
       "faq_q": "¿Por qué las mariposas monarca que migran a México viven mucho más tiempo que las de primavera y verano?",
       "faq_a": "Mientras las generaciones primaverales y veraniegas viven apenas de 2 a 6 semanas para reproducirse rápido, la generación otoñal —llamada 'Matusalén'— entra en diapausa reproductiva ante los días más cortos y frescos. Al ahorrar toda esa energía reproductiva, extiende su vida entre 6 y 8 meses para cruzar hasta 4,000 km rumbo a los bosques de oyamel en Michoacán y el Estado de México.",
       "body_html": "<p>Cada final de octubre y principios de noviembre, coincidiendo misteriosamente con las veladoras del <strong>Día de Muertos</strong>, millones de alas anaranjadas y negras cubren como mantos vivos los pinos y oyameles de <strong>Michoacán y el Estado de México</strong>. Ninguna de esas mariposas estuvo ahí el año anterior: son tataranietas de las últimas viajeras que partieron al norte.</p><h2>1. La Súper Generación \"Matusalén\"</h2><p>Durante la primavera y el verano, una mariposa monarca (<em>Danaus plexippus</em>) vive apenas entre <strong>2 y 6 semanas</strong>. Sin embargo, cuando los días de finales de verano se acortan en Canadá y Estados Unidos, nace una generación extraordinaria en estado de <strong>diapausa reproductiva</strong>: retrasa su madurez sexual y almacena lípidos hasta multiplicar su esperanza de vida por ocho, alcanzando <strong>6 a 8 meses</strong> para sobrevivir al vuelo épico de <strong>4,000 kilómetros</strong>.</p><h2>2. Brújula Solar en Sus Propias Antenas</h2><ul><li>Para mantener rumbo suroeste aunque el Sol se mueva de este a oeste cada hora, la monarca usa una <strong>brújula solar compensada por tiempo</strong> cuyo reloj circadiano biológico —como comprobaron neurobiólogos— reside literalmente dentro de sus <strong>antenas</strong>, complementado con magnetorrecepción en días nublados.</li><li>Al alcanzar los bosques de <strong>oyamel (<em>Abies religiosa</em>)</strong> entre <strong>2,400 y 3,600 metros de altitud</strong>, el dosel actúa como frazada térmica contra heladas nocturnas sin derretir sus reservas de grasa antes de marzo.</li></ul><p>Acompaña las rutas y tradiciones vivas de Michoacán y los 32 estados escuchando música regional en directo dentro de <strong>Radios de México FM AM En Vivo</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "true-rms-multimeter-mastery-cat-iii-iv-safety-loz-ghost-voltage",
-      "title": "True-RMS Multimeter Mastery: CAT III/IV Safety Ratings, LoZ Mode &amp; High-Energy Fuses",
-      "hero_img": "assets/so15_uso_multimetro_digital_true_rms.webp",
-      "hero_caption": "Using a cheap CAT II multimeter inside a live 240V service panel risks arc-flash explosion—and average-responding meters misread solar inverter waveforms by 20%.",
-      "summary": "Why bargain multimeters blow up on main panels, how True-RMS math fixes distorted VFD/inverter readings, and using LoZ low-impedance mode to banish phantom voltages.",
-      "keywords": "True RMS vs average responding multimeter, CAT III CAT IV safety rating panel, LoZ ghost phantom voltage test, HRC ceramic multimeter fuse",
-      "faq_q": "Why does a standard digital multimeter sometimes read 45V to 90V on a completely disconnected electrical wire?",
-      "faq_a": "Standard digital multimeters have an ultra-high 10-Megaohm input impedance, drawing virtually zero current. Parallel live wires nearby capacitively induce harmless 'ghost' or 'phantom' voltage onto floating wires that vanishes the instant any real load touches it. Engaging LoZ (Low Impedance) mode applies a tiny ~3kOhm load that drains phantom voltage cleanly to 0V.",
-      "body_html": "<p>Every toolbox holds a digital multimeter, yet few DIYers understand why a <code>$15</code> pocket meter can explode in your hand inside a main service panel—or lie by <code>30%</code> when testing a variable-speed mini-split inverter.</p><h2>1. True-RMS vs. Average-Responding</h2><p>Cheap meters sample a rectified wave and multiply by <code>1.11</code> assuming a pure utility sine wave. Feed them chopped current from a motor VFD, LED dimmer, or modified-sine inverter, and readings swing wildly low. A <strong>True-RMS</strong> meter calculates true heating power (root-mean-square) across distorted waves accurately.</p><h2>2. CAT Safety Ratings &amp; Ceramic HRC Fuses</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(0,230,118,0.12); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Category</th><th style=\"padding:8px; border:1px solid #334155;\">Impulse Protection Zone</th><th style=\"padding:8px; border:1px solid #334155;\">Safe Work Area</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>CAT II</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Appliances &amp; wall outlets</td><td style=\"padding:8px; border:1px solid #334155;\">Plug-in cords, bench electronics</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>CAT III</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Building distribution (600V+)</td><td style=\"padding:8px; border:1px solid #334155;\">Breaker panels, 3-phase feeders, fixed motors</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>CAT IV</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Utility origin / overhead feeds</td><td style=\"padding:8px; border:1px solid #334155;\">Service entrance meters, underground mains</td></tr></tbody></table><p>Always confirm sand-filled <strong>HRC Ceramic Fuses</strong> inside the Amp jacks: if you accidentally probe <code>240V</code> while leads sit in the <code>10A</code> port, glass fuses shatter into plasma fireballs, whereas ceramic fuses quench faults safely.</p><h2>3. Kill Ghost Voltage with LoZ</h2><p>Use <strong>LoZ (Low Input Impedance)</strong> mode when verifying dead branch wires in long conduit runs so capacitive coupling never fools you—and always run the 3-point Live-Dead-Live check.</p><p>Pair multimeter field diagnostics with instant cable ampacity and voltage drop calculations in <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1441,9 +1432,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-14",
-    "carpentry_blog": "2026-12-14",
-    "rv_camper_blog": "2026-12-14",
+    "electric_blog": "2026-12-15",
+    "carpentry_blog": "2026-12-15",
+    "rv_camper_blog": "2026-12-15",
     "country_radio_blog": "2026-12-14",
     "christmas_radio_blog": "2026-12-10",
     "radios_mexico_blog": "2026-12-12"
