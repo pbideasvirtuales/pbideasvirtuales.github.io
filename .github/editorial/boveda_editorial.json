@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-16",
-  "last_blog": "christmas_radio_blog",
-  "last_run_at": "2026-12-16T03:29:05.953807-03:00",
-  "remaining_count": 34,
+  "last_published": "2026-12-17",
+  "last_blog": "electric_blog",
+  "last_run_at": "2026-12-17T15:20:40.111582-03:00",
+  "remaining_count": 31,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1004,6 +1004,33 @@
       "published_at": "2026-12-16T03:29:05.953807-03:00",
       "url": "https://pbideasvirtuales.github.io/christmas_radio_blog/apollo-8-christmas-eve-1968-genesis-broadcast-from-lunar-orbit.html",
       "remaining_after": 34
+    },
+    {
+      "slug": "self-leveling-floor-underlayment-slu-subfloor-flatness-primer-rules",
+      "title": "Self-Leveling Floor Underlayment (SLU): 3/16&quot; Tile Flatness, Primer Sealing &amp; OSB Lath",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T15:20:40.111582-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/self-leveling-floor-underlayment-slu-subfloor-flatness-primer-rules.html",
+      "remaining_after": 31
+    },
+    {
+      "slug": "home-refrigerator-efficiency-dollar-bill-gasket-test-condenser-coils",
+      "title": "Home Fridge Efficiency: The Dollar-Bill Gasket Test, Dusty Condenser Coils &amp; Blackout Food Math",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T15:20:40.111582-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/home-refrigerator-efficiency-dollar-bill-gasket-test-condenser-coils.html",
+      "remaining_after": 31
+    },
+    {
+      "slug": "hunting-12v-parasitic-draws-millivolt-drop-fuse-testing-grounds",
+      "title": "Hunting 12V Parasitic Battery Drains: Millivolt Fuse Drop Testing &amp; Bad Chassis Grounds",
+      "blog": "electric_blog",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T15:20:40.111582-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/hunting-12v-parasitic-draws-millivolt-drop-fuse-testing-grounds.html",
+      "remaining_after": 31
     }
   ],
   "queue": [
@@ -1165,18 +1192,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "self-leveling-floor-underlayment-slu-subfloor-flatness-primer-rules",
-      "title": "Self-Leveling Floor Underlayment (SLU): 3/16&quot; Tile Flatness, Primer Sealing &amp; OSB Lath",
-      "hero_img": "assets/te37_self_leveling_floor_underlayment.webp",
-      "hero_caption": "Large-format 24x24 porcelain tiles demand subfloor flatness within 3/16 inch over 10 feet—skipping acrylic primer before pouring self-leveler causes pinhole craters and bond failure.",
-      "summary": "Eliminate cracked porcelain tiles, hollow grout pops, and lumpy vinyl planks. Master ANSI A108 flatness tolerances, porous slab priming, perimeter expansion foam, and OSB wire lath.",
-      "keywords": "self leveling underlayment floor primer rules, large format tile flatness 3/16 in 10 ft, pouring SLU over wood OSB metal lath, perimeter foam expansion joint",
-      "faq_q": "Why must you always apply specialized acrylic primer before pouring self-leveling underlayment over dry concrete?",
-      "faq_a": "Dry concrete acts like a thirsty sponge. If you pour fluid self-leveler directly onto unprimed concrete, the slab rapidly sucks water out of the bottom of the mix—causing air bubbles to erupt upward into volcanic pinholes while starving the cement interface of hydration water until the hardened layer delaminates.",
-      "body_html": "<p>Modern <code>12&times;24&quot;</code> and <code>24&times;48&quot;</code> porcelain tiles and rigid LVP flooring tolerate zero subfloor waves. Under <strong>TCNA / ANSI A108.02</strong>, tiles with any edge 15 inches or longer require subfloor flatness within <strong>1/8 inch in 10 feet</strong> (<code>3/16&quot;</code> max for smaller tiles)—something easily achieved with polymer-modified <strong>Self-Leveling Underlayment (SLU)</strong> if three prep rules are respected.</p><h2>1. Never Skip Primer &amp; Perimeter Foam</h2><ul><li><strong>Sealing Primer:</strong> Roll manufacturer-matched acrylic/latex primer completely over vacuumed concrete (and let cure tacky-dry per label) to block suction pinholes and lock down dust.</li><li><strong>Perimeter Isolation Strips:</strong> Staple <code>1/4&quot;</code> compressible foam sill sealer around every wall base, column, and drain pipe—otherwise expanding SLU pushes against framing and cracks down the middle.</li><li><strong>Plug Every Crack First:</strong> Fluid SLU runs like pancake batter—caulk every baseboard gap, pipe sleeve, and OSB seam first or watch expensive leveler drip into the basement ceiling below!</li></ul><h2>2. Pouring Over Plywood / OSB</h2><p>Over wooden subfloors, deflection must meet at least <code>L/360</code> first (add screws every <code>6&quot;</code> along joists), then staple <code>2.5 lb</code> galvanized diamond lath flat across primed wood—or choose fiber-reinforced gypsum/cement levelers rated specifically without lath.</p><h2>3. Working Time &amp; Spiked Rollers</h2><p>SLU stiffens in just <strong>15–20 minutes</strong>. Stage pre-measured water buckets (exact cold water ratio—never eyeball!), mix two bags continuously in rotation, spread with a gauge rake, and immediately roll with a <strong>spiked aeration roller</strong> to release trapped bubbles.</p><p>Measure floor square footage, depth dips, and bag yields accurately inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "foundation-bathroom-waterproofing-ansi-a118-10-vapor-barrier-traps",
       "title": "Waterproofing Bathrooms &amp; Foundations: ANSI A118.10 Membranes &amp; The Double-Vapor-Barrier Trap",
       "hero_img": "assets/te38_waterproofing_foundation_bathroom.webp",
@@ -1186,30 +1201,6 @@
       "faq_q": "Why should you never install both 6-mil polyethylene plastic behind cement board AND a liquid waterproof membrane over the front in a shower?",
       "faq_a": "Installing two vapor retarders on opposite faces of cement board creates a sealed 'moisture sandwich.' Any microscopic vapor or water entering through grout lines or screw penetrations gets permanently trapped between the plastic sheet and surface membrane, saturating the cement board core, rusting fasteners, and growing hidden mold.",
       "body_html": "<p>Tile and grout are <strong>not waterproof</strong>—Portland cement grout absorbs shower spray like a hard sponge, and asphalt dampproofing sprayed onto basement walls bridges zero structural cracks. Real moisture defense lives inside the continuous membrane hidden behind the finish.</p><h2>1. Shower Walls: Pick ONE Waterproof Plane</h2><p>Under <strong>IRC R702.4.2</strong> and <strong>TCNA</strong> shower assemblies, you have two legal waterproofing strategies—and mixing them causes rot:</p><ul><li><strong>Surface-Applied Membrane (Best Practice):</strong> Roll two cross-hatched coats of <strong>ANSI A118.10</strong> elastomeric liquid membrane (or adhere sheet membrane) across taped cement board joints and corners—with <strong>NO plastic vapor barrier behind the board</strong>. Measure wet film thickness with a mil gauge (usually <code>30–40 mils</code> wet) so pinholes don't leak.</li><li><strong>Behind-Board Vapor Retarder:</strong> Staple <code>6-mil</code> poly or roofing felt behind unsealed cement board overlapping into a sloped mortar pan liner—with <strong>NO surface membrane on front</strong> so moisture dries back inward.</li></ul><h2>2. The Mandatory 24-Hour Flood Test</h2><p>Never lay a single floor tile before running a <strong>24-hour flood test</strong>: insert a pneumatic test plug into the shower drain pipe, fill the pan with water right up to <code>1 inch</code> below the top of the curb, mark the exact water line with pencil, and verify zero level drop and dry subfloor framing after 24 hours.</p><h2>3. Foundation Waterproofing vs. Dampproofing (IRC R406)</h2><p>Plain asphalt tar (dampproofing) only slows soil dampness and splits if concrete hairline-cracks. Where high water tables exist, specify elastomeric waterproofing membranes paired with dimpled drainage mat and perforated footing drain tile wrapped in filter fabric.</p><p>Calculate exact shower wall square footage, cement board counts, and drainage slopes inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "home-refrigerator-efficiency-dollar-bill-gasket-test-condenser-coils",
-      "title": "Home Fridge Efficiency: The Dollar-Bill Gasket Test, Dusty Condenser Coils &amp; Blackout Food Math",
-      "hero_img": "assets/ho15_eficiencia_heladera_hogar_burletes.webp",
-      "hero_caption": "A paper bill that slides easily out of a closed refrigerator door reveals a worn magnetic gasket—leaking cold air continuously and forcing the compressor to run nonstop.",
-      "summary": "Slash refrigerator electricity bills and prevent premature compressor failure with two zero-cost maintenance checks: the dollar-bill door seal test and condenser coil vacuuming.",
-      "keywords": "refrigerator dollar bill gasket test, clean fridge condenser coils efficiency, USDA 4 hour blackout fridge food safety, fridge thermostat 37F 0F",
-      "faq_q": "How do you test if your refrigerator door seal gasket is leaking cold air without buying tools?",
-      "faq_a": "Close the refrigerator door on a crisp dollar bill (or strip of printer paper) halfway inside and halfway outside, then gently pull it outward. If the bill slips out with little or no resistance at any spot around the perimeter, the magnetic seal is flattened or warped there—allowing humid room air to infiltrate and ice over the evaporator coils.",
-      "body_html": "<p>Running 24 hours a day all year long, your kitchen refrigerator is quietly one of the largest continuous electricity consumers in the house—and two neglected zero-cost maintenance tasks routinely double its power draw and cut compressor life in half.</p><h2>1. The 60-Second Dollar-Bill Gasket Test</h2><p>Check your magnetic door seal in five spots (top, bottom, latch side, and hinge corner) using a single paper bill. Wherever the bill slides freely without tug:</p><ul><li>Wipe sticky food grime off both the rubber accordion folds and painted cabinet flange with warm soapy water.</li><li>If a vinyl gasket is merely squashed flat from shipping or age, warm it gently (never melt it!) with a hair dryer while pressing the magnetic strip flush against the frame, then hold the door shut for an hour as it cools.</li></ul><h2>2. Dust-Choked Condenser Coils</h2><p>Beneath or behind the fridge, hot copper/aluminum condenser coils must shed heat into the kitchen. Pet hair and kitchen dust weave a thick insulating blanket over those fins, driving refrigerant head pressure sky-high and forcing the compressor to run <code>90%</code> duty cycles. Unplug the fridge every 6–12 months and brush/vacuum the coils clean—zero cost, immediate watt savings.</p><h2>3. Blackout Food Safety (USDA 40&deg;F / 4-Hour Rule)</h2><p>During grid outages, keep doors strictly shut: an unopened refrigerator holds safe temperatures below <code>40&deg;F (4&deg;C)</code> for roughly <strong>4 hours</strong>, while a full freezer holds safe temps for <strong>48 hours</strong> (24 hours if half-full). Freeze plastic water jugs in empty freezer space beforehand to act as free thermal batteries!</p><p>Audit refrigerator Wh/day draws and LiFePO4 blackout backup runtimes cleanly in <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "hunting-12v-parasitic-draws-millivolt-drop-fuse-testing-grounds",
-      "title": "Hunting 12V Parasitic Battery Drains: Millivolt Fuse Drop Testing &amp; Bad Chassis Grounds",
-      "hero_img": "assets/so17_consumo_parasito_bateria_falsa_masa.webp",
-      "hero_caption": "Pulling fuses one by one wakes sleeping vehicle computers and masks drains—probing millivolts across intact blade fuse test tips pinpoints the exact leaking circuit without resetting modules.",
-      "summary": "Wake up to a dead RV chassis or starter battery every three days? Master non-invasive millivolt drop testing across ATO/Mini fuses and diagnosing corroded chassis grounds under load.",
-      "keywords": "12V parasitic draw test millivolt drop across fuse, bad chassis ground voltage drop test, dead RV battery overnight drain, CAN bus sleep mode fuse test",
-      "faq_q": "Why should you avoid pulling fuses one by one to find a parasitic battery drain in a modern vehicle or camper?",
-      "faq_a": "Pulling and re-inserting fuses repeatedly spikes power into sleeping CAN-bus control modules (radios, alarms, body computers), waking them up into full multi-amp boot cycles for 15 to 45 minutes and hiding the tiny milliamps draw you were hunting. Measuring millivolt drop across the tiny metal test pads atop intact fuses keeps every computer asleep.",
-      "body_html": "<p>Nothing ruins a weekend camping trip faster than turning the ignition key on Sunday morning only to hear rapid starter solenoid clicks because a silent <code>350mA</code> parasitic leak bled your 12V chassis battery overnight.</p><h2>1. How Millivolt Fuse Drop Testing Works</h2><p>Every ATO, ATC, and Mini automotive blade fuse features two tiny exposed metal test dots on top of its plastic cap—and every fuse metal strip has a precise, tiny calibrated electrical resistance. By <strong>Ohm's Law (<code>I = V / R</code>)</strong>, even a tiny <code>20mA</code> leak flowing through an intact fuse produces a measurable microvolt/millivolt drop across those two top dots!</p><ol><li>Latch door switches closed (so dome lights and computers sleep fully for 30+ minutes) and clamp a DC ammeter or inline DMM on the negative post to verify total baseline drain (healthy modern vehicles sleep below <code>25–50mA</code>).</li><li>Set your True-RMS meter to <strong>mV DC</strong> and touch the tiny probes across each fuse's two top metal pads without pulling a single fuse.</li><li>A reading of <code>0.0 mV</code> means zero current; any reading of <code>0.1 mV to several mV</code> identifies the exact active circuit! Look up the exact fuse chart (e.g. a 10A Mini fuse reading <code>0.5 mV</code> passes roughly <code>~70mA</code>).</li></ol><h2>2. Hunting &ldquo;False Grounds&rdquo; Under Load</h2><p>A loose or rusty chassis ground strap can still read <code>0.0 Ohms</code> on an unpowered continuity beep yet fail completely when 50 Amps try to pass. Always test grounds <strong>loaded</strong>: switch the load ON, probe DC Volts from the battery negative post straight to the starter/inverter negative case—more than <code>0.1V–0.2V</code> drop proves a corroded high-resistance ground!</p><p>Verify low-voltage DC wire resistance and voltage drop budgets cleanly inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1420,9 +1411,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-16",
-    "carpentry_blog": "2026-12-16",
-    "rv_camper_blog": "2026-12-16",
+    "electric_blog": "2026-12-17",
+    "carpentry_blog": "2026-12-17",
+    "rv_camper_blog": "2026-12-17",
     "country_radio_blog": "2026-12-14",
     "christmas_radio_blog": "2026-12-16",
     "radios_mexico_blog": "2026-12-12"
