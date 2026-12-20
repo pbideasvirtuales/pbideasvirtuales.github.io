@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-19",
-  "last_blog": "electric_blog",
-  "last_run_at": "2026-12-19T14:33:47.395229-03:00",
-  "remaining_count": 24,
+  "last_published": "2026-12-20",
+  "last_blog": "country_radio_blog",
+  "last_run_at": "2026-12-20T14:42:08.196670-03:00",
+  "remaining_count": 20,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1094,21 +1094,45 @@
       "published_at": "2026-12-19T14:33:47.395229-03:00",
       "url": "https://pbideasvirtuales.github.io/electric_blog/ip65-vs-ip67-vs-ip68-enclosures-junction-box-condensation-breather.html",
       "remaining_after": 24
+    },
+    {
+      "slug": "construction-material-takeoff-waste-factors-5-10-15-percent-math",
+      "title": "Pro Material Takeoff Math: Why Straight vs. Diagonal Layouts Need 5%, 10% or 15% Waste Factors",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T14:42:08.196670-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/construction-material-takeoff-waste-factors-5-10-15-percent-math.html",
+      "remaining_after": 20
+    },
+    {
+      "slug": "practical-home-van-soundproofing-mass-air-mass-decoupling",
+      "title": "Home &amp; Van Soundproofing Physics: Why Egg-Crate Foam Fails &amp; How Mass-Air-Mass Works",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T14:42:08.196670-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/practical-home-van-soundproofing-mass-air-mass-decoupling.html",
+      "remaining_after": 20
+    },
+    {
+      "slug": "iec-60900-1000v-insulated-tools-torque-screwdrivers-diagnostic-kit",
+      "title": "IEC 60900 1000V Insulated Tools &amp; Torque Drivers: Why Hardware-Store Pliers Fail Panels",
+      "blog": "electric_blog",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T14:42:08.196670-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/iec-60900-1000v-insulated-tools-torque-screwdrivers-diagnostic-kit.html",
+      "remaining_after": 20
+    },
+    {
+      "slug": "rca-studio-b-christmas-lights-and-birth-of-the-nashville-sound",
+      "title": "Why Chet Atkins Hung Colorful Christmas Lights Inside RCA Studio B Year-Round",
+      "blog": "country_radio_blog",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T14:42:08.196670-03:00",
+      "url": "https://pbideasvirtuales.github.io/country_radio_blog/rca-studio-b-christmas-lights-and-birth-of-the-nashville-sound.html",
+      "remaining_after": 20
     }
   ],
   "queue": [
-    {
-      "blog": "country_radio_blog",
-      "slug": "rca-studio-b-christmas-lights-and-birth-of-the-nashville-sound",
-      "title": "Why Chet Atkins Hung Colorful Christmas Lights Inside RCA Studio B Year-Round",
-      "hero_img": "assets/his_rca_estudio_b.webp",
-      "hero_caption": "At Nashville's legendary Studio B, dim red and green Christmas bulbs replaced harsh studio fluorescents—helping Patsy Cline, Elvis, and Roy Orbison cut timeless hits.",
-      "summary": "Walk inside historic RCA Studio B on 17th Avenue South: why Floyd Cramer's slip-note piano, a tiny green X taped onto wooden floors, and colored holiday lights shaped the smooth Nashville Sound.",
-      "keywords": "RCA Studio B Christmas lights Chet Atkins, Nashville Sound history Patsy Cline, Floyd Cramer slip note piano, music row history stories",
-      "faq_q": "Why did RCA Studio B in Nashville keep dim colored Christmas lights glowing inside during hot July recording sessions?",
-      "faq_a": "Producer Chet Atkins discovered that stark bright hospital-style overhead fluorescent tubes made session singers stiff and anxious. Dimming the room under soft multi-colored Christmas strings instantly relaxed artists into effortless nocturnal emotional warmth—even yielding Elvis's 'Are You Lonesome Tonight' recorded in total darkness!",
-      "body_html": "\n        <p>Walk past unassuming brick walls at 17th Avenue South in Nashville and step gently onto scuffed hardwood blocks inside <strong>Historic RCA Studio B</strong>, and you stand where over <strong>35,000 songs</strong>—including 1,000 Top 10 hits by Dolly Parton, Willie Nelson, Elvis Presley, Patsy Cline, Waylon Jennings, and Roy Orbison—entered American memory.</p>\n\n        <h2>1. The Acoustic Magic of Imperfections &amp; A Tape \"X\"</h2>\n        <p>Architects never designed Studio B with clinical modern perfection. Low pyramid acoustic tiles, uneven wall panels, and a single magical acoustic sweet spot marked on the floor with white masking tape (<code>Elvis's X</code>) gave vocals warm mid-range punch. Nearby sat the famous <strong>A-Team session crew</strong>: Hank Garland on electric guitar, Bob Moore on upright bass, Buddy Harman on brushes, and <strong>Floyd Cramer</strong> crafting his weeping \"slip-note\" piano grace notes.</p>\n\n        <h2>2. Christmas Strings in July &amp; Songs Cut in Total Pitch Black</h2>\n        <ul>\n            <li>Frustrated watching nervous vocalists freeze beneath harsh clinical studio bulbs, studio chief <strong>Chet Atkins</strong> strung warm colorful Christmas tree lights around ceiling baffles permanently.</li>\n            <li>One muggy midnight in April 1960, Presley stepped to the microphone for <em>\"Are You Lonesome Tonight?\"</em> requesting engineers snap off every single bulb—whispering the famous spoken bridge in total pitch blackness!</li>\n        </ul>\n        <p>Tune into those unforgettable velvet Studio B recordings and golden-era hits streaming clear without drops inside <strong>Country Radio: Live Music</strong>.</p>\n        "
-    },
     {
       "blog": "country_radio_blog",
       "slug": "the-highwaymen-four-outlaw-giants-who-forged-country-supergroup",
@@ -1243,18 +1267,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "construction-material-takeoff-waste-factors-5-10-15-percent-math",
-      "title": "Pro Material Takeoff Math: Why Straight vs. Diagonal Layouts Need 5%, 10% or 15% Waste Factors",
-      "hero_img": "assets/te40_material_takeoff_waste_factors.webp",
-      "hero_caption": "Applying a blind 10% waste cushion to every project leaves half a pallet of bricks rotting on site—or runs short halfway through a herringbone tile floor that actually burns 15%.",
-      "summary": "Stop losing profit to mid-job lumber runs or bloated leftover material piles. Master exact net-to-gross waste percentages across framing, roofing, drywall, and diagonal tile.",
-      "keywords": "construction material takeoff waste factors, 5 10 15 percent framing tile waste, board foot vs linear foot lumber math, roofing shingle waste gable vs hip",
-      "faq_q": "Why do diagonal or herringbone tile and hardwood floor layouts require a 15% waste factor instead of 10%?",
-      "faq_a": "On a square 90-degree grid layout, offcut pieces from one wall often fit cleanly as starter pieces at the opposite wall, keeping waste near 5% to 10%. On a 45-degree diagonal or herringbone pattern, every perimeter cut hits the wall at a 45-degree triangle whose sharp tip is unusable elsewhere—pushing real-world cut waste to 15% or higher.",
-      "body_html": "<p>Running out of <code>2x6</code> rafters or porcelain tiles from the same dye lot stalls an entire crew for days—while blindly over-ordering <code>20%</code> on concrete and drywall eats directly into project profit.</p><h2>1. Matched Waste Percentages by Trade</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(245,158,11,0.15); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Trade / Material</th><th style=\"padding:8px; border:1px solid #334155;\">Recommended Waste Factor</th><th style=\"padding:8px; border:1px solid #334155;\">Primary Waste Driver</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Concrete Footings / Slabs</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>+5% to +10%</code></td><td style=\"padding:8px; border:1px solid #334155;\">Subbase grade dips, pump primer loss</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Gable Roofs / Straight Framing</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>+10%</code></td><td style=\"padding:8px; border:1px solid #334155;\">Knots, warped studs, raked gable offcuts</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Hip/Valley Roofs &amp; Diagonal Tile</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>+15%</code></td><td style=\"padding:8px; border:1px solid #334155;\">Unusable 45&deg; triangular starter/cap wedges</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Drywall &amp; OSB Sheathing</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>+10% to +12%</code></td><td style=\"padding:8px; border:1px solid #334155;\">Window/door cutouts (don't subtract tiny openings!)</td></tr></tbody></table><h2>2. Don't Subtract Small Openings Twice</h2><p>In drywall and masonry takeoffs, never subtract windows under <code>15 sq.ft</code> unless you also raise your waste allowance—full 4&times;8 sheets still get scored and notched around frames, and leftover edge strips rarely fit full bays cleanly. Also order wood framing lengths strategically (mixing <code>8 ft, 10 ft, and 16 ft</code>) so top plates land squarely over studs with minimal end drops.</p><p>Build exact lumber, concrete, brick, drywall, and paint takeoffs with customizable waste factors inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "deck-ledger-board-flashing-lag-screws-lateral-tension-ties-irc-r507",
       "title": "Deck Ledger Safety: Z-Flashing, Lag Screw Patterns &amp; Lateral Tension Ties (AWC DCA 6)",
       "hero_img": "assets/fr18_wood_deck_ledger_joists.webp",
@@ -1264,30 +1276,6 @@
       "faq_q": "What are the two IRC R507.9.2 options for resisting outward lateral pull on a house-attached wood deck?",
       "faq_a": "Under IRC R507.9.2 and AWC DCA 6, decks cannot rely solely on ledger lag screws to resist outward pull-away forces. You must install either at least TWO 1,500-lb rated tension hold-down ties (placed within 24 inches of each end of the deck) OR at least FOUR 750-lb rated tension ties evenly distributed along the ledger tying deck joists directly into house floor framing.",
       "body_html": "<p>Almost every catastrophic deck collapse reported in news headlines shares the exact same forensic cause: not a snapped 2&times;10 joist, but a poorly fastened <strong>Ledger Board</strong> ripping away from the house wall when twenty family members gather for a photo.</p><h2>1. Nails Are Illegal &mdash; Use Staggered Lags or Structural Screws</h2><p>Framing nails pull straight out of end-grain rim joists like smooth pins. Under <strong>IRC Table R507.9.1.3(1)</strong> and <strong>AWC DCA 6</strong>, attach solid <code>2x8/2x10/2x12</code> pressure-treated ledgers to solid sawn lumber rim joists (never over brick veneer or cantilevered house bays without engineer details!) using:</p><ul><li><code>1/2-inch</code> hot-dip galvanized <strong>lag screws or through-bolts</strong> (with washers), OR code-listed <strong>structural ledger screws</strong> (e.g., LedgerLOK) installed in a staggered W-pattern maintaining <code>2&quot;</code> minimum top/bottom edge distance.</li></ul><h2>2. Flashing &amp; ACQ Copper Corrosion Trap</h2><p>Never place bare <strong>aluminum flashing</strong> in direct contact with modern copper-rich pressure-treated lumber (ACQ / CA-C): wet galvanic corrosion eats holes straight through thin aluminum in a few seasons! Use vinyl/PVC Z-flashing, copper, or heavy-gauge G185 hot-dip galvanized steel separated by butyl self-adhering membrane, tucked cleanly <em>behind</em> house siding/WRB and lapped <em>over</em> the top of the ledger.</p><h2>3. Mandatory Lateral Tension Ties (IRC R507.9.2)</h2><p>Lag screws carry vertical gravity well, yet bend under outward swaying. Code mandates tying deck joists directly back to interior house joists with either <strong>2 &times; 1,500-lb hold-downs</strong> (within 24&quot; of each end) or <strong>4 &times; 750-lb hold-downs</strong> evenly spaced.</p><p>Verify deck joist spacing, <code>1/4</code> cantilevers, and exact stair stringer drops inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "practical-home-van-soundproofing-mass-air-mass-decoupling",
-      "title": "Home &amp; Van Soundproofing Physics: Why Egg-Crate Foam Fails &amp; How Mass-Air-Mass Works",
-      "hero_img": "assets/ho19_aislacion_acustica_ruidos_vecinos.webp",
-      "hero_caption": "Acoustic foam wedges stop indoor echo inside a recording booth, yet let heavy street traffic and neighbor voices pass right through walls—blocking sound demands airtight mass and decoupling.",
-      "summary": "Stop wasting money gluing decorative foam tiles onto thin bedroom walls. Learn the difference between sound absorption (NRC) and sound blocking (STC), plus zero-cost gap sealing.",
-      "keywords": "soundproofing vs acoustic absorption egg crate foam, mass air mass STC wall blocking, soundproof bedroom door sweep gasket, van sound deadening butyl vs foam",
-      "faq_q": "Why does gluing acoustic foam panels onto a shared bedroom wall barely reduce street traffic or neighbor noise?",
-      "faq_a": "Open-cell polyurethane acoustic foam is lightweight and porous—designed strictly to absorb high-frequency indoor room echoes (NRC). Sound transmission blocking (STC) relies on heavy airtight Mass (like 5/8-inch drywall or Mass Loaded Vinyl), mechanical Decoupling, and sealed air gaps. Light foam lets low-frequency noise vibrate straight through uninterrupted.",
-      "body_html": "<p>Few DIY purchases disappoint homeowners faster than buying <code>$150</code> of black wedge foam squares online, taping them across a shared apartment wall, and still hearing every word of the neighbor's television that night.</p><h2>1. Sound Absorption (Echo) vs. Sound Blocking (STC)</h2><ul><li><strong>Absorption (Porous Foam / Carpets):</strong> Tames slap-echo inside a loud room so voices sound crisp on microphone calls—does <em>almost nothing</em> to stop sound entering from outside.</li><li><strong>Blocking (Mass + Airtightness + Decoupling):</strong> To reflect and damp sound waves trying to cross a wall, you need dense <strong>Mass</strong> (<code>5/8&quot;</code> drywall, mineral wool cavities, or <code>1 lb/ft&sup2;</code> Mass Loaded Vinyl) separated across a decoupled air cavity.</li></ul><h2>2. The 1% Gap Rule (Fix Doors First at Near-Zero Cost!)</h2><p>Sound behaves like water: a gap equal to just <strong>1% of a wall's surface area</strong> (such as a <code>1/2&quot;</code> sweep gap under a hollow bedroom door) transmits <strong>50% of the sound energy</strong>! Before tearing open drywall:</p><ol><li>Install a dense rubber door sweep and compressible perimeter weatherstripping around bedroom doors—and swap hollow-core doors for heavy solid-core slabs.</li><li>Pull outlet covers on shared party walls and seal around backboxes with <strong>intumescent acoustic putty pads</strong> (never spray flammable foam inside live junction boxes!).</li></ol><h2>3. Van Sound Deadening vs. Thermal Foam</h2><p>In sheet-metal campervans, <strong>25%–35% coverage</strong> of heavy butyl-aluminum constrained-layer damper (CLD) kills metallic drumming resonance—followed by closed-cell foam + 3M Thinsulate for broadband road-roar reduction.</p><p>Keep home comfort, insulation, and camper build guides offline inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "iec-60900-1000v-insulated-tools-torque-screwdrivers-diagnostic-kit",
-      "title": "IEC 60900 1000V Insulated Tools &amp; Torque Drivers: Why Hardware-Store Pliers Fail Panels",
-      "hero_img": "assets/so20_maletin_herramientas_electricista_rescate.webp",
-      "hero_caption": "Certified VDE / IEC 60900 tools undergo 10,000V dielectric immersion testing and feature dual-color outer/inner insulation that exposes cuts immediately before live contact.",
-      "summary": "Build a safe, compact electrical diagnostic kit. Understand IEC 60900 double-layer VDE insulation, why breaker lugs require calibrated torque drivers, and essential LOTO gear.",
-      "keywords": "IEC 60900 1000V insulated tools VDE, calibrated torque screwdriver breaker lugs NEC 110.14, electrical diagnostic rescue kit, double layer insulation safety",
-      "faq_q": "Why do electricians need calibrated torque screwdrivers when tightening breaker and panel lugs?",
-      "faq_a": "Under NEC 110.14(D), electrical terminations must be tightened to the manufacturer's specified torque value. Hand-tightening by feel routinely leaves screw terminals either under-torqued (causing high contact resistance, overheating, and fires) or over-torqued (shearing fine copper strands and cracking brass terminal blocks).",
-      "body_html": "<p>Hardware-store pliers wrapped in dipped vinyl rubber say <em>&ldquo;cushioned grip&rdquo;</em> on the card—not life-safety dielectric rating. Working inside live or recently isolated distribution panels demands tools tested to real international fault standards.</p><h2>1. What IEC 60900 (1000V AC / 1500V DC) Actually Tests</h2><p>Genuine <strong>IEC 60900 / VDE</strong> insulated screwdrivers and cutters are individually proof-tested in water baths at <strong>10,000 Volts</strong> (10&times; their rated limit), tested for impact brittleness at <code>-25&deg;C</code>, flame resistance, and insulation pull-off adhesion. Most feature <strong>dual-color insulation</strong> (red outer jacket over yellow inner core)—if yellow ever peeks through a nick, retire the tool immediately!</p><h2>2. NEC 110.14(D): Torque Screwdrivers Are Now Code</h2><p>Forensic studies proved even seasoned electricians miss manufacturer lug specs by 30%–50% when tightening by wrist feel. A compact <strong>1–6 Nm insulated torque screwdriver</strong> ensures uniform gas-tight clamping on breakers, contactors, and busbars without stripping threads.</p><h2>3. The 10-Piece Field Rescue Kit</h2><ul><li><strong>CAT III/IV True-RMS Meter + DC Clamp + Two-Pole Tester:</strong> Always verify dead via Live-Dead-Live.</li><li><strong>LOTO Padlock + Non-Conductive Breaker Lockout Clip:</strong> Guarantees nobody re-energizes your circuit behind your back.</li><li><strong>Ratcheting Ferrule Crimper + DIN 46228 Assortment + Wago Lever Connectors:</strong> Eliminates loose twisted tape splices during emergency repairs.</li></ul><p>Pair your tool pouch with instant wire gauge, conduit fill, and breaker math inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1390,13 +1378,13 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-19",
-    "carpentry_blog": "2026-12-19",
-    "rv_camper_blog": "2026-12-19",
-    "country_radio_blog": "2026-12-14",
+    "electric_blog": "2026-12-20",
+    "carpentry_blog": "2026-12-20",
+    "rv_camper_blog": "2026-12-20",
+    "country_radio_blog": "2026-12-20",
     "christmas_radio_blog": "2026-12-16",
     "radios_mexico_blog": "2026-12-18"
   },
-  "last_radio_published": "2026-12-18",
-  "last_radio_blog": "radios_mexico_blog"
+  "last_radio_published": "2026-12-20",
+  "last_radio_blog": "country_radio_blog"
 }
