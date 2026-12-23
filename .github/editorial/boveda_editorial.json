@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-22",
-  "last_blog": "christmas_radio_blog",
-  "last_run_at": "2026-12-22T16:53:04.145704-03:00",
-  "remaining_count": 47,
+  "last_published": "2026-12-23",
+  "last_blog": "electric_blog",
+  "last_run_at": "2026-12-23T16:33:04.639323-03:00",
+  "remaining_count": 44,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1193,6 +1193,33 @@
       "published_at": "2026-12-22T16:53:04.145704-03:00",
       "url": "https://pbideasvirtuales.github.io/christmas_radio_blog/celia-cruz-and-latin-parrandas-how-caribbean-rhythm-transformed-holiday.html",
       "remaining_after": 47
+    },
+    {
+      "slug": "subfloor-squeaks-t-and-g-osb-gluing-tile-deflection-l360-l720",
+      "title": "Silencing Subfloor Squeaks: T&amp;G OSB Gluing, Ring-Shank Nails &amp; L/360 vs. L/720 Tile Deflection",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T16:33:04.639323-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/subfloor-squeaks-t-and-g-osb-gluing-tile-deflection-l360-l720.html",
+      "remaining_after": 44
+    },
+    {
+      "slug": "rv-payload-gawr-tire-load-inflation-weighing-wheel-corners",
+      "title": "RV Payload, GAWR &amp; Tire Load-Inflation Tables: Why Weighing Each Wheel Corner Prevents Blowouts",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T16:33:04.639323-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/rv-payload-gawr-tire-load-inflation-weighing-wheel-corners.html",
+      "remaining_after": 44
+    },
+    {
+      "slug": "afci-vs-gfci-breakers-parallel-series-arc-fault-nec-210-12",
+      "title": "AFCI vs. GFCI vs. Dual-Function Breakers: Stopping Series &amp; Parallel Arc Fires (NEC 210.12)",
+      "blog": "electric_blog",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T16:33:04.639323-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/afci-vs-gfci-breakers-parallel-series-arc-fault-nec-210-12.html",
+      "remaining_after": 44
     }
   ],
   "queue": [
@@ -1318,18 +1345,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "subfloor-squeaks-t-and-g-osb-gluing-tile-deflection-l360-l720",
-      "title": "Silencing Subfloor Squeaks: T&amp;G OSB Gluing, Ring-Shank Nails &amp; L/360 vs. L/720 Tile Deflection",
-      "hero_img": "assets/fr17_osb_roof_subfloor_sheathing.webp",
-      "hero_caption": "Smooth-shank nails let subfloor panels ride up and down over decades—bonding tongue-and-groove Advantech/OSB to joists with polyurethane adhesive and deformed fasteners eliminates squeaks.",
-      "summary": "Build dead-quiet rigid floors ready for hardwood or natural stone tile. Master subfloor strength-axis orientation, polyurethane joist gluing, and L/360 vs. L/720 deflection limits.",
-      "keywords": "subfloor squeaks polyurethane glue ring shank nails, OSB subfloor strength axis perpendicular joists, L/360 vs L/720 tile deflection limit, 23/32 tongue and groove subfloor",
-      "faq_q": "Why does natural stone tile require an L/720 floor deflection rating instead of the standard L/360 ceramic tile rating?",
-      "faq_a": "Porcelain and clay ceramic tiles are kiln-fired and homogeneous, tolerating slight floor flex up to Span/360 under IRC/TCNA standards. Natural stone (marble, travertine, slate) contains microscopic natural veins and fissures with zero ductility—requiring twice the structural stiffness (Span/720) to keep grout and stone from cracking under foot traffic.",
-      "body_html": "<p>Nothing makes a brand-new home feel cheap faster than floorboards groaning with every midnight step—or hairline cracks spidering across expensive kitchen tiles within six months of move-in.</p><h2>1. Orientation &amp; Fastening Rules (IRC R503.2)</h2><ul><li><strong>Strength Axis Across Joists:</strong> Always lay <code>4&times;8 ft</code> tongue-and-groove subfloor panels (commonly <code>23/32&quot;</code> rated <code>48/24</code>) with the 8-foot long dimension <strong>perpendicular</strong> to the floor joists and stagger end joints by at least one joist bay.</li><li><strong>Leave 1/8&quot; Edge Gaps:</strong> Even T&amp;G panels need <code>1/8-inch</code> breathing gaps at end butt joints (many brands pre-space T&amp;G edges slightly) so rain exposure during framing never buckles seams.</li><li><strong>Glue + Deformed Fasteners:</strong> Lay a continuous bead of polyurethane subfloor adhesive (not cheap solvent glues that skin over in cold weather!) along every joist, then fasten with <strong>ring-shank nails or structural subfloor screws</strong> every <code>6&quot;</code> on panel edges and <code>12&quot;</code> in the field—never smooth common nails that work loose.</li></ul><h2>2. Floor Stiffness for Tile (<code>L/360</code> vs. <code>L/720</code>)</h2><p>Wood joists deflect in the center under load. For a 12-foot (<code>144&quot;</code>) joist span, ceramic tile limits bounce to <code>144 / 360 = 0.40 inches</code>, whereas brittle marble/travertine stone cuts allowable flex in half to <code>144 / 720 = 0.20 inches</code>—often requiring sistering joists or adding a second glued <code>1/2&quot;</code> plywood underlayment layer (screwed only into subfloor, not joists!).</p><p>Calculate 4&times;8 OSB panel counts, joist spacing layouts, and fastener totals cleanly in <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "wall-plumb-string-lines-diagonal-checks-irc-r602-10-bracing",
       "title": "Plumbing Tall Framing Walls: String-Line Offset Math &amp; IRC R602.10 Structural Bracing",
       "hero_img": "assets/fr12_pythagoras_345_square.webp",
@@ -1339,30 +1354,6 @@
       "faq_q": "How can you check whether a tall 12-foot framed wall is dead straight and plumb without an expensive laser level?",
       "faq_a": "Tack identical 3/4-inch (or 1-1/2 inch) spacer blocks onto the outside top plate and bottom plate at both wall corners, stretch a taut mason's dry-line between them, and use a third identical spacer block as a feeler gauge at the center and intermediate studs—any bow shows instantly to 1/16 inch. Check corner plumb using a plumb bob or long straightedge spanning top-to-bottom plates.",
       "body_html": "<p>Sheathing a crooked wall locks errors into drywall corners, kitchen cabinets, and roof fascia for the life of the building. Relying on a short <code>4-foot</code> carpenter's level alone hides gradual <code>1/2-inch</code> top-plate bellies and twisted corners—whereas ancient string geometry solves both in two minutes at zero cost.</p><h2>1. Equal-Diagonal Check for True 90&deg; Rectangles</h2><p>Before nailing floor joists or standing walls on a rectangular deck/slab, pull your steel tape diagonally across opposite corners (<code>AC</code> and <code>BD</code>). A rectangle with equal opposite sides is dead square <strong>only when Diagonal AC == Diagonal BD</strong>! If Diagonal AC reads <code>2&quot;</code> longer than BD, push corners inward along the long diagonal by half the difference (<code>1 inch</code>) until both diagonals match to within <code>1/16&quot;</code>.</p><h2>2. The Three-Block String-Line Wall Straightener</h2><ol><li>Tack identical <code>1-1/2&quot;</code> scrap blocks onto the exterior face of both corner studs near the top plate.</li><li>Stretch a tight mason's line across those two corner blocks.</li><li>Slide a third <code>1-1/2&quot;</code> gauge block along the top plate every 4 feet, pushing or pulling diagonal temporary braces until the gauge block barely kisses the string everywhere!</li></ol><h2>3. Permanent Wall Bracing (IRC R602.10)</h2><p>Temporary <code>2x4</code> braces hold walls plumb only until permanent <strong>Braced Wall Panels</strong> take over—typically continuous <code>4&times;8</code> OSB/plywood structural sheathing nailed every <code>6&quot;</code> along edges and <code>12&quot;</code> in the field (<code>3&quot;/12&quot;</code> in high-wind/seismic zones) rather than flimsy notched 1&times;4 let-in boards.</p><p>Verify exact <code>3-4-5</code> / diagonal targets and lumber takeoffs right on site inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "rv-payload-gawr-tire-load-inflation-weighing-wheel-corners",
-      "title": "RV Payload, GAWR &amp; Tire Load-Inflation Tables: Why Weighing Each Wheel Corner Prevents Blowouts",
-      "hero_img": "assets/rv09_neumaticos_edad_presion_reventon.webp",
-      "hero_caption": "A motorhome sitting under its total GVWR limit can still be dangerously overloaded by 800 lbs on the driver-side rear corner—under-inflated tires overheat and delaminate on hot interstates.",
-      "summary": "Total CAT scale axle weights hide deadly left-to-right slide-out imbalances. Decode GVWR, GAWR, Cargo Carrying Capacity, and cold tire load-inflation charts before rolling.",
-      "keywords": "RV payload GVWR GAWR wheel corner weighing, tire load inflation table cold PSI, cargo carrying capacity CCC camper, heavy slide out left right weight imbalance",
-      "faq_q": "Why isn't checking total Gross Vehicle Weight on a truck stop scale enough for a motorhome or travel trailer?",
-      "faq_a": "Truck scales weigh entire axles together, hiding massive left-to-right weight imbalances caused by heavy residential fridges, slide-out rooms, or full water tanks clustered on one side. You must weigh individual wheel corners at an RV weighing rally and inflate tires strictly according to the HEAVIEST wheel on that axle using the tire manufacturer's Load & Inflation table.",
-      "body_html": "<p>Every RV door jamb carries a yellow-and-black weight sticker most owners glance at once and ignore—right until a rear dual tire shreds a wheel well 400 miles from home.</p><h2>1. Decoding the Weight Alphabet</h2><ul><li><strong>GVWR (Gross Vehicle Weight Rating):</strong> Absolute maximum loaded weight of the entire vehicle—never exceed it.</li><li><strong>GAWR (Gross Axle Weight Rating):</strong> Maximum weight allowed on the front OR rear axle individually. You can sit 1,000 lbs under total GVWR and still snap a rear axle spring by packing heavy gear at the tail!</li><li><strong>OCCC / CCC (Cargo Carrying Capacity):</strong> Real leftover allowance for water (<code>8.34 lbs/gal</code>!), propane, food, tools, and passengers.</li></ul><h2>2. Four-Corner Weighing &amp; Cold Load-Inflation Charts</h2><p>Don't guess PSI from the max pressure molded on the tire sidewall! Tire manufacturers publish <strong>Load &amp; Inflation Tables</strong> pairing exact wheel weight with optimal cold PSI:</p><ol><li>Weigh each individual corner (Left Front, Right Front, Left Rear, Right Rear).</li><li>Take the <strong>heaviest wheel</strong> on each axle and look up its required cold PSI (e.g., <code>95 PSI</code> instead of 110 PSI if under-loaded for smoother ride, OR mandatory <code>110 PSI</code> if near GAWR).</li><li>Always inspect pressure dead <strong>cold</strong> before driving one mile—hot highway air rises 10–15% falsely, and never bleed hot air down! Also swap flimsy rubber valve stems for heavy-duty <strong>high-pressure brass valve stems</strong> on any tire running above 65 PSI.</li></ol><p>Keep departure weight checklists, <code>10%–15%</code> hitch tongue targets, and campsite leveling guides offline inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "afci-vs-gfci-breakers-parallel-series-arc-fault-nec-210-12",
-      "title": "AFCI vs. GFCI vs. Dual-Function Breakers: Stopping Series &amp; Parallel Arc Fires (NEC 210.12)",
-      "hero_img": "assets/el02_termica_vs_diferencial_rcd.webp",
-      "hero_caption": "A loose backstabbed receptacle wire can glow at 1,500°C while drawing only 6 Amps—invisible to a standard thermal-magnetic breaker, but detected instantly by an AFCI waveform processor.",
-      "summary": "Understand the life-saving difference between GFCI shock protection (5 mA) and AFCI arc-fault fire detection (NEC 210.12), including series vs. parallel arcs and Dual-Function breakers.",
-      "keywords": "AFCI vs GFCI breaker difference, NEC 210.12 arc fault protection, series vs parallel arc fault fire, dual function circuit breaker",
-      "faq_q": "Why can a glowing loose wire behind an outlet start a wall fire without ever tripping a standard 15A or 20A breaker?",
-      "faq_a": "A loose terminal or damaged cord in series with a load limits fault current below the breaker's thermal rating—for example, drawing 6 Amps through a tiny 1-ohm loose screw contact generates 36 Watts of localized heat exceeding 1,000°C without ever reaching 15 Amps. Only an AFCI breaker analyzes high-frequency current noise to catch these series arcs.",
-      "body_html": "<p>Many homeowners confuse <strong>GFCI</strong> and <strong>AFCI</strong> breakers because both feature a small <code>TEST</code> button on the breaker face. In reality, they guard against two completely different electrical killers: human electrocution versus hidden wall fires.</p><h2>1. Parallel Arcs vs. Series Arcs Explained</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(0,230,118,0.12); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Protection Type</th><th style=\"padding:8px; border:1px solid #334155;\">Primary Hazard</th><th style=\"padding:8px; border:1px solid #334155;\">Detection Mechanism</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>GFCI / RCD</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Shock / Electrocution</td><td style=\"padding:8px; border:1px solid #334155;\">Hot-to-Neutral current imbalance (&ge; <code>5 mA</code> US Class A / <code>30 mA</code> IEC)</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>AFCI (NEC 210.12)</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Wall &amp; Cord Fires</td><td style=\"padding:8px; border:1px solid #334155;\">Microprocessor scans high-frequency RF arc signatures &amp; current gaps</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Dual-Function</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Both Fire &amp; Shock</td><td style=\"padding:8px; border:1px solid #334155;\">Combines combination AFCI + Class A <code>5 mA</code> GFCI in one breaker</td></tr></tbody></table><h2>2. Why Series Arcs Fool Ordinary Thermal Breakers</h2><ul><li><strong>Parallel Arc Fault:</strong> A picture nail pierces Romex cable, bridging Hot directly to Neutral or Ground. Current spikes momentarily to hundreds of Amps, creating white-hot plasma sparks before a standard breaker reacts.</li><li><strong>Series Arc Fault:</strong> A lamp cord pinched under a sofa leg or a loose push-in backstabbed outlet breaks a few copper strands. The load still draws normal current—say <code>5A</code>—so a <code>15A</code> thermal breaker stays blissfully closed while tiny carbonized sparks ignite drywall paper.</li></ul><h2>3. NEC 210.12 &amp; Avoiding Nuisance Tripping</h2><p>Under modern <strong>NEC 210.12</strong>, virtually all 120V, 15A and 20A dwelling living areas (bedrooms, kitchens, living rooms, hallways, closets) require AFCI protection, while kitchens, bathrooms, garages, and laundry rooms also demand GFCI—making <strong>Dual-Function AFCI/GFCI breakers</strong> the clean code solution. Never share a neutral across circuits (a common DIY wiring error) on single-pole AFCI/GFCI breakers, or current imbalance will trip the breaker immediately upon load.</p><p>Size branch-circuit AWG/mm&sup2; conductors, voltage drop, and breaker coordination (<code>Ib &le; In &le; Iz</code>) in seconds inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1765,9 +1756,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-22",
-    "carpentry_blog": "2026-12-22",
-    "rv_camper_blog": "2026-12-22",
+    "electric_blog": "2026-12-23",
+    "carpentry_blog": "2026-12-23",
+    "rv_camper_blog": "2026-12-23",
     "country_radio_blog": "2026-12-20",
     "christmas_radio_blog": "2026-12-22",
     "radios_mexico_blog": "2026-12-18"
