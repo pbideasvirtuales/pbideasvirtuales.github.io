@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-23",
-  "last_blog": "electric_blog",
-  "last_run_at": "2026-12-23T16:33:04.639323-03:00",
-  "remaining_count": 44,
+  "last_published": "2026-12-24",
+  "last_blog": "radios_mexico_blog",
+  "last_run_at": "2026-12-24T16:29:06.991601-03:00",
+  "remaining_count": 40,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1220,6 +1220,42 @@
       "published_at": "2026-12-23T16:33:04.639323-03:00",
       "url": "https://pbideasvirtuales.github.io/electric_blog/afci-vs-gfci-breakers-parallel-series-arc-fault-nec-210-12.html",
       "remaining_after": 44
+    },
+    {
+      "slug": "wall-plumb-string-lines-diagonal-checks-irc-r602-10-bracing",
+      "title": "Plumbing Tall Framing Walls: String-Line Offset Math &amp; IRC R602.10 Structural Bracing",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-24",
+      "published_at": "2026-12-24T16:29:06.991601-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/wall-plumb-string-lines-diagonal-checks-irc-r602-10-bracing.html",
+      "remaining_after": 40
+    },
+    {
+      "slug": "rv-50a-vs-30a-shore-power-dogbone-adapter-240v-wiring-trap",
+      "title": "RV 50A vs. 30A Shore Power Pedestals: The 12,000W Split-Phase Secret &amp; Dogbone Traps",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-24",
+      "published_at": "2026-12-24T16:29:06.991601-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/rv-50a-vs-30a-shore-power-dogbone-adapter-240v-wiring-trap.html",
+      "remaining_after": 40
+    },
+    {
+      "slug": "parallel-conductors-per-phase-nec-310-10g-equal-length-lugs",
+      "title": "Parallel Conductors per Phase (NEC 310.10G): The 1/0 AWG Minimum &amp; Equal-Length Rules",
+      "blog": "electric_blog",
+      "published_date": "2026-12-24",
+      "published_at": "2026-12-24T16:29:06.991601-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/parallel-conductors-per-phase-nec-310-10g-equal-length-lugs.html",
+      "remaining_after": 40
+    },
+    {
+      "slug": "cielito-lindo-por-que-una-huasteca-de-1882-es-el-himno-en-cada-mundial",
+      "title": "De la Sierra Morena en 1882 a Rusia y Qatar: El Secreto Por El Que Todo México Canta 'Cielito Lindo'",
+      "blog": "radios_mexico_blog",
+      "published_date": "2026-12-24",
+      "published_at": "2026-12-24T16:29:06.991601-03:00",
+      "url": "https://pbideasvirtuales.github.io/radios_mexico_blog/cielito-lindo-por-que-una-huasteca-de-1882-es-el-himno-en-cada-mundial.html",
+      "remaining_after": 40
     }
   ],
   "queue": [
@@ -1234,18 +1270,6 @@
       "faq_q": "How did Cash, Waylon, Willie, and Kris originally decide to form The Highwaymen?",
       "faq_a": "While taping Johnny Cash's 1984 Christmas special in Montreux, Switzerland, the four close friends began trading late-night acoustic songs off-camera inside hotel suites. Producer Chips Moman overheard them harmonizing Jimmy Webb's haunting reincarnation ballad 'Highwayman' and immediately convinced Columbia Records to unite all four voices in studio.",
       "body_html": "\n        <p>By 1985, glossy pop-country synthesizers and shiny urban-cowboy hats dominated Nashville radio playlists. Corporate label suits politely escorted heritage giants like <strong>Johnny Cash</strong> quietly toward legacy \"greatest hits\" nostalgia racks while dropping Waylon Jennings off front-line promotion sheets.</p>\n        <p>Their response wasn't quiet retirement—it was the Mount Rushmore of Outlaw Country.</p>\n\n        <h2>1. Four Distinct Voices Trading Jimmy Webb's Masterpiece</h2>\n        <p>During a snowy 1984 Swiss TV taping, Cash, <strong>Willie Nelson, Waylon Jennings, and Kris Kristofferson</strong> stayed up jamming until sunrise. Months later inside Moman's studio, Nashville songwriter Marty Stuart brought an overlooked Jimmy Webb gem telling four reincarnated lives across centuries:</p>\n        <ol>\n            <li><strong>Willie Nelson</strong> opens softly as the doomed roadside bandit swinging from English gallows.</li>\n            <li><strong>Kris Kristofferson</strong> takes verse two as a weathered Gulf sailor swept overboard off his schooner deck.</li>\n            <li><strong>Waylon Jennings</strong> roars in with gritty gravel as a 1930s Hoover Dam concrete pourer slipping deep inside rising stone.</li>\n            <li><strong>Johnny Cash</strong> closes majestically piloting an interstellar starship cleanly past death itself: <em>\"And when I reach the other side, I'll find a place to rest my spirit if I can... perhaps I may become a highwayman again.\"</em></li>\n        </ol>\n\n        <h2>2. Keeping the Rebel Torch Burning</h2>\n        <p>The album shattered No. 1 instantly, launching stadium sold-out tours and roaring defiance for an entire generation. Carry every Outlaw anthem cleanly in your pocket 24/7 inside <strong>Country Radio: Live Music</strong>.</p>\n        "
-    },
-    {
-      "blog": "radios_mexico_blog",
-      "slug": "cielito-lindo-por-que-una-huasteca-de-1882-es-el-himno-en-cada-mundial",
-      "title": "De la Sierra Morena en 1882 a Rusia y Qatar: El Secreto Por El Que Todo México Canta 'Cielito Lindo'",
-      "hero_img": "assets/his20_cielitolindo_cantaynollores.webp",
-      "hero_caption": "Compuesta por el maestro xochimilca Quirino Mendoza en 1882, 'Cielito Lindo' une espontáneamente a miles de desconocidos en aeropuertos, estadios y plazas alrededor del planeta.",
-      "summary": "Conoce quién fue el verdadero amor detrás del verso 'ese lunar que tienes junto a la boca' y por qué ninguna canción hermana a los mexicanos lejos de su tierra como 'Canta y No Llores'.",
-      "keywords": "Cielito Lindo Quirino Mendoza 1882 origen, por que cantamos cielito lindo mundial, cultura orgullo mexicano, musica tradicional mexico app",
-      "faq_q": "¿Quién compuso 'Cielito Lindo' y en quién se inspiró para la famosa frase del lunar?",
-      "faq_a": "La compuso el profesor rural de música Quirino Mendoza y Cortés en 1882 en Xochimilco, dedicando los coplas iniciales a su prometida Catalina Martínez, quien tenía precisamente un pequeño lunar distintivo junto a la boca antes de convertirse en su esposa durante sesenta años.",
-      "body_html": "\n        <p>Pon a tres o cuatro mexicanos juntos en una estación del tren en Tokio, en una plaza lluviosa de Madrid o en las gradas calientes de un Mundial de Futbol. No hace falta director de orquesta ni ensayo previo: basta que alguien lance el primer suspiro —<em>\"¡Ay, ay, ay, ay!\"</em>— para que diez mil gargantas desconocidas estallen al unísono en el himno emocional más contagioso de América Latina: <strong>\"¡Canta y no llores!\"</strong></p>\n\n        <h2>1. Una Declaración de Amor en Xochimilco (1882)</h2>\n        <p>Su autor no fue un artista famoso de teatro elegante, sino un humilde profesor rural oriundo de Tulyehualco, Xochimilco: <strong>Quirino Mendoza y Cortés</strong>. En <strong>1882</strong>, el joven maestro conoció a una muchacha originaria de la Sierra de Puebla llamada Catalina Martínez, dueña de una sonrisa inolvidable marcada por un pequeño lunar junto al labio.</p>\n        <p>Enamorado hasta los huesos, don Quirino entrelazó antiguas coplas populares andaluzas (\"De la Sierra Morena, Cielito Lindo, vienen bajando...\") con el compás alegre del huapango huasteco, conquistando el corazón de Catalina con quien vivió felizmente casado más de seis décadas!</p>\n\n        <h2>2. Filosofía Mexicana en Tres Palabras: \"Canta y No Llores\"</h2>\n        <p>A diferencia de himnos solemnes de guerra, <em>Cielito Lindo</em> resume el secreto de resistencia emocional del pueblo mexicano frente a cualquier tormenta económica, distancia o derrota deportiva: <strong>porque cantando se alegran, cielito lindo, los corazones</strong>.</p>\n        <p>Donde quiera que estés hoy fuera de casa, lleva siempre la música viva y las crónicas de nuestra tierra contigo dentro de <strong>Radios de México FM AM En Vivo</strong>.</p>\n        "
     },
     {
       "blog": "christmas_radio_blog",
@@ -1345,18 +1369,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "wall-plumb-string-lines-diagonal-checks-irc-r602-10-bracing",
-      "title": "Plumbing Tall Framing Walls: String-Line Offset Math &amp; IRC R602.10 Structural Bracing",
-      "hero_img": "assets/fr12_pythagoras_345_square.webp",
-      "hero_caption": "A 4-foot spirit level misses bow across a 12-foot cathedral wall—dry-line block offsets and matching opposite building diagonals guarantee dead-plumb framing before sheathing.",
-      "summary": "Stop trusting short 4-foot bubble levels on tall framed walls. Master the 3-block dry-line plumb trick, equal-diagonal rectangle squaring, and IRC R602.10 braced wall panels.",
-      "keywords": "plumb framed wall string line offset blocks, square building equal diagonals math, IRC R602.10 braced wall panels OSB sheathing, temporary diagonal wall bracing",
-      "faq_q": "How can you check whether a tall 12-foot framed wall is dead straight and plumb without an expensive laser level?",
-      "faq_a": "Tack identical 3/4-inch (or 1-1/2 inch) spacer blocks onto the outside top plate and bottom plate at both wall corners, stretch a taut mason's dry-line between them, and use a third identical spacer block as a feeler gauge at the center and intermediate studs—any bow shows instantly to 1/16 inch. Check corner plumb using a plumb bob or long straightedge spanning top-to-bottom plates.",
-      "body_html": "<p>Sheathing a crooked wall locks errors into drywall corners, kitchen cabinets, and roof fascia for the life of the building. Relying on a short <code>4-foot</code> carpenter's level alone hides gradual <code>1/2-inch</code> top-plate bellies and twisted corners—whereas ancient string geometry solves both in two minutes at zero cost.</p><h2>1. Equal-Diagonal Check for True 90&deg; Rectangles</h2><p>Before nailing floor joists or standing walls on a rectangular deck/slab, pull your steel tape diagonally across opposite corners (<code>AC</code> and <code>BD</code>). A rectangle with equal opposite sides is dead square <strong>only when Diagonal AC == Diagonal BD</strong>! If Diagonal AC reads <code>2&quot;</code> longer than BD, push corners inward along the long diagonal by half the difference (<code>1 inch</code>) until both diagonals match to within <code>1/16&quot;</code>.</p><h2>2. The Three-Block String-Line Wall Straightener</h2><ol><li>Tack identical <code>1-1/2&quot;</code> scrap blocks onto the exterior face of both corner studs near the top plate.</li><li>Stretch a tight mason's line across those two corner blocks.</li><li>Slide a third <code>1-1/2&quot;</code> gauge block along the top plate every 4 feet, pushing or pulling diagonal temporary braces until the gauge block barely kisses the string everywhere!</li></ol><h2>3. Permanent Wall Bracing (IRC R602.10)</h2><p>Temporary <code>2x4</code> braces hold walls plumb only until permanent <strong>Braced Wall Panels</strong> take over—typically continuous <code>4&times;8</code> OSB/plywood structural sheathing nailed every <code>6&quot;</code> along edges and <code>12&quot;</code> in the field (<code>3&quot;/12&quot;</code> in high-wind/seismic zones) rather than flimsy notched 1&times;4 let-in boards.</p><p>Verify exact <code>3-4-5</code> / diagonal targets and lumber takeoffs right on site inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "collar-ties-vs-rafter-ties-ceiling-joists-irc-r802-3-wall-spread",
       "title": "Collar Ties vs. Rafter Ties (Ceiling Joists): Stopping Roof Wall-Spread Under IRC R802.3",
       "hero_img": "assets/fr03_common_rafter_layout.webp",
@@ -1366,18 +1378,6 @@
       "faq_q": "Can high collar ties near the roof peak replace ceiling joists (rafter ties) to create a vaulted ceiling?",
       "faq_a": "No! Placing horizontal ties in the upper third of the roof turns rafters into giant levers pushing outward on the exterior wall top plates. Without lower-third rafter ties (ceiling joists) or a true engineered structural ridge beam carrying half the roof weight down to gable-end posts, snow and dead loads will bow the exterior walls outward and collapse the ridge.",
       "body_html": "<p>One of the fastest ways to ruin a remodel or barn build is cutting out low ceiling joists for a trendy 'vaulted look' and nailing a few <code>2x4</code> horizontal boards high near the peak, calling them collar ties. In structural engineering, those two members perform opposite physical jobs.</p><h2>1. Rafter Ties vs. Collar Ties (IRC R802)</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(245,158,11,0.15); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Framing Member</th><th style=\"padding:8px; border:1px solid #334155;\">Location</th><th style=\"padding:8px; border:1px solid #334155;\">Primary Structural Force</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Rafter Ties (Ceiling Joists)</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Bottom 1/3 of roof height (usually on top plates)</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>Tension:</strong> Locks opposite walls together against outward rafter spread</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Collar Ties</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Upper 1/3 of attic space (minimum <code>1x4</code> @ <code>4 ft OC</code>)</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>Uplift / Unbalanced Load:</strong> Stops rafters separating from the ridge board in high winds</td></tr></tbody></table><h2>2. The Ridge Board vs. Structural Ridge Beam Rule</h2><p>With a common <code>2x8</code> or <code>2x10</code> non-structural <strong>ridge board</strong>, the two opposing rafters push against each other at the peak and try to flatten out like a leaning ladder—forcing exterior walls outward unless <strong>rafter ties</strong> connect every pair (or per IRC R802.5.2 nailing tables up to 48&quot; OC). To build an open cathedral ceiling with zero lower ties, you must replace the thin ridge board with an engineered <strong>structural ridge beam</strong> (LVL or steel) supported by solid posts straight down to the foundation.</p><p>Calculate exact common rafter lengths, Birdsmouth HAP seats, and pitch angles on site inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "rv-50a-vs-30a-shore-power-dogbone-adapter-240v-wiring-trap",
-      "title": "RV 50A vs. 30A Shore Power Pedestals: The 12,000W Split-Phase Secret &amp; Dogbone Traps",
-      "hero_img": "assets/ho09_tablero_electrico_termica_diferencial.webp",
-      "hero_caption": "A 50-Amp RV cord (NEMA 14-50) doesn't deliver 50 Amps total—it delivers TWO separate 50A 120V hot legs (12,000 Watts total!), whereas a 30-Amp TT-30 plug maxes out at 3,600 Watts.",
-      "summary": "Decode 30A (TT-30R) vs. 50A (14-50R) RV campground power pedestals. Learn why a 50A rig actually gets 100A of 120V power, why household dryers aren't 30A RV outlets, and dogbone amp limits.",
-      "keywords": "RV 50 amp vs 30 amp shore power watts, NEMA 14-50R vs TT-30R wiring, 50A RV 12000W two 50A legs, dogbone adapter 30A to 50A power limit",
-      "faq_q": "Why can a 50-Amp RV run two air conditioners, a microwave, and an electric water heater simultaneously when a 30-Amp RV trips immediately?",
-      "faq_a": "A 30-Amp RV cord (NEMA TT-30) has one 120V hot leg supplying 30A × 120V = 3,600 Watts maximum. A 50-Amp RV cord (NEMA 14-50) carries TWO independent 50A hot legs at 120V each (240V leg-to-leg), delivering 2 × 50A × 120V = 12,000 Watts total—more than triple the capacity.",
-      "body_html": "<p>Pulling into a campground with a new rig and finding only a 30-Amp outlet—or borrowing a friend's 3-prong 240V dryer outlet in a driveway—triggers two of the costliest electrical mistakes in RV ownership.</p><h2>1. 30A (<code>3,600W</code>) vs. 50A (<code>12,000W</code>) Pedestal Math</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(16,185,129,0.15); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Service Standard</th><th style=\"padding:8px; border:1px solid #334155;\">Receptacle</th><th style=\"padding:8px; border:1px solid #334155;\">Hot Legs &amp; Voltage</th><th style=\"padding:8px; border:1px solid #334155;\">Max Total Power</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>15A / 20A Home</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>NEMA 5-15/20</code></td><td style=\"padding:8px; border:1px solid #334155;\">1 Hot @ 120V</td><td style=\"padding:8px; border:1px solid #334155;\"><code>1,800W / 2,400W</code></td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>30A RV Standard</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>NEMA TT-30R</code></td><td style=\"padding:8px; border:1px solid #334155;\">1 Hot @ 120V</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>3,600 Watts</strong></td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>50A RV Heavy</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><code>NEMA 14-50R</code></td><td style=\"padding:8px; border:1px solid #334155;\">2 Hots @ 120V each (240V apart)</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>12,000 Watts</strong></td></tr></tbody></table><h2>2. Two Deadly Plug Traps to Never Make</h2><ul><li><strong>Never Plug a 30A TT-30 Into a 240V Dryer/Welder Outlet:</strong> Even though a 3-prong <code>NEMA 10-30</code> dryer plug looks similar to a <code>TT-30</code> RV plug, the dryer outlet outputs <strong>240 Volts</strong> between its two angled blades—instantly frying every 120V converter, TV, and microwave in your camper!</li><li><strong>Dogbone Adapter Limits:</strong> Using a <code>30A-to-50A</code> dogbone splits a single <code>30A</code> pedestal leg across both legs of your 50A panel—meaning you are capped at <strong>30A total (3,600W)</strong> across the entire coach, not 50A!</li></ul><p>Audit your RV appliance wattages, A/C startup draws, and inverter backup sizing cleanly in <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
     },
     {
       "blog": "country_radio_blog",
@@ -1402,18 +1402,6 @@
       "faq_q": "¿Por qué entró México a la Segunda Guerra Mundial y dónde combatió el Escuadrón 201 en 1945?",
       "faq_a": "Tras el hundimiento de los buques petroleros mexicanos Potrero del Llano y Faja de Oro por submarinos alemanes en mayo de 1942, México declaró el estado de guerra contra las potencias del Eje. La Fuerza Aérea Expedicionaria Mexicana —el Escuadrón 201— entrenó en Estados Unidos y voló cazas P-47D Thunderbolt en 1945 durante la campaña aliada de liberación en Luzón (Filipinas) y misiones sobre Formosa.",
       "body_html": "<p>En los hangares polvorientos de Porac, en la isla filipina de Luzón, la mañana de junio de 1945 rugía con motores radiales de <strong>2,000 caballos de fuerza</strong>. Pintados en el fuselaje metálico de aquellos cazas <strong>Republic P-47D Thunderbolt</strong> brillaban las insignias tricolores mexicanas junto a la caricatura audaz de Pancho Pistolas.</p><h2>1. De los Buques Petroleros de 1942 al Pacífico</h2><p>En mayo de 1942, submarinos del Eje torpedearon sin previo aviso a los buques tanque mexicanos <em>Potrero del Llano</em> y <em>Faja de Oro</em> en aguas del Golfo de México. La respuesta diplomática y militar de la nación dio origen a la <strong>Fuerza Aérea Expedicionaria Mexicana (FAEM)</strong>, comandada por el coronel Antonio Cárdenas Rodríguez, con el <strong>Escuadrón Aéreo de Pelea 201</strong> como unidad de combate activo.</p><h2>2. 59 Misiones Sobre Luzón y Formosa</h2><ul><li><strong>Entrenamiento de Élite:</strong> Cerca de <code>300</code> integrantes (pilotos, armeros, mecánicos y especialistas) completaron adiestramiento intensivo en Texas e Idaho antes de embarcar rumbo a Manila en la primavera de 1945.</li><li><strong>Apoyo Aéreo Cercano:</strong> Volando en condiciones monzónicas extremas, las <em>Águilas Aztecas</em> ejecutaron <strong>59 misiones reales de combate</strong> en apoyo a tropas aliadas en Luzón y vuelos de largo alcance hacia Formosa (Taiwán), perdiendo en cumplimiento del deber a cinco pilotos mexicanos honrados hoy con memoriales en México y Filipinas.</li></ul><p>Su regreso triunfal a la Ciudad de México en noviembre de 1945 selló el único despliegue militar de combate mexicano fuera de nuestras fronteras en el siglo XX.</p><p>Acompaña tus días con la historia viva y las emisoras de los 32 estados de la República dentro de <strong>Radios de México FM AM En Vivo</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "parallel-conductors-per-phase-nec-310-10g-equal-length-lugs",
-      "title": "Parallel Conductors per Phase (NEC 310.10G): The 1/0 AWG Minimum &amp; Equal-Length Rules",
-      "hero_img": "assets/el01_regla_oro_termica_cable.webp",
-      "hero_caption": "Running two thinner cables in parallel can save copper weight on 400A feeders—but one extra meter of length or loose lug shifts current dangerously onto the shorter conductor.",
-      "summary": "Master NEC 310.10(G) rules for parallel conductors per phase: why 1/0 AWG is the minimum size, why exact length and material matching prevents thermal imbalance, and how conduit derating applies.",
-      "keywords": "NEC 310.10G parallel conductors per phase, 1/0 AWG minimum parallel wire rule, parallel feeder equal length termination, parallel conductors ampacity derating",
-      "faq_q": "Why does the National Electrical Code forbid paralleling wires smaller than 1/0 AWG for standard power feeders?",
-      "faq_a": "Under NEC 310.10(G), parallel conductors share current strictly in inverse proportion to their total path resistance—including lug contact resistance. On small wires under 1/0 AWG, even tiny variations in crimp tightness, termination resistance, or a few inches of extra length create large percentage imbalances that can overload one conductor past its insulation limit.",
-      "body_html": "<p>When a commercial shop or off-grid solar inverter bank demands <code>300A</code> or <code>400A</code>, pulling a single massive <code>500 kcmil</code> cable around tight conduit bends is nearly impossible by hand. Running <strong>two or more conductors in parallel per phase</strong> solves the pull—provided you obey strict Kirchhoff current-division physics.</p><h2>1. The Five Mandatory Matching Rules (NEC 310.10(G))</h2><p>Every conductor in a parallel phase set must be:</p><ol><li><strong>1/0 AWG (or ~50 mm&sup2;) or Larger:</strong> Smaller branch-circuit wires (like doubling two <code>10 AWG</code> wires to fake a <code>6 AWG</code> feeder) are strictly illegal for standard power distribution.</li><li><strong>Identical Length:</strong> Even a 5% difference in wire length alters impedance, forcing the shorter cable to carry disproportionately higher current and heat up faster.</li><li><strong>Same Conductor Material:</strong> Never parallel a Copper run alongside an Aluminum run on the same phase.</li><li><strong>Same Cross-Section &amp; Insulation Type:</strong> Mixing <code>THHN</code> and <code>XHHW</code> or differing strand counts shifts reactance and thermal rating.</li><li><strong>Identical Termination Method:</strong> Use matched multi-barrel mechanical lugs or hydraulic compression lugs torqued to calibrated inch-pound specs.</li></ol><h2>2. Don't Forget Conduit Bundling Derating!</h2><p>If you put two parallel sets of 3-phase conductors (6 current-carrying wires total) inside a <em>single</em> PVC or EMT conduit, NEC Table 310.15(C)(1) slashes each wire's ampacity to <strong>80%</strong>! Placing each complete set (A, B, C, and Neutral) in its own separate conduit avoids bundling derating—and never run all Phase A wires in one steel conduit and Phase B in another, or eddy currents will heat the steel pipe red-hot.</p><p>Test <code>1&times;</code> to <code>6&times;</code> parallel conductors per phase automatically with live resistance and heat-loss calculations inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1756,13 +1744,13 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-23",
-    "carpentry_blog": "2026-12-23",
-    "rv_camper_blog": "2026-12-23",
+    "electric_blog": "2026-12-24",
+    "carpentry_blog": "2026-12-24",
+    "rv_camper_blog": "2026-12-24",
     "country_radio_blog": "2026-12-20",
     "christmas_radio_blog": "2026-12-22",
-    "radios_mexico_blog": "2026-12-18"
+    "radios_mexico_blog": "2026-12-24"
   },
-  "last_radio_published": "2026-12-22",
-  "last_radio_blog": "christmas_radio_blog"
+  "last_radio_published": "2026-12-24",
+  "last_radio_blog": "radios_mexico_blog"
 }
