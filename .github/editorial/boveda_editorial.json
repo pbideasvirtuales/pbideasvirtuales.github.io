@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-24",
-  "last_blog": "radios_mexico_blog",
-  "last_run_at": "2026-12-24T16:29:06.991601-03:00",
-  "remaining_count": 40,
+  "last_published": "2026-12-25",
+  "last_blog": "electric_blog",
+  "last_run_at": "2026-12-25T16:16:39.948009-03:00",
+  "remaining_count": 37,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1256,6 +1256,33 @@
       "published_at": "2026-12-24T16:29:06.991601-03:00",
       "url": "https://pbideasvirtuales.github.io/radios_mexico_blog/cielito-lindo-por-que-una-huasteca-de-1882-es-el-himno-en-cada-mundial.html",
       "remaining_after": 40
+    },
+    {
+      "slug": "collar-ties-vs-rafter-ties-ceiling-joists-irc-r802-3-wall-spread",
+      "title": "Collar Ties vs. Rafter Ties (Ceiling Joists): Stopping Roof Wall-Spread Under IRC R802.3",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-25",
+      "published_at": "2026-12-25T16:16:39.948009-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/collar-ties-vs-rafter-ties-ceiling-joists-irc-r802-3-wall-spread.html",
+      "remaining_after": 37
+    },
+    {
+      "slug": "rv-grey-tank-grease-sludge-biofilm-odor-p-trap-evaporation",
+      "title": "RV Grey Water Tank Odors: Grease Biofilm, Dry P-Traps &amp; Air Admittance Valve (AAV) Failures",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-25",
+      "published_at": "2026-12-25T16:16:39.948009-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/rv-grey-tank-grease-sludge-biofilm-odor-p-trap-evaporation.html",
+      "remaining_after": 37
+    },
+    {
+      "slug": "nec-250-grounding-electrode-vs-equipment-grounding-bond",
+      "title": "Main Panel vs. Subpanel Bonding (NEC 250): Why Neutrals &amp; Grounds Must Separate Downstream",
+      "blog": "electric_blog",
+      "published_date": "2026-12-25",
+      "published_at": "2026-12-25T16:16:39.948009-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/nec-250-grounding-electrode-vs-equipment-grounding-bond.html",
+      "remaining_after": 37
     }
   ],
   "queue": [
@@ -1368,18 +1395,6 @@
       "body_html": "<p>Cada final de octubre y principios de noviembre, coincidiendo misteriosamente con las veladoras del <strong>Día de Muertos</strong>, millones de alas anaranjadas y negras cubren como mantos vivos los pinos y oyameles de <strong>Michoacán y el Estado de México</strong>. Ninguna de esas mariposas estuvo ahí el año anterior: son tataranietas de las últimas viajeras que partieron al norte.</p><h2>1. La Súper Generación \"Matusalén\"</h2><p>Durante la primavera y el verano, una mariposa monarca (<em>Danaus plexippus</em>) vive apenas entre <strong>2 y 6 semanas</strong>. Sin embargo, cuando los días de finales de verano se acortan en Canadá y Estados Unidos, nace una generación extraordinaria en estado de <strong>diapausa reproductiva</strong>: retrasa su madurez sexual y almacena lípidos hasta multiplicar su esperanza de vida por ocho, alcanzando <strong>6 a 8 meses</strong> para sobrevivir al vuelo épico de <strong>4,000 kilómetros</strong>.</p><h2>2. Brújula Solar en Sus Propias Antenas</h2><ul><li>Para mantener rumbo suroeste aunque el Sol se mueva de este a oeste cada hora, la monarca usa una <strong>brújula solar compensada por tiempo</strong> cuyo reloj circadiano biológico —como comprobaron neurobiólogos— reside literalmente dentro de sus <strong>antenas</strong>, complementado con magnetorrecepción en días nublados.</li><li>Al alcanzar los bosques de <strong>oyamel (<em>Abies religiosa</em>)</strong> entre <strong>2,400 y 3,600 metros de altitud</strong>, el dosel actúa como frazada térmica contra heladas nocturnas sin derretir sus reservas de grasa antes de marzo.</li></ul><p>Acompaña las rutas y tradiciones vivas de Michoacán y los 32 estados escuchando música regional en directo dentro de <strong>Radios de México FM AM En Vivo</strong>.</p>"
     },
     {
-      "blog": "carpentry_blog",
-      "slug": "collar-ties-vs-rafter-ties-ceiling-joists-irc-r802-3-wall-spread",
-      "title": "Collar Ties vs. Rafter Ties (Ceiling Joists): Stopping Roof Wall-Spread Under IRC R802.3",
-      "hero_img": "assets/fr03_common_rafter_layout.webp",
-      "hero_caption": "Rafter ties in the bottom third act in tension like a triangle's base to keep walls from bowing outward—while high collar ties in the upper third hold rafters together against wind uplift.",
-      "summary": "Stop confusing collar ties and ceiling-joist rafter ties! Master IRC R802.3 and R802.4.6 framing rules, why cathedral ceilings need structural ridge beams, and how missing rafter ties push walls out.",
-      "keywords": "collar ties vs rafter ties IRC R802.3, ceiling joist outward thrust roof framing, upper third collar tie wind uplift, structural ridge beam vs ridge board",
-      "faq_q": "Can high collar ties near the roof peak replace ceiling joists (rafter ties) to create a vaulted ceiling?",
-      "faq_a": "No! Placing horizontal ties in the upper third of the roof turns rafters into giant levers pushing outward on the exterior wall top plates. Without lower-third rafter ties (ceiling joists) or a true engineered structural ridge beam carrying half the roof weight down to gable-end posts, snow and dead loads will bow the exterior walls outward and collapse the ridge.",
-      "body_html": "<p>One of the fastest ways to ruin a remodel or barn build is cutting out low ceiling joists for a trendy 'vaulted look' and nailing a few <code>2x4</code> horizontal boards high near the peak, calling them collar ties. In structural engineering, those two members perform opposite physical jobs.</p><h2>1. Rafter Ties vs. Collar Ties (IRC R802)</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(245,158,11,0.15); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Framing Member</th><th style=\"padding:8px; border:1px solid #334155;\">Location</th><th style=\"padding:8px; border:1px solid #334155;\">Primary Structural Force</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Rafter Ties (Ceiling Joists)</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Bottom 1/3 of roof height (usually on top plates)</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>Tension:</strong> Locks opposite walls together against outward rafter spread</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Collar Ties</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Upper 1/3 of attic space (minimum <code>1x4</code> @ <code>4 ft OC</code>)</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>Uplift / Unbalanced Load:</strong> Stops rafters separating from the ridge board in high winds</td></tr></tbody></table><h2>2. The Ridge Board vs. Structural Ridge Beam Rule</h2><p>With a common <code>2x8</code> or <code>2x10</code> non-structural <strong>ridge board</strong>, the two opposing rafters push against each other at the peak and try to flatten out like a leaning ladder—forcing exterior walls outward unless <strong>rafter ties</strong> connect every pair (or per IRC R802.5.2 nailing tables up to 48&quot; OC). To build an open cathedral ceiling with zero lower ties, you must replace the thin ridge board with an engineered <strong>structural ridge beam</strong> (LVL or steel) supported by solid posts straight down to the foundation.</p><p>Calculate exact common rafter lengths, Birdsmouth HAP seats, and pitch angles on site inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
       "blog": "country_radio_blog",
       "slug": "loretta-lynn-butcher-holler-coal-miners-daughter-cma-1972",
       "title": "Loretta Lynn: From Butcher Holler's Mud Floor to First Woman CMA Entertainer of the Year (1972)",
@@ -1416,18 +1431,6 @@
       "body_html": "<p>A floor joist behaves like an I-beam: its outer top edge is under heavy compression and its outer bottom edge is under intense tension, while the dead-center neutral axis carries almost zero bending stress. Cutting a pipe notch out of the outer edge destroys the very fibers doing all the work.</p><h2>1. IRC R502.8.1 Limits for Solid-Sawn Joists</h2><ul><li><strong>Middle-Third Ban:</strong> <strong>Zero notches</strong> allowed anywhere in the center <code>1/3</code> of a span. On a 12-foot joist, feet 4 through 8 are completely off-limits to saw notches!</li><li><strong>Outer-Third Notch Limit (<code>D/6</code>):</strong> Edge notches in the outer thirds cannot exceed <code>1/6</code> of actual joist depth (<code>1.54&quot;</code> max on a <code>2x10</code> measuring <code>9-1/4&quot;</code>), and notch length cannot exceed <code>D/3</code>. Bearing-end notches cannot exceed <code>D/4</code>.</li><li><strong>Bored Hole Limit (<code>D/3</code> + <code>2&quot;</code> Margin):</strong> Round holes up to <code>1/3</code> actual depth (<code>3-1/16&quot;</code> max on a <code>2x10</code>) are safe along the middle neutral axis as long as at least <strong>2 full inches</strong> of clear wood remain above and below the hole—and keep holes <code>2&quot;</code> away from any notch or adjacent hole.</li></ul><h2>2. Never Notch Engineered I-Joists or LVLs!</h2><p>IRC R502.8.1 applies strictly to <em>solid-sawn lumber</em>. Never notch the top or bottom flanges of a wood I-joist (TJI) or an LVL beam—even a <code>1/4&quot;</code> saw kerf in an I-joist flange destroys structural integrity unless stamped by the manufacturer's web-knockout chart.</p><p>Lay out exact joist spans, 1/16&quot; tape fractions, and floor framing totals cleanly inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
     },
     {
-      "blog": "rv_camper_blog",
-      "slug": "rv-grey-tank-grease-sludge-biofilm-odor-p-trap-evaporation",
-      "title": "RV Grey Water Tank Odors: Grease Biofilm, Dry P-Traps &amp; Air Admittance Valve (AAV) Failures",
-      "hero_img": "assets/rv12_tanques_aguas_negras_piramide.webp",
-      "hero_caption": "Even when your RV black tank is spotless, dried soap scum in the grey tank combined with a bounced-dry shower P-trap or stuck under-sink AAV vents rotten sulfur gas straight into your cabin.",
-      "summary": "Eliminate nasty RV grey tank smells permanently. Understand cooking-grease biofilm on tank sensors, road-slosh P-trap evaporation, and faulty Air Admittance Valves (AAVs) under sinks.",
-      "keywords": "RV grey tank smell rotten egg odor, RV P-trap dry while driving, Air Admittance Valve AAV HepvO RV sink, grey tank sensor cleaning grease biofilm",
-      "faq_q": "Why does an RV smell like rotten sewage inside right after driving down the highway, even when the black tank is empty?",
-      "faq_a": "Highway bumps and roof-fan negative pressure siphon or slosh water out of shallow RV shower and sink P-traps, breaking the liquid water seal that blocks grey-tank gases. Simultaneously, a stuck-open spring Air Admittance Valve (AAV) under the galley sink allows decomposing soap/food biofilm odors to escape directly into the cabinet.",
-      "body_html": "<p>Most travelers blame the black toilet tank whenever foul odors drift through the camper, yet seasoned RV technicians know the <strong>grey water tank</strong>—fed by dish soap, cooking oil, pasta starch, and hair—often smells far worse.</p><h2>1. Three Culprits Behind Grey Tank Stink</h2><ol><li><strong>Shallow P-Traps Slosh Dry on Curves:</strong> Residential traps hold plenty of water, whereas cramped RV shower traps hold barely a cup. Driving on rough roads sloshes the water seal down the drain—pour a splash of water (or RV antifreeze in storage) into every sink and shower trap upon parking.</li><li><strong>Stuck Air Admittance Valves (AAVs):</strong> Under nearly every RV kitchen sink sits a little plastic spring check-valve (<code>AAV</code>) that lets air <em>in</em> while draining so water doesn't siphon the trap. When grease or grit jams that rubber diaphragm open, tank odors pour into the cabinet! Replacing a failed $15 AAV or upgrading a tiny shower trap to a waterless silicone <strong>HepvO valve</strong> seals odors permanently.</li><li><strong>Grease Biofilm on Tank Probes:</strong> Wipe greasy skillets with paper towels <em>before</em> washing dishes—congealed cooking oil coats grey tank walls and shorts out level sensors to perpetually read 'Full'.</li></ol><h2>2. Keep the Grey Valve Closed Until Dumping</h2><p>Unless connected to a full hookup site with an actively flushed P-trap/AAV setup, keeping the grey valve closed until 2/3 full lets a strong rush of soapy water scour the drain line clean when you pull the handle after dumping black.</p><p>Check drain pipe <code>2%</code> slope angles and access all 40 offline survival manuals inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
       "blog": "country_radio_blog",
       "slug": "george-jones-possum-voice-he-stopped-loving-her-today-1980",
       "title": "George Jones &amp; 'He Stopped Loving Her Today' (1980): The Morbid Ballad That Saved 'The Possum'",
@@ -1450,18 +1453,6 @@
       "faq_q": "¿Por qué ingresó Sor Juana Inés de la Cruz al convento en 1669 y qué defendió en su célebre 'Respuesta a Sor Filotea'?",
       "faq_a": "Con las universidades de la Nueva España cerradas a las mujeres y ante la disyuntiva del matrimonio doméstico, Juana Inés eligió la vida conventual en San Jerónimo para disponer de silencio, biblioteca propia y tiempo de estudio. En su 'Respuesta a Sor Filotea de la Cruz' (marzo de 1691), defendió con rigor lógico el derecho de las mujeres a investigar las ciencias naturales, las matemáticas y las letras.",
       "body_html": "<p>En los billetes y retratos suele aparecer seria, sosteniendo un rosario y una pluma; pero basta asomarse a su celda del siglo XVII en el Convento de San Jerónimo para descubrir a una mente eléctrica rodeada de <strong>globos terráqueos, compases musicales y tratados científicos</strong>.</p><h2>1. De la Hacienda de Nepantla al Examen de Cuarenta Sabios</h2><p>Nacida en <strong>San Miguel Nepantla</strong> (Estado de México, hacia 1648 o 1651 según distintos archivos históricos), Juana Inés aprendió a leer a los tres años siguiendo a escondidas a su hermana mayor y devoró la biblioteca entera de su abuelo. Su memoria prodigiosa asombró tanto a la corte virreinal que el marqués de Mancera reunió a cuarenta teólogos, matemáticos y poetas para examinarla: la adolescente respondió sin titubear.</p><h2>2. Marzo de 1691: La 'Respuesta a Sor Filotea'</h2><p>Cuando el obispo de Puebla, escondido bajo el seudónimo femenino de <em>'Sor Filotea'</em>, le recomendó públicamente abandonar las letras humanas y dedicarse solo a la devoción silenciosa, Sor Juana firmó en <strong>marzo de 1691</strong> una de las prosas más brillantes del mundo hispano:</p><ul><li>Demostró que estudiar física, cocina y geometría ayuda a comprender el universo: <em>\"Si Aristóteles hubiera guisado, mucho más hubiera escrito\"</em>.</li><li>Defendió que la inteligencia no tiene sexo ni prohibición divina para la mujer estudiosa, dejando un manifiesto inmortal antes de morir en <strong>1695</strong> cuidando a sus compañeras durante una epidemia.</li></ul><p>Sigue descubriendo crónicas culturales, música clásica mexicana y voces en vivo de todo el país en <strong>Radios de México FM AM En Vivo</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "nec-250-grounding-electrode-vs-equipment-grounding-bond",
-      "title": "Main Panel vs. Subpanel Bonding (NEC 250): Why Neutrals &amp; Grounds Must Separate Downstream",
-      "hero_img": "assets/el05_puesta_a_tierra_jabalina.webp",
-      "hero_caption": "Neutral and Ground meet at exactly ONE point in a building: the Main Service Disconnect. Leaving a green bonding screw installed inside a subpanel energizes metal conduit and appliance frames.",
-      "summary": "Decode NEC Article 250: the difference between the Grounded Conductor (Neutral), Equipment Grounding Conductor (EGC), and Grounding Electrode Conductor (GEC), and why subpanels isolate neutral bars.",
-      "keywords": "NEC 250 main bonding jumper vs subpanel, separate neutral and ground in subpanel, EGC vs GEC explained, objectionable neutral current metal conduit",
-      "faq_q": "What actually happens if you leave the neutral-to-ground bonding screw installed inside a detached garage or workshop subpanel?",
-      "faq_a": "Normal return load current from 120V appliances splits across both the white insulated neutral wire and the bare copper Equipment Grounding Conductor (plus any metal conduit or water pipes connecting the panels). This creates 'objectionable current' on exposed metal enclosures, trips upstream GFCI/AFCI devices, and risks electric shock if the neutral feeder loosens.",
-      "body_html": "<p>One of the most common panel inspection failures in home additions and workshops isn't wire gauge—it's forgetting to remove one tiny green screw inside a subpanel, turning every metal box in the shop into a current-carrying return conductor.</p><h2>1. Three Conductors, Three Completely Different Jobs</h2><ul><li><strong>Grounded Conductor (White Neutral):</strong> Normal return path carrying working load current back to the utility transformer.</li><li><strong>Equipment Grounding Conductor (EGC — Green/Bare):</strong> Fault-only highway connecting metal appliance frames back to the Main Bonding Jumper so dead shorts blast enough Amps to trip breakers instantaneously.</li><li><strong>Grounding Electrode Conductor (GEC):</strong> Heavy solid/stranded copper wire linking the main service panel to earth rods, Ufer concrete-encased electrodes, and metal water mains for lightning/surge stabilization.</li></ul><h2>2. The Golden Rule: Bond Once at the Service Entrance Only</h2><p>Per <strong>NEC 250.24(A)(5)</strong> and <strong>250.142(B)</strong>, the Neutral busbar and Equipment Ground busbar are bonded together via the <strong>Main Bonding Jumper</strong> at the first service disconnecting means—and <em>nowhere else downstream</em>.</p><p>In every downstream subpanel, feed it with <strong>4 wires</strong> (L1, L2, isolated Neutral, isolated Ground), mount the Neutral bar on plastic standoffs, bolt a separate Ground bar directly to the steel enclosure, and remove/discard the green bonding screw. If the subpanel feeds a <strong>detached structure</strong> (like a barn or detached garage), you must <em>also</em> drive local ground rods connected to the subpanel's Ground bar (keeping Neutral completely isolated!).</p><p>Verify feeder AWG/mm&sup2; sizing, voltage drop over long detached-shop runs, and breaker coordination inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1744,9 +1735,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-24",
-    "carpentry_blog": "2026-12-24",
-    "rv_camper_blog": "2026-12-24",
+    "electric_blog": "2026-12-25",
+    "carpentry_blog": "2026-12-25",
+    "rv_camper_blog": "2026-12-25",
     "country_radio_blog": "2026-12-20",
     "christmas_radio_blog": "2026-12-22",
     "radios_mexico_blog": "2026-12-24"
