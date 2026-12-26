@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-25",
-  "last_blog": "electric_blog",
-  "last_run_at": "2026-12-25T16:16:39.948009-03:00",
-  "remaining_count": 37,
+  "last_published": "2026-12-26",
+  "last_blog": "country_radio_blog",
+  "last_run_at": "2026-12-26T15:00:10.851681-03:00",
+  "remaining_count": 33,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1283,21 +1283,45 @@
       "published_at": "2026-12-25T16:16:39.948009-03:00",
       "url": "https://pbideasvirtuales.github.io/electric_blog/nec-250-grounding-electrode-vs-equipment-grounding-bond.html",
       "remaining_after": 37
+    },
+    {
+      "slug": "notching-and-boring-floor-joists-irc-r502-8-middle-third-rule",
+      "title": "Notching &amp; Boring Floor Joists (IRC R502.8): Why the Middle Third Must Never Be Notched",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-26",
+      "published_at": "2026-12-26T15:00:10.851681-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/notching-and-boring-floor-joists-irc-r502-8-middle-third-rule.html",
+      "remaining_after": 33
+    },
+    {
+      "slug": "rv-battery-isolation-dc-dc-vs-vsr-solenoid-alternator-heat",
+      "title": "VSR Solenoid vs. DC-DC Charger: Why Connecting Lithium Direct to an Alternator Burns Stators",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-26",
+      "published_at": "2026-12-26T15:00:10.851681-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/rv-battery-isolation-dc-dc-vs-vsr-solenoid-alternator-heat.html",
+      "remaining_after": 33
+    },
+    {
+      "slug": "solar-dc-combiner-box-string-fusing-nec-690-9-backfeed",
+      "title": "Solar PV String Fusing &amp; Combiner Boxes (NEC 690.9): When 3+ Parallel Strings Need Fuses",
+      "blog": "electric_blog",
+      "published_date": "2026-12-26",
+      "published_at": "2026-12-26T15:00:10.851681-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/solar-dc-combiner-box-string-fusing-nec-690-9-backfeed.html",
+      "remaining_after": 33
+    },
+    {
+      "slug": "the-highwaymen-four-outlaw-giants-who-forged-country-supergroup",
+      "title": "The Highwaymen: When Music Row Left Four Outlaw Kings for Dead—and They Ruled the World",
+      "blog": "country_radio_blog",
+      "published_date": "2026-12-26",
+      "published_at": "2026-12-26T15:00:10.851681-03:00",
+      "url": "https://pbideasvirtuales.github.io/country_radio_blog/the-highwaymen-four-outlaw-giants-who-forged-country-supergroup.html",
+      "remaining_after": 33
     }
   ],
   "queue": [
-    {
-      "blog": "country_radio_blog",
-      "slug": "the-highwaymen-four-outlaw-giants-who-forged-country-supergroup",
-      "title": "The Highwaymen: When Music Row Left Four Outlaw Kings for Dead—and They Ruled the World",
-      "hero_img": "assets/his_the_highwaymen.webp",
-      "hero_caption": "Written off by corporate 1985 labels as nostalgic relics, Johnny Cash, Waylon Jennings, Willie Nelson, and Kris Kristofferson rolled four tour buses together into country history.",
-      "summary": "Before supergroups became cliché, four weary legends huddled in a Switzerland hotel TV taproom in late 1984 and birthed 'Highwayman'—proving raw outlaw authenticity never goes out of style.",
-      "keywords": "The Highwaymen supergroup Johnny Cash Waylon Willie Kris, Jimmy Webb Highwayman story, 1985 outlaw country rebellion, country legends radio",
-      "faq_q": "How did Cash, Waylon, Willie, and Kris originally decide to form The Highwaymen?",
-      "faq_a": "While taping Johnny Cash's 1984 Christmas special in Montreux, Switzerland, the four close friends began trading late-night acoustic songs off-camera inside hotel suites. Producer Chips Moman overheard them harmonizing Jimmy Webb's haunting reincarnation ballad 'Highwayman' and immediately convinced Columbia Records to unite all four voices in studio.",
-      "body_html": "\n        <p>By 1985, glossy pop-country synthesizers and shiny urban-cowboy hats dominated Nashville radio playlists. Corporate label suits politely escorted heritage giants like <strong>Johnny Cash</strong> quietly toward legacy \"greatest hits\" nostalgia racks while dropping Waylon Jennings off front-line promotion sheets.</p>\n        <p>Their response wasn't quiet retirement—it was the Mount Rushmore of Outlaw Country.</p>\n\n        <h2>1. Four Distinct Voices Trading Jimmy Webb's Masterpiece</h2>\n        <p>During a snowy 1984 Swiss TV taping, Cash, <strong>Willie Nelson, Waylon Jennings, and Kris Kristofferson</strong> stayed up jamming until sunrise. Months later inside Moman's studio, Nashville songwriter Marty Stuart brought an overlooked Jimmy Webb gem telling four reincarnated lives across centuries:</p>\n        <ol>\n            <li><strong>Willie Nelson</strong> opens softly as the doomed roadside bandit swinging from English gallows.</li>\n            <li><strong>Kris Kristofferson</strong> takes verse two as a weathered Gulf sailor swept overboard off his schooner deck.</li>\n            <li><strong>Waylon Jennings</strong> roars in with gritty gravel as a 1930s Hoover Dam concrete pourer slipping deep inside rising stone.</li>\n            <li><strong>Johnny Cash</strong> closes majestically piloting an interstellar starship cleanly past death itself: <em>\"And when I reach the other side, I'll find a place to rest my spirit if I can... perhaps I may become a highwayman again.\"</em></li>\n        </ol>\n\n        <h2>2. Keeping the Rebel Torch Burning</h2>\n        <p>The album shattered No. 1 instantly, launching stadium sold-out tours and roaring defiance for an entire generation. Carry every Outlaw anthem cleanly in your pocket 24/7 inside <strong>Country Radio: Live Music</strong>.</p>\n        "
-    },
     {
       "blog": "christmas_radio_blog",
       "slug": "bing-crosby-ampex-magnetic-tape-revolution-holiday-radio-1947",
@@ -1419,18 +1443,6 @@
       "body_html": "<p>En los hangares polvorientos de Porac, en la isla filipina de Luzón, la mañana de junio de 1945 rugía con motores radiales de <strong>2,000 caballos de fuerza</strong>. Pintados en el fuselaje metálico de aquellos cazas <strong>Republic P-47D Thunderbolt</strong> brillaban las insignias tricolores mexicanas junto a la caricatura audaz de Pancho Pistolas.</p><h2>1. De los Buques Petroleros de 1942 al Pacífico</h2><p>En mayo de 1942, submarinos del Eje torpedearon sin previo aviso a los buques tanque mexicanos <em>Potrero del Llano</em> y <em>Faja de Oro</em> en aguas del Golfo de México. La respuesta diplomática y militar de la nación dio origen a la <strong>Fuerza Aérea Expedicionaria Mexicana (FAEM)</strong>, comandada por el coronel Antonio Cárdenas Rodríguez, con el <strong>Escuadrón Aéreo de Pelea 201</strong> como unidad de combate activo.</p><h2>2. 59 Misiones Sobre Luzón y Formosa</h2><ul><li><strong>Entrenamiento de Élite:</strong> Cerca de <code>300</code> integrantes (pilotos, armeros, mecánicos y especialistas) completaron adiestramiento intensivo en Texas e Idaho antes de embarcar rumbo a Manila en la primavera de 1945.</li><li><strong>Apoyo Aéreo Cercano:</strong> Volando en condiciones monzónicas extremas, las <em>Águilas Aztecas</em> ejecutaron <strong>59 misiones reales de combate</strong> en apoyo a tropas aliadas en Luzón y vuelos de largo alcance hacia Formosa (Taiwán), perdiendo en cumplimiento del deber a cinco pilotos mexicanos honrados hoy con memoriales en México y Filipinas.</li></ul><p>Su regreso triunfal a la Ciudad de México en noviembre de 1945 selló el único despliegue militar de combate mexicano fuera de nuestras fronteras en el siglo XX.</p><p>Acompaña tus días con la historia viva y las emisoras de los 32 estados de la República dentro de <strong>Radios de México FM AM En Vivo</strong>.</p>"
     },
     {
-      "blog": "carpentry_blog",
-      "slug": "notching-and-boring-floor-joists-irc-r502-8-middle-third-rule",
-      "title": "Notching &amp; Boring Floor Joists (IRC R502.8): Why the Middle Third Must Never Be Notched",
-      "hero_img": "assets/fr20_crowning_lumber_joists.webp",
-      "hero_caption": "Notching the bottom tension edge in the center third of a 2x10 floor joist for a shower drain acts like a starter crack in glass—slashing bending capacity dramatically under IRC R502.8.1.",
-      "summary": "Stop plumbers from ruining structural floor framing. Master IRC R502.8.1 limits for solid-sawn joists: the middle-third no-notch zone, D/6 max notch depth, D/3 max hole diameter, and 2-inch edge clearances.",
-      "keywords": "IRC R502.8.1 notching boring floor joists, middle third rule wood joist, D/6 notch D/3 bored hole 2 inch clearance, engineered I-joist drilling rules",
-      "faq_q": "Where on a solid wood floor joist are plumbers and electricians allowed to bore a pipe hole versus cut a notch?",
-      "faq_a": "Under IRC Section R502.8.1, notches are strictly prohibited in the middle third of the joist span where bending tension and compression peak; edge notches in the outer thirds cannot exceed 1/6 of the joist depth (D/6) and 1/3 depth in length (D/4 at bearing ends). Bored holes ARE permitted in the middle third—up to 1/3 of the joist depth (D/3)—provided at least 2 inches of solid wood remains between the hole and both top and bottom edges.",
-      "body_html": "<p>A floor joist behaves like an I-beam: its outer top edge is under heavy compression and its outer bottom edge is under intense tension, while the dead-center neutral axis carries almost zero bending stress. Cutting a pipe notch out of the outer edge destroys the very fibers doing all the work.</p><h2>1. IRC R502.8.1 Limits for Solid-Sawn Joists</h2><ul><li><strong>Middle-Third Ban:</strong> <strong>Zero notches</strong> allowed anywhere in the center <code>1/3</code> of a span. On a 12-foot joist, feet 4 through 8 are completely off-limits to saw notches!</li><li><strong>Outer-Third Notch Limit (<code>D/6</code>):</strong> Edge notches in the outer thirds cannot exceed <code>1/6</code> of actual joist depth (<code>1.54&quot;</code> max on a <code>2x10</code> measuring <code>9-1/4&quot;</code>), and notch length cannot exceed <code>D/3</code>. Bearing-end notches cannot exceed <code>D/4</code>.</li><li><strong>Bored Hole Limit (<code>D/3</code> + <code>2&quot;</code> Margin):</strong> Round holes up to <code>1/3</code> actual depth (<code>3-1/16&quot;</code> max on a <code>2x10</code>) are safe along the middle neutral axis as long as at least <strong>2 full inches</strong> of clear wood remain above and below the hole—and keep holes <code>2&quot;</code> away from any notch or adjacent hole.</li></ul><h2>2. Never Notch Engineered I-Joists or LVLs!</h2><p>IRC R502.8.1 applies strictly to <em>solid-sawn lumber</em>. Never notch the top or bottom flanges of a wood I-joist (TJI) or an LVL beam—even a <code>1/4&quot;</code> saw kerf in an I-joist flange destroys structural integrity unless stamped by the manufacturer's web-knockout chart.</p><p>Lay out exact joist spans, 1/16&quot; tape fractions, and floor framing totals cleanly inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
       "blog": "country_radio_blog",
       "slug": "george-jones-possum-voice-he-stopped-loving-her-today-1980",
       "title": "George Jones &amp; 'He Stopped Loving Her Today' (1980): The Morbid Ballad That Saved 'The Possum'",
@@ -1465,30 +1477,6 @@
       "faq_q": "How large a hole can you drill through a 2x4 exterior or load-bearing wall stud without doubling it under IRC R602.6?",
       "faq_a": "On a single exterior or load-bearing stud, a bored hole cannot exceed 40% of the stud's actual depth—which is 1-3/8 inches on a 3-1/2 inch 2x4 (or 2-3/16 inches on a 2x6)—and must keep at least 5/8 inch of wood to the stud edge. Holes between 40% and 60% require doubling the stud (maximum two consecutive doubled studs).",
       "body_html": "<p>When a <code>2&quot;</code> ABS drain line (<code>2-3/8&quot;</code> outer diameter!) needs to run horizontally through a <code>2x4</code> load-bearing partition, an impatient installer often takes a Sawzall and leaves half an inch of wood holding up the second floor.</p><h2>1. IRC R602.6 Stud Drilling &amp; Notching Table</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(245,158,11,0.15); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Wall Type</th><th style=\"padding:8px; border:1px solid #334155;\">Max Edge Notch</th><th style=\"padding:8px; border:1px solid #334155;\">Max Bored Hole (Single Stud)</th><th style=\"padding:8px; border:1px solid #334155;\">Doubled Stud Max Hole</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Exterior / Bearing Wall</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><strong>25%</strong> (<code>7/8&quot;</code> on 2x4; <code>1-3/8&quot;</code> on 2x6)</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>40%</strong> (<code>1-3/8&quot;</code> on 2x4; <code>2-3/16&quot;</code> on 2x6)</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>60%</strong> (<code>2-1/16&quot;</code> on 2x4; max 2 successive)</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Non-Bearing Partition</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><strong>40%</strong> (<code>1-3/8&quot;</code> on 2x4)</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>60%</strong> (<code>2-1/16&quot;</code> on 2x4)</td><td style=\"padding:8px; border:1px solid #334155;\">N/A (or <code>2x6</code> wet wall!)</td></tr></tbody></table><h2>2. The <code>5/8&quot;</code> Edge Rule &amp; Steel Nail Plates</h2><p>Every bored hole must stay at least <strong>5/8 inch</strong> away from the stud face, and never place a bored hole in the same horizontal plane as a notch! Wherever plastic/copper water pipes or electrical NM-B cables pass closer than <strong>1-1/4 inch</strong> to the nailing face of a stud or top plate, IRC P2603.2.1 / NEC 300.4 requires a <strong>1/16-inch (16-gauge) steel nail plate</strong> so drywall screws never puncture live wires or pressurized PEX.</p><p>Calculate exact stud counts, wet-wall lumber, and drywall sheets in seconds with <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "rv-battery-isolation-dc-dc-vs-vsr-solenoid-alternator-heat",
-      "title": "VSR Solenoid vs. DC-DC Charger: Why Connecting Lithium Direct to an Alternator Burns Stators",
-      "hero_img": "assets/rv04_paneles_solares_mppt_dc_dc.webp",
-      "hero_caption": "At low engine RPM in traffic, a depleted LiFePO4 battery bank has near-zero internal resistance—pulling maximum alternator current continuously until copper stator windings overheat.",
-      "summary": "Upgrading a camper van or RV from AGM to LiFePO4 batteries? Discover why old Voltage-Sensitive Relays (VSR) overheat stock alternators at idle and why current-limited DC-DC chargers protect both.",
-      "keywords": "VSR vs DC-DC charger LiFePO4 alternator burnout, voltage sensitive relay lithium battery warning, smart alternator campervan charging, 30A 50A DC-DC booster",
-      "faq_q": "Why can wiring a large LiFePO4 house battery straight to a starter battery through a simple relay overheat the vehicle's alternator?",
-      "faq_a": "Lead-acid batteries naturally throttle down charging amps due to high internal resistance as voltage rises. A discharged LiFePO4 bank acts like a near-short-circuit sink with tiny internal resistance—demanding 100% of the alternator's rated output even while the engine idles slowly with minimal cooling airflow across the stator windings, pushing alternator temperatures past failure limits.",
-      "body_html": "<p>Swapping old heavy AGM camper batteries for sleek <code>300Ah LiFePO4</code> lithium cells feels like plug-and-play bliss—until a hot burnt-varnish smell drifts from under the van's hood while idling up a steep forest road.</p><h2>1. The Alternator Idle-Heat Trap</h2><p>Automotive alternators rely on high engine RPM to spin their internal cooling fans fast enough to shed heat. Older camper builds used a cheap <strong>Voltage-Sensitive Relay (VSR)</strong> or continuous-duty solenoid that simply bolted the starter battery and house battery together once engine voltage hit <code>13.2V</code>. With lead-acid house batteries, internal resistance kept current modest.</p><p>Hook that same VSR to a thirsty <code>LiFePO4</code> bank at 20% state-of-charge, and the lithium cells pull <strong>maximum continuous alternator amps</strong> (<code>90A–140A+</code>) for hours—even when the engine sits idling at <code>750 RPM</code> with weak airflow. Within 20 to 40 minutes, stator copper insulation can bake and fail, or the lithium BMS suddenly disconnects at 100% full charge and triggers a massive inductive voltage spike across vehicle electronics!</p><h2>2. How a DC-DC Charger Solves Everything</h2><ul><li><strong>Hard Current Ceiling:</strong> A <code>30A</code> or <code>50A</code> DC-DC charger caps alternator draw to ~35%–50% of stock alternator capacity, keeping engine heat safe at idle.</li><li><strong>Smart-Alternator Compatibility:</strong> Modern Euro 5/6 and late-model trucks drop alternator voltage to <code>12.4V</code> while cruising to save fuel—a DC-DC booster steps voltage up cleanly to <code>14.4V</code> multi-stage LiFePO4 charging!</li></ul><p>Size your solar panels, LiFePO4 bank Amp-hours, and daily off-grid Watt-hours cleanly inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "solar-dc-combiner-box-string-fusing-nec-690-9-backfeed",
-      "title": "Solar PV String Fusing &amp; Combiner Boxes (NEC 690.9): When 3+ Parallel Strings Need Fuses",
-      "hero_img": "assets/so05_fusibles_dc_anl_mega_clase_t.webp",
-      "hero_caption": "One or two parallel PV strings cannot backfeed destructive fault current into each other—but at 3+ parallel strings, healthy strings dump combined current backward into a shorted string.",
-      "summary": "Learn exactly when solar PV strings require DC string fuses under NEC 690.9, how the 1.56 × Isc multiplier works, and why reverse-current backfeed melts roof wiring without combiner protection.",
-      "keywords": "NEC 690.9 solar string fuse 3 parallel strings, 1.56 Isc solar fuse calculation, solar DC combiner box sizing, PV backfeed current protection",
-      "faq_q": "Why do 1 or 2 parallel solar strings usually need no string fuses, while 3 or more parallel strings require fuses per NEC 690.9?",
-      "faq_a": "Solar panels are current-limited sources. With only 2 parallel strings, a short circuit in String 1 only receives backfeed from String 2 (roughly 1× Isc), which PV wire and module busbars are rated to withstand safely. With 3 or more parallel strings, all healthy strings dump combined current (2×, 3×, or more Isc) backward into the single faulted string—exceeding its maximum series fuse rating and sparking rooftop fires.",
-      "body_html": "<p>Building a multi-string rooftop or ground-mount solar array brings up a frequent DIY question: do I actually need an expensive DC combiner box with inline gPV fuses, or can I just use Y-branch connectors?</p><h2>1. Backfeed Physics: The 3-String Threshold (NEC 690.9)</h2><p>Unlike a lithium battery bank capable of blasting thousands of Amps into a short circuit, a photovoltaic string is self-limiting near its Short-Circuit Current (<code>Isc</code>, typically <code>9A–14A</code>). If you parallel just <strong>two strings</strong>, the maximum backfeed from one healthy string into a shorted neighbor is <code>1 &times; Isc</code>—well below standard <code>15A–20A</code> module fuse limits.</p><p>Once you connect <strong>3 or more parallel strings</strong> into one MPPT input, a ground fault or pinched MC4 in String #1 pulls backfeed from String #2 <em>plus</em> String #3 (<code>2 &times; Isc &approx; 24A–28A</code>) straight backward through a single wire rated below that combined surge. At 3+ parallel strings, <strong>per-string DC fusing (<code>1000V DC</code> / <code>1500V DC gPV</code> rated)</strong> inside a combiner box becomes mandatory.</p><h2>2. The 1.56&times; Sizing Formula (NEC 690.8)</h2><p>Solar standards apply two stacked <code>125%</code> multipliers: <code>1.25</code> for peak cloud-edge irradiance surges above STC, and <code>1.25</code> for continuous duty (&gt;3 hours):</p><p><code>Minimum OCPD &amp; Wire Ampacity = Isc &times; 1.25 &times; 1.25 = Isc &times; 1.56</code></p><p>For a panel rated at <code>Isc = 11.2A</code> with a Max Series Fuse Rating of <code>20A</code>: <code>11.2 &times; 1.56 = 17.5A</code> &rarr; install a <strong>20A 1000V DC gPV fuse</strong> per string (never exceed the panel sticker's Max Series Fuse Rating!).</p><p>Verify PV string voltage drop, cold-morning Voc headroom, and combiner output cable sizing in <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1735,13 +1723,13 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-25",
-    "carpentry_blog": "2026-12-25",
-    "rv_camper_blog": "2026-12-25",
-    "country_radio_blog": "2026-12-20",
+    "electric_blog": "2026-12-26",
+    "carpentry_blog": "2026-12-26",
+    "rv_camper_blog": "2026-12-26",
+    "country_radio_blog": "2026-12-26",
     "christmas_radio_blog": "2026-12-22",
     "radios_mexico_blog": "2026-12-24"
   },
-  "last_radio_published": "2026-12-24",
-  "last_radio_blog": "radios_mexico_blog"
+  "last_radio_published": "2026-12-26",
+  "last_radio_blog": "country_radio_blog"
 }
