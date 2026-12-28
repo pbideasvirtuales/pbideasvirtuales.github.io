@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-27",
-  "last_blog": "electric_blog",
-  "last_run_at": "2026-12-27T15:26:32.502877-03:00",
-  "remaining_count": 30,
+  "last_published": "2026-12-28",
+  "last_blog": "christmas_radio_blog",
+  "last_run_at": "2026-12-28T20:19:11.283678-03:00",
+  "remaining_count": 26,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1346,21 +1346,45 @@
       "published_at": "2026-12-27T15:26:32.502877-03:00",
       "url": "https://pbideasvirtuales.github.io/electric_blog/ev-level-2-charger-wiring-nec-625-continuous-load-nema-14-50.html",
       "remaining_after": 30
+    },
+    {
+      "slug": "spiral-and-winder-stair-code-irc-r311-7-5-walkline-depth",
+      "title": "Winder &amp; Turning Stair Layout (IRC R311.7.5.2.1): The 12-Inch Walkline &amp; 6-Inch Minimum",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-28",
+      "published_at": "2026-12-28T20:19:11.283678-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/spiral-and-winder-stair-code-irc-r311-7-5-walkline-depth.html",
+      "remaining_after": 26
+    },
+    {
+      "slug": "rv-electric-trailer-brakes-controller-gain-magnet-amperage-test",
+      "title": "Electric Trailer Brakes: Testing 3.2&Omega; Magnets, Setting Controller Gain &amp; Bedding Shoes",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-28",
+      "published_at": "2026-12-28T20:19:11.283678-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/rv-electric-trailer-brakes-controller-gain-magnet-amperage-test.html",
+      "remaining_after": 26
+    },
+    {
+      "slug": "three-phase-wye-vs-delta-208v-vs-240v-high-leg-wild-leg",
+      "title": "3-Phase 208Y/120V Wye vs. 240V High-Leg Delta: Avoiding the 208V 'Wild Leg' Disaster",
+      "blog": "electric_blog",
+      "published_date": "2026-12-28",
+      "published_at": "2026-12-28T20:19:11.283678-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/three-phase-wye-vs-delta-208v-vs-240v-high-leg-wild-leg.html",
+      "remaining_after": 26
+    },
+    {
+      "slug": "bing-crosby-ampex-magnetic-tape-revolution-holiday-radio-1947",
+      "title": "How Bing Crosby &amp; Secret German Tape Machines Transformed Holiday Radio Forever in 1947",
+      "blog": "christmas_radio_blog",
+      "published_date": "2026-12-28",
+      "published_at": "2026-12-28T20:19:11.283678-03:00",
+      "url": "https://pbideasvirtuales.github.io/christmas_radio_blog/bing-crosby-ampex-magnetic-tape-revolution-holiday-radio-1947.html",
+      "remaining_after": 26
     }
   ],
   "queue": [
-    {
-      "blog": "christmas_radio_blog",
-      "slug": "bing-crosby-ampex-magnetic-tape-revolution-holiday-radio-1947",
-      "title": "How Bing Crosby &amp; Secret German Tape Machines Transformed Holiday Radio Forever in 1947",
-      "hero_img": "assets/ley08_bingcrosby_lavozdeterciopelo.webp",
-      "hero_caption": "Refusing rigid live network schedules so he could spend afternoons on golf courses, Bing Crosby bankrolled Ampex's first US magnetic tape recorder—revolutionizing music forever.",
-      "summary": "Before Bing Crosby backed Jack Mullin and Ampex in 1947, network radio demanded grueling live broadcasts twice nightly. Discover how crooning intimacy and magnetic tape created modern holiday audio.",
-      "keywords": "Bing Crosby Ampex magnetic tape 1947, Philco Radio Time Jack Mullin Magnetophon, Bing Crosby crooning microphone technique, classic christmas radio history",
-      "faq_q": "How did Bing Crosby revolutionize radio broadcasting and music recording in 1947?",
-      "faq_a": "Frustrated by live radio deadlines and blurry 16-inch transcription discs on his show 'Philco Radio Time,' Bing Crosby witnessed engineer Jack Mullin demonstrate modified German Magnetophon tape machines in 1947. Crosby immediately invested $50,000 in the tiny electronics firm Ampex to build the Model 200—launching the first pre-recorded network radio broadcasts on magnetic tape and pioneering modern studio tape editing.",
-      "body_html": "<p>Close your eyes on a snowy December evening and let <strong>Bing Crosby's</strong> warm baritone float gently out of a speaker on <em>\"I'll Be Home for Christmas\"</em> or <em>\"Silver Bells.\"</em> That effortless, fireside calm wasn't merely vocal luck—Crosby literally re-engineered both how singers approached microphones and how human sound was preserved on tape.</p>\n\n        <h2>1. The Whisper That Replaced Opera Bellowing</h2>\n        <p>Before electric condenser microphones arrived in the late 1920s, singers had to belt powerfully over unamplified horns toward the back row of Vaudeville theaters. Young Harry Lillis \"Bing\" Crosby noticed something magical about delicate radio ribbon and condenser mics: if you leaned in close and sang conversationally—almost whispering softly—listeners sitting around living room consoles felt like an old friend was sitting right across the rug. Critics scoffed at \"crooning,\" yet millions fell instantly in love.</p>\n\n        <h2>2. Golf Courses, Wartime Tape &amp; The Ampex Gamble (1947)</h2>\n        <p>Even at the peak of NBC's <em>Kraft Music Hall</em>, network bosses forced stars to perform every weekly show <strong>live twice a night</strong>—once for the East Coast and three hours later for California! When Crosby moved to ABC for <em>Philco Radio Time</em> in 1946 demanding pre-recorded shows, clunky 16-inch wax transcription discs sounded muffled and hissed horribly.</p>\n        <p>Then in 1947, former Army Signal Corps engineer <strong>Jack Mullin</strong> demonstrated two captured German <em>Magnetophon</em> reel-to-reel tape machines in Hollywood. Crosby was thunderstruck: audio sounded indistinguishable from live broadcast, and mistakes vanished cleanly with scissors and splicing tape! Investing <code>$50,000</code> out of his own pocket into a struggling six-person startup called <strong>Ampex</strong>, Crosby funded the American <strong>Ampex Model 200</strong>—changing radio, multi-track studios, and holiday playlists forever.</p>\n        <p>Hear Crosby's velvet golden-era crooner classics streaming 24/7 with zero buffering inside <strong>Christmas Radio: Holiday Music</strong>.</p>"
-    },
     {
       "blog": "christmas_radio_blog",
       "slug": "o-holy-night-french-wine-merchant-jewish-composer-1906-radio-first",
@@ -1495,18 +1519,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "spiral-and-winder-stair-code-irc-r311-7-5-walkline-depth",
-      "title": "Winder &amp; Turning Stair Layout (IRC R311.7.5.2.1): The 12-Inch Walkline &amp; 6-Inch Minimum",
-      "hero_img": "assets/fr09_stair_stringer_layout.webp",
-      "hero_caption": "Pie-shaped winder treads fail inspection when their narrow inside corner pinches below 6 inches or when tread depth at the 12-inch walkline drops under 10 inches.",
-      "summary": "Build safe, code-compliant L-turn and U-turn winder stairs without full square landings. Learn IRC R311.7.5.2.1 walkline geometry (12 inches from narrow end), 10-inch minimum depth, and 3/8-inch uniformity.",
-      "keywords": "IRC R311.7.5.2.1 winder stair treads, 12 inch walkline 10 inch tread 6 inch minimum, pie shaped stairs building code, turning stair layout",
-      "faq_q": "What are the minimum tread depth measurements required for pie-shaped winder stairs under IRC R311.7.5.2.1?",
-      "faq_a": "Winder treads must measure at least 10 inches deep along the 'walkline' (located 12 inches inside from the narrow side of the tread) and at least 6 inches deep at their narrowest point inside the clear stair width. Additionally, the largest and smallest tread depths at the walkline cannot differ by more than 3/8 inch.",
-      "body_html": "<p>When tight floor plans leave no room for a full <code>36&quot; &times; 36&quot;</code> flat landing to turn a staircase 90 degrees, builders turn to wedge-shaped <strong>Winder Treads</strong>—and promptly run afoul of the building inspector if treads converge to a razor point at the inside corner.</p><h2>1. How the 12-Inch Walkline Works (IRC R311.7.5.2.1)</h2><p>People don't walk tightly hugging an inside corner post—human footsteps naturally track along a line roughly one foot out from the narrow railing side. Therefore, the IRC measures winder safety at two strict checkpoints:</p><ul><li><strong>The <code>12&quot;</code> Walkline Check:</strong> Draw an arc <strong>12 inches</strong> in from the narrow edge of the winder. Along that arc, every tread depth must measure at least <strong>10 inches</strong> (matching straight stairs!), and all treads in the entire flight must agree within <strong>3/8 inch</strong>.</li><li><strong>The <code>6&quot;</code> Narrow-End Floor:</strong> Even at the tightest inside edge of the clear stair width, a winder tread can never narrow below <strong>6 inches</strong>—meaning you usually offset the inside corner newel post outward rather than converging three radial lines to a sharp point!</li></ul><h2>2. Keep Riser Heights Dead Equal</h2><p>All straight steps and winder steps in the same flight share one uniform riser height (max <code>7-3/4&quot;</code>, max <code>3/8&quot;</code> variance across the whole flight). Verify equal riser counts, Blondel comfort (<code>2R + T = 24&quot;–25&quot;</code>), and stringer cuts in <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "engineered-lvl-beams-vs-solid-sawn-headers-bearing-length-irc",
       "title": "LVL Beams vs. Solid-Sawn Headers: Multi-Ply Fastening, End Bearing &amp; Zero-Notch Rules",
       "hero_img": "assets/fr15_window_door_header_framing.webp",
@@ -1516,30 +1528,6 @@
       "faq_q": "Why do multi-ply LVL beams require specific nailing or structural screw patterns instead of random framing nails?",
       "faq_a": "When a floor or roof load rests on only one side of a 2-ply or 3-ply LVL beam (such as joist hangers on the face), the engineered ply fastening schedule transfers vertical shear evenly across all plies so they act as a single composite beam rather than overloading the outer ply.",
       "body_html": "<p>Spanning a 16-foot double garage door or removing a load-bearing kitchen wall pushes traditional double <code>2x12</code> Doug Fir headers past their deflection limits—which is where <strong>Laminated Veneer Lumber (LVL)</strong> shines with nearly double the allowable bending strength and zero seasonal twisting.</p><h2>1. Multi-Ply Fastening &amp; Asymmetric Loads</h2><p>Standard <code>1-3/4&quot;</code> thick LVL plies are commonly doubled (<code>3-1/2&quot;</code>, matching a <code>2x4</code> wall!) or tripled (<code>5-1/4&quot;</code>, matching a <code>2x6</code> wall with <code>1/4&quot;</code> shim). Never guess fasteners: follow the manufacturer's spec (commonly <code>3 rows of 16d sinkers/10d commons @ 12&quot; OC</code> staggered for 2-ply top-loaded headers, escalating to staggered <strong>structural timber screws</strong> like SDS/HeadLOK when side-loaded by floor joist hangers!).</p><h2>2. End Bearing &amp; Compression Perpendicular to Grain</h2><ul><li><strong>Jack Stud Bearing:</strong> Small headers need at least <strong>1-1/2 inches</strong> (1 jack stud) of end bearing, while wide spans and heavy girder beams commonly demand <strong>3 inches to 4-1/2 inches</strong> (2 or 3 jack studs) so the beam doesn't crush the soft horizontal wall plate fibers beneath it.</li><li><strong>Zero Field Notching:</strong> Never notch the top or bottom edge of an LVL beam for pipes or rafters, and drill small holes strictly inside the manufacturer's middle-third zone chart.</li></ul><p>Calculate rough opening sizes, jack/king stud counts, and header thicknesses on site inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "rv-electric-trailer-brakes-controller-gain-magnet-amperage-test",
-      "title": "Electric Trailer Brakes: Testing 3.2&Omega; Magnets, Setting Controller Gain &amp; Bedding Shoes",
-      "hero_img": "assets/rv17_frenos_motor_montana_remolque.webp",
-      "hero_caption": "Before towing down a mountain pass, verify each electric brake magnet pulls ~3 Amps (~3.2 Ohms) and dial in proportional controller gain so the trailer stops straight without locking wheels.",
-      "summary": "Keep travel trailers and fifth-wheels stopping smoothly on steep grades. Learn how to test electric brake magnets with a multimeter (3.2–3.5 Ω / ~3A per wheel), calibrate brake controller gain, and bed-in new shoes.",
-      "keywords": "electric trailer brake magnet ohms 3.2 amps, trailer brake controller gain setup, proportional vs time delayed brake controller, bedding in trailer brakes",
-      "faq_q": "What electrical resistance and amperage should a healthy 10-inch or 12-inch RV electric trailer brake magnet measure?",
-      "faq_a": "A healthy 12V electric trailer brake magnet typically measures roughly 3.2 to 3.5 Ohms across its two leads (disconnected) and draws about 3.0 to 3.2 Amps when energized at 12V DC. Reading 0 Ohms indicates a dead short, while open/OL resistance means a broken wire or burned magnet coil.",
-      "body_html": "<p>Many travel trailer owners hook up their 7-way round plug, see a green light on the dash controller, and assume all four trailer wheels are braking—only to discover on a wet descent that broken axle wires left the tow vehicle doing 100% of the stopping.</p><h2>1. Multi-Meter Magnet Check &amp; Parallel Math</h2><p>Trailer brake magnets are wired in <strong>parallel</strong> along the blue brake wire inside the 7-pin harness. Because parallel resistances divide:</p><ul><li><strong>Single 10&quot;/12&quot; Magnet:</strong> ~<code>3.2–3.5 &Omega;</code> DC resistance, pulling ~<code>3.0–3.2A</code> under load.</li><li><strong>Dual-Axle (4 Brakes):</strong> Total circuit draw at full manual override should read ~<code>12A–15A</code> on a DC clamp meter. If a 4-brake trailer pulls only <code>6A</code>, two wheels have broken axle wires or glazed, worn-out magnets!</li></ul><h2>2. Setting Proportional Gain Without Skidding</h2><p>Always choose a <strong>proportional (accelerometer-based)</strong> brake controller rather than a cheap time-delayed unit. To set gain on an empty flat street at <code>25 mph (40 km/h)</code>, squeeze the manual override slider fully: adjust gain upward until the trailer tires are just short of locking/chirping on dry asphalt, then dial back one notch. Also pull the emergency <strong>breakaway pin</strong> once a year to confirm the trailer's 12V battery locks all wheels immediately.</p><p>Check trailer tongue-weight balance, pre-trip safety checklists, and downhill towing guides offline inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "three-phase-wye-vs-delta-208v-vs-240v-high-leg-wild-leg",
-      "title": "3-Phase 208Y/120V Wye vs. 240V High-Leg Delta: Avoiding the 208V 'Wild Leg' Disaster",
-      "hero_img": "assets/el10_equilibrio_fases_trifasica_neutro.webp",
-      "hero_caption": "In an older 240V center-tapped High-Leg Delta panel, the orange B-phase reads 208 Volts to neutral instead of 120V—instantly blowing any 120V breaker landed on that bus stab.",
-      "summary": "Understand 3-phase Wye (208Y/120V, 480Y/277V, 400Y/230V) vs. High-Leg Delta (240V/120V) systems, the √3 (1.732) line-to-neutral math, and NEC 110.15 orange wild-leg marking.",
-      "keywords": "three phase wye vs delta 208V 240V, high leg delta wild leg 208V to neutral, NEC 110.15 orange wire high leg, square root of 3 three phase math",
-      "faq_q": "Why does one phase in a 240V High-Leg Delta commercial panel measure 208 Volts to neutral instead of 120 Volts?",
-      "faq_a": "In a 240V center-tapped Delta transformer, the Neutral is tapped midway along one 240V winding (giving 120V on Phase A and Phase C to Neutral). By vector trigonometry across the 60-degree equilateral triangle, the third corner (Phase B) sits √3 × 120V = 207.8V (208V) above Neutral—meaning any single-pole 120V circuit connected to Phase B receives 208V and burns out immediately.",
-      "body_html": "<p>Walking into an unfamiliar commercial workshop panel without measuring every phase-to-neutral voltage with a True-RMS meter can turn a routine <code>120V</code> outlet addition into an expensive smoke show.</p><h2>1. 208Y/120V Wye vs. 400Y/230V Wye (The <code>&radic;3</code> Law)</h2><p>In a balanced <strong>Wye (Star)</strong> transformer, all three coils share a grounded center Neutral point separated by <code>120&deg;</code>:</p><ul><li><strong>North America Commercial (<code>208Y/120V</code>):</strong> Each phase-to-neutral is <code>120V</code>; phase-to-phase is <code>120V &times; 1.732 = 208V</code> (not 240V!). Heavy commercial lighting &amp; HVAC uses <code>480Y/277V</code>.</li><li><strong>IEC / Europe / LatAm (<code>400Y/230V</code> or <code>380Y/220V</code>):</strong> Each phase-to-neutral is <code>220V–230V</code>; phase-to-phase is <code>380V–400V</code>.</li></ul><h2>2. The 240V High-Leg ('Wild Leg') Delta Trap</h2><p>Older machine shops, farms, and legacy commercial buildings sometimes use a <code>240V / 120V</code> <strong>4-Wire High-Leg Delta</strong> service so 3-phase motors get <code>240V</code> while lights get <code>120V</code>. Because Neutral connects to the midpoint of the A-C coil, Phase A-to-N = <code>120V</code> and Phase C-to-N = <code>120V</code>—but Phase B sits across the altitude of the triangle: <code>120V &times; &radic;3 = 208V</code> to Neutral! Under <strong>NEC 110.15</strong> and <strong>408.3(E)</strong>, this high leg must always occupy the center B busbar (or be clearly marked <strong>ORANGE</strong>) and use only 2-pole or 3-pole breakers rated for straight <code>240V</code>, never <code>120V</code> slash-rated <code>120/240V</code> breakers.</p><p>Calculate exact 3-phase line current (<code>I = P / [&radic;3 &times; V &times; cos &phi;]</code>), wire sizes, and voltage drop in <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1714,13 +1702,13 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-27",
-    "carpentry_blog": "2026-12-27",
-    "rv_camper_blog": "2026-12-27",
+    "electric_blog": "2026-12-28",
+    "carpentry_blog": "2026-12-28",
+    "rv_camper_blog": "2026-12-28",
     "country_radio_blog": "2026-12-26",
-    "christmas_radio_blog": "2026-12-22",
+    "christmas_radio_blog": "2026-12-28",
     "radios_mexico_blog": "2026-12-24"
   },
-  "last_radio_published": "2026-12-26",
-  "last_radio_blog": "country_radio_blog"
+  "last_radio_published": "2026-12-28",
+  "last_radio_blog": "christmas_radio_blog"
 }
