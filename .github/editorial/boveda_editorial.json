@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-28",
-  "last_blog": "christmas_radio_blog",
-  "last_run_at": "2026-12-28T20:19:11.283678-03:00",
-  "remaining_count": 26,
+  "last_published": "2026-12-29",
+  "last_blog": "electric_blog",
+  "last_run_at": "2026-12-29T17:44:12.318843-03:00",
+  "remaining_count": 23,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1382,6 +1382,33 @@
       "published_at": "2026-12-28T20:19:11.283678-03:00",
       "url": "https://pbideasvirtuales.github.io/christmas_radio_blog/bing-crosby-ampex-magnetic-tape-revolution-holiday-radio-1947.html",
       "remaining_after": 26
+    },
+    {
+      "slug": "engineered-lvl-beams-vs-solid-sawn-headers-bearing-length-irc",
+      "title": "LVL Beams vs. Solid-Sawn Headers: Multi-Ply Fastening, End Bearing &amp; Zero-Notch Rules",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-29",
+      "published_at": "2026-12-29T17:44:12.318843-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/engineered-lvl-beams-vs-solid-sawn-headers-bearing-length-irc.html",
+      "remaining_after": 23
+    },
+    {
+      "slug": "camper-roof-vent-fan-airflow-cfm-intake-exhaust-pressure-math",
+      "title": "Camper Roof Vent Aerodynamics (CFM): Why Closing Every Window Stalls Fans &amp; Pulls Tank Odors",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-29",
+      "published_at": "2026-12-29T17:44:12.318843-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/camper-roof-vent-fan-airflow-cfm-intake-exhaust-pressure-math.html",
+      "remaining_after": 23
+    },
+    {
+      "slug": "split-phase-120-240v-mwbc-handle-tie-nec-210-4",
+      "title": "Multiwire Branch Circuits (MWBC, NEC 210.4): Why Two Hots on the Same Leg Overload the Neutral",
+      "blog": "electric_blog",
+      "published_date": "2026-12-29",
+      "published_at": "2026-12-29T17:44:12.318843-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/split-phase-120-240v-mwbc-handle-tie-nec-210-4.html",
+      "remaining_after": 23
     }
   ],
   "queue": [
@@ -1519,18 +1546,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "engineered-lvl-beams-vs-solid-sawn-headers-bearing-length-irc",
-      "title": "LVL Beams vs. Solid-Sawn Headers: Multi-Ply Fastening, End Bearing &amp; Zero-Notch Rules",
-      "hero_img": "assets/fr15_window_door_header_framing.webp",
-      "hero_caption": "Nailing two or three 1-3/4 inch LVL plies together on site isn't casual framing—without the manufacturer's staggered fastener or structural screw schedule, individual plies slide independently under load.",
-      "summary": "Build rigid window, garage, and structural beam headers with Laminated Veneer Lumber (LVL). Learn multi-ply nailing vs. structural screws, minimum jack-stud end bearing, and why LVLs cannot be notched.",
-      "keywords": "LVL beam vs solid lumber header, multi ply LVL fastening schedule, minimum bearing length jack stud 1.5 inch 3 inch, laminated veneer lumber rules",
-      "faq_q": "Why do multi-ply LVL beams require specific nailing or structural screw patterns instead of random framing nails?",
-      "faq_a": "When a floor or roof load rests on only one side of a 2-ply or 3-ply LVL beam (such as joist hangers on the face), the engineered ply fastening schedule transfers vertical shear evenly across all plies so they act as a single composite beam rather than overloading the outer ply.",
-      "body_html": "<p>Spanning a 16-foot double garage door or removing a load-bearing kitchen wall pushes traditional double <code>2x12</code> Doug Fir headers past their deflection limits—which is where <strong>Laminated Veneer Lumber (LVL)</strong> shines with nearly double the allowable bending strength and zero seasonal twisting.</p><h2>1. Multi-Ply Fastening &amp; Asymmetric Loads</h2><p>Standard <code>1-3/4&quot;</code> thick LVL plies are commonly doubled (<code>3-1/2&quot;</code>, matching a <code>2x4</code> wall!) or tripled (<code>5-1/4&quot;</code>, matching a <code>2x6</code> wall with <code>1/4&quot;</code> shim). Never guess fasteners: follow the manufacturer's spec (commonly <code>3 rows of 16d sinkers/10d commons @ 12&quot; OC</code> staggered for 2-ply top-loaded headers, escalating to staggered <strong>structural timber screws</strong> like SDS/HeadLOK when side-loaded by floor joist hangers!).</p><h2>2. End Bearing &amp; Compression Perpendicular to Grain</h2><ul><li><strong>Jack Stud Bearing:</strong> Small headers need at least <strong>1-1/2 inches</strong> (1 jack stud) of end bearing, while wide spans and heavy girder beams commonly demand <strong>3 inches to 4-1/2 inches</strong> (2 or 3 jack studs) so the beam doesn't crush the soft horizontal wall plate fibers beneath it.</li><li><strong>Zero Field Notching:</strong> Never notch the top or bottom edge of an LVL beam for pipes or rafters, and drill small holes strictly inside the manufacturer's middle-third zone chart.</li></ul><p>Calculate rough opening sizes, jack/king stud counts, and header thicknesses on site inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "pocket-door-framing-rough-opening-math-2x-width-plus-1-inch",
       "title": "Pocket Door Framing Math: The (2&times; Width + 1&quot;) Formula &amp; Preventing Drywall Warping",
       "hero_img": "assets/fr13_nominal_vs_actual_lumber.webp",
@@ -1540,30 +1555,6 @@
       "faq_q": "What is the exact rough opening width and height formula for framing a standard interior pocket door?",
       "faq_a": "For a standard 80-inch tall interior door slab, the framed Rough Opening width equals (2 × Door Width) + 1 inch (for example, a 36-inch door needs a 73-inch wide rough opening), and the Rough Opening height is 84-1/2 inches above the finished subfloor.",
       "body_html": "<p>Nothing frustrates homeowners more than a brand-new bathroom pocket door that scrapes the jamb, jumps off its track, or pops drywall screws every time someone leans on the wall.</p><h2>1. Exact Rough Opening Formulas</h2><p>Because the door slab needs space to slide completely inside the wall cavity plus clearance for the split-jamb strike and pocket stop:</p><ul><li><strong>Rough Opening Width:</strong> <code>(2 &times; Door Slab Width) + 1 inch</code>. (Example: a <code>30&quot;</code> door = <code>61&quot;</code> RO; a <code>32&quot;</code> door = <code>65&quot;</code> RO; a <code>36&quot;</code> door = <code>73&quot;</code> RO).</li><li><strong>Rough Opening Height:</strong> <code>84-1/2 inches</code> from the top of the subfloor for a standard <code>80&quot;</code> slab (verify your specific track kit instructions!).</li><li><strong>Remember Header Sizing:</strong> Even across a non-bearing partition, frame a rigid, perfectly level <code>2x6</code> or double <code>2x4</code> header across the entire <code>61&quot;–73&quot;</code> span—if the header sags <code>1/4&quot;</code>, the door will bind permanently.</li></ul><h2>2. Stop Drywall Screw Pops &amp; Bowed Pockets</h2><p>Never install standard <code>1-5/8&quot;</code> drywall screws into pocket-frame split studs—screw tips poke right through the thin wood into the sliding door face! Use <strong>1-inch fine-thread drywall screws</strong> into <strong>steel-channel wrapped split studs</strong> (or frame a <code>2x6</code> wet/pocket wall), and never hang heavy towel bars or electrical boxes in the pocket cavity.</p><p>Verify rough opening dimensions, <code>1/16&quot;</code> tape cuts, and header lumber quickly inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "camper-roof-vent-fan-airflow-cfm-intake-exhaust-pressure-math",
-      "title": "Camper Roof Vent Aerodynamics (CFM): Why Closing Every Window Stalls Fans &amp; Pulls Tank Odors",
-      "hero_img": "assets/rv06_condensacion_ventilacion_humedad.webp",
-      "hero_caption": "Running a 900 CFM roof exhaust fan in an airtight camper van with zero intake windows open creates a vacuum—starving fan airflow and pulling sewer gas straight past sink traps.",
-      "summary": "Optimize campervan cooling and moisture control using airflow physics. Calculate Air Changes per Minute (CFM vs. cabin ft³), cross-draft window placement, and how negative pressure drains P-traps.",
-      "keywords": "campervan roof fan CFM airflow calculation, Maxxair fan open window cross ventilation, negative pressure RV odors, air changes per hour camper",
-      "faq_q": "Why should you always crack a shaded lower window when running a high-powered 12V camper roof exhaust fan?",
-      "faq_a": "A roof fan cannot push hot air out if replacement cool air cannot enter. With all windows sealed, static pressure builds against the fan blades—slashing real CFM airflow, wasting battery power, and creating cabin vacuum that can pull stale grey/black tank air through weak sink seals or unvented combustion flues.",
-      "body_html": "<p>Installing a 10-speed reversible <code>900 CFM</code> rooftop fan is the single best off-grid cooling upgrade in any campervan—yet running it with every window latched shut defeats basic fluid dynamics.</p><h2>1. Cabin Volume &amp; Air Changes Per Minute</h2><p>A standard cargo campervan interior holds roughly <code>350 to 500 cubic feet</code> (<code>10–14 m&sup3;</code>) of air. At just <code>40%</code> speed (~<code>350 CFM</code>) with a clean cross-draft, that fan exchanges the entire volume of your van nearly <strong>once every minute</strong>! Without an intake opening, however, static vacuum stalls blade efficiency and strains the 12V fan motor.</p><h2>2. Laminar Cross-Flow Rules for Maximum Cooling</h2><ol><li><strong>Exhaust High, Intake Low &amp; Shaded:</strong> Hot air pools against the ceiling. Set the roof fan to <strong>Exhaust</strong> (blowing outward) and crack a single <em>shaded-side</em> bunk or floor-level window <code>2–3 inches</code>—pulling cool outside air straight across your bed before exiting overhead.</li><li><strong>Close Nearby Roof Vents:</strong> If you leave a second roof hatch open 4 feet away, incoming air takes the short-circuit path across the ceiling without cooling the lower living zone!</li><li><strong>Cooking vs. Sleeping:</strong> Run exhaust over the stove to dump cooking steam immediately (<code>1 kg</code> propane creates nearly <code>1 L</code> of water vapor), then switch to whisper-quiet 10%–20% exhaust overnight to eliminate window condensation.</li></ol><p>Calculate exact cabin volume airflow (CFM/m&sup3;) and heating/cooling BTUs in <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "split-phase-120-240v-mwbc-handle-tie-nec-210-4",
-      "title": "Multiwire Branch Circuits (MWBC, NEC 210.4): Why Two Hots on the Same Leg Overload the Neutral",
-      "hero_img": "assets/el06_corte_neutro_protector_tension.webp",
-      "hero_caption": "On opposite 120V legs (240V apart), a shared neutral only carries the DIFFERENCE between loads. Land both hots on the same leg and neutral current DOUBLES—melting insulation silently.",
-      "summary": "Master NEC 210.4 Multiwire Branch Circuit (MWBC) safety: opposite-leg phase cancellation, why handle-ties prevent fatal neutral shock during maintenance, and pigtailing neutral receptacles.",
-      "keywords": "NEC 210.4 MWBC multiwire branch circuit, shared neutral same phase double current, MWBC handle tie 2 pole breaker, pigtail neutral MWBC NEC 300.13",
-      "faq_q": "Why must two hot wires of a shared-neutral Multiwire Branch Circuit always be placed on opposite 120V legs (240V apart)?",
-      "faq_a": "When Hot 1 (Leg A) and Hot 2 (Leg B) are 180 degrees out of phase (240V between them), their return currents flow in opposite directions on the shared neutral—so neutral current equals |I_A - I_B| (zero when both draw 15A!). If accidentally landed on the same 120V leg (0V between them), currents ADD together (15A + 15A = 30A) on a 15A neutral wire with no breaker protecting the neutral.",
-      "body_html": "<p>Open an older kitchen or garage junction box and you will often spot a single <code>12/3</code> cable (Black, Red, White, Ground) feeding two separate <code>20A</code> circuits sharing one white neutral wire. Done right, a <strong>Multiwire Branch Circuit (MWBC)</strong> cuts copper and voltage drop in half; done wrong, it creates a silent neutral fire and shock hazard.</p><h2>1. Phase Cancellation vs. The Double-Current Trap</h2><p>In a North American <code>120/240V</code> split-phase panel, neighboring vertical breaker slots alternate between Leg A and Leg B. When Black sits on Leg A and Red sits on Leg B (<code>240V</code> measured between Black and Red), Leg A pushes current down the neutral while Leg B pulls at the exact same instant. If Black draws <code>16A</code> and Red draws <code>12A</code>, the shared white wire only carries <code>16A - 12A = 4A</code>!</p><p>However, if someone rearranges breakers or uses a tandem/half-height breaker and lands Black and Red on the <em>same</em> 120V leg (<code>0V</code> between Black and Red), both circuits dump return current in phase: <code>16A + 16A = 32 Amps</code> flowing continuously through a single <code>12 AWG</code> neutral wire that has <strong>zero overcurrent breaker</strong> on it.</p><h2>2. Mandatory Safety Rules (NEC 210.4 &amp; 300.13(B))</h2><ul><li><strong>Handle-Tie / 2-Pole Breaker (NEC 210.4(B)):</strong> Both ungrounded conductors must disconnect simultaneously at the panel so a technician turning off Black to replace a switch doesn't get shocked by live return current coming from Red through the shared neutral.</li><li><strong>Pigtail Neutrals at Devices (NEC 300.13(B)):</strong> Never pass an MWBC neutral through the side screws of a receptacle—always pigtail the two cable neutrals together with a third wire to the outlet so unplugging or removing one outlet never breaks the neutral return for the second circuit (causing an open-neutral 240V surge!).</li></ul><p>Check branch-circuit voltage drop and neutral sizing across split-phase and 3-phase systems inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1702,9 +1693,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-28",
-    "carpentry_blog": "2026-12-28",
-    "rv_camper_blog": "2026-12-28",
+    "electric_blog": "2026-12-29",
+    "carpentry_blog": "2026-12-29",
+    "rv_camper_blog": "2026-12-29",
     "country_radio_blog": "2026-12-26",
     "christmas_radio_blog": "2026-12-28",
     "radios_mexico_blog": "2026-12-24"
