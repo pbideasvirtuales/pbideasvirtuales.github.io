@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2026-12-30",
-  "last_blog": "radios_mexico_blog",
-  "last_run_at": "2026-12-30T20:50:27.498724-03:00",
-  "remaining_count": 19,
+  "last_published": "2026-12-31",
+  "last_blog": "electric_blog",
+  "last_run_at": "2026-12-31T17:29:29.528357-03:00",
+  "remaining_count": 16,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1445,6 +1445,33 @@
       "published_at": "2026-12-30T20:50:27.498724-03:00",
       "url": "https://pbideasvirtuales.github.io/radios_mexico_blog/guillermo-gonzalez-camarena-inventor-television-color-mexico.html",
       "remaining_after": 19
+    },
+    {
+      "slug": "porch-and-deck-footings-frost-depth-sonotube-uplift-irc-r403",
+      "title": "Deck &amp; Porch Concrete Pier Footings (IRC R403): Frost Depth, Tributary Area &amp; Frost Heave",
+      "blog": "carpentry_blog",
+      "published_date": "2026-12-31",
+      "published_at": "2026-12-31T17:29:29.528357-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/porch-and-deck-footings-frost-depth-sonotube-uplift-irc-r403.html",
+      "remaining_after": 16
+    },
+    {
+      "slug": "rv-slide-out-seal-conditioning-schwinntek-cable-track-alignment",
+      "title": "RV Slide-Out Care: Schwintek vs. Rack-and-Pinion Mechanics, Battery Voltage &amp; Seal Flipping",
+      "blog": "rv_camper_blog",
+      "published_date": "2026-12-31",
+      "published_at": "2026-12-31T17:29:29.528357-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/rv-slide-out-seal-conditioning-schwinntek-cable-track-alignment.html",
+      "remaining_after": 16
+    },
+    {
+      "slug": "battery-internal-resistance-ir-cranking-voltage-sag-peukert",
+      "title": "Battery Internal Resistance (m&Omega;), Voltage Sag &amp; Peukert's Law: Why Resting Volts Lie",
+      "blog": "electric_blog",
+      "published_date": "2026-12-31",
+      "published_at": "2026-12-31T17:29:29.528357-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/battery-internal-resistance-ir-cranking-voltage-sag-peukert.html",
+      "remaining_after": 16
     }
   ],
   "queue": [
@@ -1570,18 +1597,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "porch-and-deck-footings-frost-depth-sonotube-uplift-irc-r403",
-      "title": "Deck &amp; Porch Concrete Pier Footings (IRC R403): Frost Depth, Tributary Area &amp; Frost Heave",
-      "hero_img": "assets/te27_concrete_slab_subbase_formwork.webp",
-      "hero_caption": "Pouring shallow 18-inch concrete piers in cold climates lets freezing soil grab rough concrete sides and jack the deck upward every winter—cracking ledger boards off the house.",
-      "summary": "Size concrete deck and porch pier footings properly under IRC R403 and R507. Learn frost-line depth rules, tributary load diameter math, and why smooth tubes or flared bases prevent winter frost heave.",
-      "keywords": "IRC R403 deck footing frost depth, sonotube concrete pier sizing R507, frost heave uplift smooth tube belled base, tributary load deck footing math",
-      "faq_q": "Why can shallow concrete deck footings lift a deck upward in winter even when the deck itself is extremely heavy?",
-      "faq_a": "Wet clay and silt expand roughly 9% when freezing below the surface. This frozen soil grips the rough sides of a shallow pier ('adfreezing') and exerts thousands of pounds of upward frost-heave jacking force—lifting the pier out of the ground unless the footing base sits below the local frost line with a flared/belled bottom or smooth cardboard tube form.",
-      "body_html": "<p>When an attached deck rises by <code>2 inches</code> every February and drops slightly every May, the concrete piers weren't poured to withstand winter frost—putting deadly lever stress directly on the house ledger board.</p><h2>1. Beat Frost Depth &amp; Adfreezing (IRC R403.1.4)</h2><ul><li><strong>Dig Below the Frost Line:</strong> Footing bottoms must extend below local undisturbed frost depth (ranging from <code>12&quot;</code> in mild southern zones to <code>36&quot;–48&quot;+</code> in northern US and Canadian winters).</li><li><strong>Smooth Tubes &amp; Belled Bases:</strong> Never pour concrete into jagged, tapered auger holes that act like inverted wedges! Use smooth waxed cardboard forms (Sonotube) or flare the bottom into a wider <strong>bell footing</strong> sitting below frost level so frozen upper soil slides past without lifting the pier.</li></ul><h2>2. Sizing Diameter by Tributary Area (IRC Table R507.3.1)</h2><p>A corner post carries only <code>1/4</code> of a beam bay, while a center post carries <code>1/2</code> of the deck's tributary load (<code>40 psf live + 10 psf dead = 50 psf</code> typical). On average <code>1,500 psf</code> clay-sand soil, a center pier supporting <code>80 sq. ft.</code> (<code>4,000 lbs</code>) needs <code>4,000 / 1,500 = 2.67 sq. ft.</code> of bearing area—roughly a <strong>22-inch diameter footing pad</strong> (not an undersized 8-inch tube!). Pour an oversized base pad first, then form a clean <code>10&quot;–12&quot;</code> pier shaft rising <code>6&quot;</code> above grade.</p><p>Calculate exact concrete cubic yards/meters, 80-lb premix bags, and rebar in <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "hurricane-ties-simpson-h2-5a-vs-toe-nailing-uplift-irc-r802-11",
       "title": "Hurricane Ties vs. Toe-Nailing (IRC R802.11): Why Wind Uplift Rips Unanchored Roofs Off Walls",
       "hero_img": "assets/fr16_speed_square_roof_angles.webp",
@@ -1591,30 +1606,6 @@
       "faq_q": "Why does a roof fly UPWARD during a severe windstorm instead of getting pushed downward?",
       "faq_a": "Like an airplane wing, wind rushing up and over a sloped roof creates high-velocity low pressure (Bernoulli suction) above the sheathing while positive wind pressure pushes up underneath overhanging eaves—turning the entire roof into a giant airfoil trying to lift straight off the wall plates.",
       "body_html": "<p>Post-storm engineering surveys after tornadoes and coastal gales reveal the same heartbreaking pattern: intact roofs lying upside down in neighboring yards because builders trusted <code>3</code> angled toe-nails instead of <code>$1.50</code> steel connectors.</p><h2>1. Why Toe-Nails Pull Out Like Loose Tacks</h2><p>Under <strong>IRC Table R802.11</strong>, three <code>16d</code> toe-nails driven through a rafter Birdsmouth into a double top plate provide only modest uplift resistance (~<code>400–450 lbs</code> depending on lumber species), and any slight wood split drops holding power toward zero. Installing a stamped galvanized <strong>hurricane tie</strong> (such as an H2.5A or H1) wraps steel straps with 8 to 10 shear-loaded <code>8d</code>/<code>10d</code> connector nails across the rafter and double top plate—often tripling uplift capacity past <code>1,300 lbs</code> per rafter!</p><h2>2. The Continuous Load Path Rule</h2><p>Strong roof ties are useless if the top plate simply lifts off the wall studs:</p><ul><li><strong>Roof-to-Wall:</strong> Metal hurricane ties at every rafter/truss bearing.</li><li><strong>Plate-to-Stud:</strong> Structural OSB sheathing overlapping both the upper top plate and stud field (or metal stud-to-plate straps in high-wind zones).</li><li><strong>Sill-to-Foundation:</strong> <code>1/2&quot;</code> anchor bolts embedded <code>7&quot;</code> deep into concrete every <code>6 ft</code> (<code>4 ft</code> in high seismic/wind zones) with <code>3&quot; &times; 3&quot;</code> plate washers.</li></ul><p>Plan exact rafter cuts, overhang extensions, and sheathing layouts cleanly inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "rv-slide-out-seal-conditioning-schwinntek-cable-track-alignment",
-      "title": "RV Slide-Out Care: Schwintek vs. Rack-and-Pinion Mechanics, Battery Voltage &amp; Seal Flipping",
-      "hero_img": "assets/rv07_checklist_pre_viaje_seguridad.webp",
-      "hero_caption": "Actuating a dual-motor Schwintek slide-out on a sagging 11.4V battery desynchronizes the left and right wall motors—jamming the room diagonally until dry rubber wiper seals tear.",
-      "summary": "Prevent $2,000 RV slide-out jams and water leaks. Compare Schwintek in-wall, cable, and hydraulic rack-and-pinion slides, why 12.6V+ power keeps dual motors synced, and dry-lube seal care.",
-      "keywords": "RV slide out maintenance Schwintek rack and pinion, RV slide wiper seal flipping conditioning, dry PTFE lube slide tracks, slide out low voltage desync",
-      "faq_q": "Why should you always ensure your RV battery is above 12.4V (or shore/engine charging) before operating an electric slide-out?",
-      "faq_a": "Electric dual-motor slide-out systems (especially Schwintek in-wall controllers) monitor motor Hall-effect counts and amperage draw to keep both sides moving identically. Low battery voltage slows motors unevenly under friction, causing one side to lag, tripping out-of-sync fault codes, and binding the slide box crooked inside its wall opening.",
-      "body_html": "<p>Few camping moments trigger faster panic than pressing the slide-out 'IN' button on checkout morning only to hear one corner stall halfway with a loud metallic pop.</p><h2>1. Know Your Slide Mechanism &amp; Weak Spots</h2><ul><li><strong>Rack-and-Pinion / Hydraulic Through-Frame:</strong> Steel square tubes under the floor driven by a central shaft or hydraulic rams. Extremely strong—keep lower steel gear racks lightly coated with <strong>dry PTFE spray</strong> (never wet grease that collects road grit!).</li><li><strong>In-Wall (Schwintek) &amp; Cable Slides:</strong> Twin aluminum gear tracks recessed right into the slide's vertical side walls. Keep top/bottom channels clean, never pack heavy gear unevenly against one wall, and <em>always</em> run the button 1–2 extra seconds at full IN and full OUT stops so the controller re-zeroes both motors!</li></ul><h2>2. Keep Rubber Wiper Seals Supple (Not Sticky)</h2><p>UV sun dries out outer EPDM rubber bulb and wiper seals until friction grabs the painted fiberglass wall and <strong>flips the wiper lip backward</strong>—funneling rain straight into your subfloor. Twice a year, clean seals with mild soap and apply dedicated <strong>rubber seal conditioner</strong> (avoid petroleum-based sprays that swell rubber), then inspect corners visually after every extension so wiper flaps always fold cleanly outward.</p><p>Level your chassis BEFORE extending slide-outs (diagonal frame twist binds tracks!) using the voice-guided leveler in <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "battery-internal-resistance-ir-cranking-voltage-sag-peukert",
-      "title": "Battery Internal Resistance (m&Omega;), Voltage Sag &amp; Peukert's Law: Why Resting Volts Lie",
-      "hero_img": "assets/so03_baterias_litio_lifepo4_vs_agm_bms.webp",
-      "hero_caption": "A sulfated AGM battery can read a healthy 12.7V at rest—then plunge instantly to 10.2V under a 150A inverter surge because high internal resistance steals voltage inside the cells.",
-      "summary": "Decode battery internal resistance (R_int), Ohm's Law voltage sag (I × R_int), and Peukert's exponent (1.20 AGM vs. 1.03 LiFePO4) to diagnose dying batteries before they fail off-grid.",
-      "keywords": "battery internal resistance milliohms voltage sag, Peukert exponent LiFePO4 vs AGM, resting open circuit voltage vs load test, inverter low voltage alarm surge",
-      "faq_q": "Why does a fully charged 12V lead-acid battery drop below 10.5V when starting a microwave inverter, even though its voltage was 12.7V moments earlier?",
-      "faq_a": "Every battery has internal electrical resistance (R_int). As lead plates sulfate or age, R_int climbs from ~5 mΩ up to 25–50 mΩ. Under a heavy 150A inverter draw, V_sag = 150A × 0.020 Ω = 3.0 Volts lost INSIDE the battery—dropping terminal voltage from 12.7V down to 9.7V and tripping the inverter's low-voltage cutoff.",
-      "body_html": "<p>One of the most puzzling moments in DC electrical troubleshooting happens when a battery bank reads a reassuring <code>12.7V</code> on a multimeter, yet crashes an inverter or diesel starter motor the millisecond a heavy load switches on.</p><h2>1. Internal Resistance &amp; The Invisible Voltage Divider</h2><p>A battery is an ideal chemical voltage source in series with an internal resistor (<code>R_int</code>). When zero current flows, a digital voltmeter reads full Open-Circuit Voltage (<code>Voc</code>). As soon as current (<code>I</code>) flows, terminal voltage drops by <code>V_terminal = Voc - (I &times; R_int)</code>. Heat lost inside the battery itself equals <code>I&sup2; &times; R_int</code>!</p><ul><li><strong>Healthy 100Ah LiFePO4:</strong> Typical internal resistance <code>~3–8 m&Omega;</code>. Under <code>100A</code> load, internal sag is barely <code>0.4–0.8V</code>.</li><li><strong>Healthy 100Ah AGM:</strong> Typical <code>~5–10 m&Omega;</code> when new, climbing past <code>25–40 m&Omega;</code> as plates sulfate—turning <code>100A</code> into a brutal <code>2.5V–4.0V</code> terminal collapse.</li></ul><h2>2. Peukert's Law: Fast Discharges Shrink Lead Capacity</h2><p>Lead-acid batteries suffer from slow acid diffusion inside thick lead plates—quantified by <strong>Peukert's Law</strong> (<code>C_actual = I^k &times; t</code>). With a Peukert exponent <code>k &approx; 1.15–1.30</code>, pulling <code>100A</code> from a <code>100Ah</code> AGM rated at the 20-hour rate doesn't give you 1 hour—it exhausts usable capacity in roughly <strong>30 minutes</strong>! By contrast, <code>LiFePO4</code> has a Peukert exponent near <code>1.02–1.05</code>, delivering almost 100% of its rated Amp-hours even at high C-rates.</p><p>Size heavy DC battery cables, low-drop shunts, and high-surge Class-T fuses cleanly inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1681,9 +1672,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2026-12-30",
-    "carpentry_blog": "2026-12-30",
-    "rv_camper_blog": "2026-12-30",
+    "electric_blog": "2026-12-31",
+    "carpentry_blog": "2026-12-31",
+    "rv_camper_blog": "2026-12-31",
     "country_radio_blog": "2026-12-26",
     "christmas_radio_blog": "2026-12-28",
     "radios_mexico_blog": "2026-12-30"
