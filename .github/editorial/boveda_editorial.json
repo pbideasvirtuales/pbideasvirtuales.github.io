@@ -1,10 +1,10 @@
 {
   "safety_threshold": 15,
   "critical_alert_threshold": 5,
-  "last_published": "2027-01-01",
-  "last_blog": "country_radio_blog",
-  "last_run_at": "2027-01-01T17:49:02.016258-03:00",
-  "remaining_count": 48,
+  "last_published": "2027-01-02",
+  "last_blog": "electric_blog",
+  "last_run_at": "2027-01-02T15:55:18.514793-03:00",
+  "remaining_count": 45,
   "history": [
     {
       "slug": "california-corner-vs-three-stud-corner-framing-lumber-savings-insulation",
@@ -1508,6 +1508,33 @@
       "published_at": "2027-01-01T17:49:02.016258-03:00",
       "url": "https://pbideasvirtuales.github.io/country_radio_blog/patsy-cline-1961-crash-and-one-take-recording-of-crazy.html",
       "remaining_after": 48
+    },
+    {
+      "slug": "fireblocking-and-draftstopping-concealed-framing-spaces-irc-r302-11",
+      "title": "Fireblocking &amp; Draftstopping (IRC R302.11): Sealing Stud Chases, Soffits &amp; Stair Cavities",
+      "blog": "carpentry_blog",
+      "published_date": "2027-01-02",
+      "published_at": "2027-01-02T15:55:18.514793-03:00",
+      "url": "https://pbideasvirtuales.github.io/carpentry_blog/fireblocking-and-draftstopping-concealed-framing-spaces-irc-r302-11.html",
+      "remaining_after": 45
+    },
+    {
+      "slug": "rv-and-home-surge-protectors-ems-joules-open-ground-reverse-polarity",
+      "title": "RV Electrical Management Systems (EMS) vs. Basic Surge Strips: Stopping 104V Brownouts &amp; Miswired Pedestals",
+      "blog": "rv_camper_blog",
+      "published_date": "2027-01-02",
+      "published_at": "2027-01-02T15:55:18.514793-03:00",
+      "url": "https://pbideasvirtuales.github.io/rv_camper_blog/rv-and-home-surge-protectors-ems-joules-open-ground-reverse-polarity.html",
+      "remaining_after": 45
+    },
+    {
+      "slug": "nec-110-14d-terminal-torque-specs-loose-lug-thermal-runaway",
+      "title": "Terminal Torque Specs (NEC 110.14(D)): Why 'Good &amp; Tight' Causes Breaker Thermal Runaway",
+      "blog": "electric_blog",
+      "published_date": "2027-01-02",
+      "published_at": "2027-01-02T15:55:18.514793-03:00",
+      "url": "https://pbideasvirtuales.github.io/electric_blog/nec-110-14d-terminal-torque-specs-loose-lug-thermal-runaway.html",
+      "remaining_after": 45
     }
   ],
   "queue": [
@@ -1621,18 +1648,6 @@
     },
     {
       "blog": "carpentry_blog",
-      "slug": "fireblocking-and-draftstopping-concealed-framing-spaces-irc-r302-11",
-      "title": "Fireblocking &amp; Draftstopping (IRC R302.11): Sealing Stud Chases, Soffits &amp; Stair Cavities",
-      "hero_img": "assets/fr19_california_corner_framing.webp",
-      "hero_caption": "Open dropped soffits over kitchen cabinets and open spaces beneath stair stringers act as hidden chimneys in a fire unless sealed every 10 feet with IRC R302.11 fireblocking.",
-      "summary": "Pass framing and insulation inspections without costly tear-outs. Learn all five IRC R302.11 fireblocking locations, approved materials (2x lumber, OSB, gypsum, mineral wool), and sealing around pipes.",
-      "keywords": "IRC R302.11 fireblocking concealed spaces, 10 foot horizontal fireblocking rule, stair stringer fireblock soffit chase, mineral wool fireblocking penetrations",
-      "faq_q": "What concealed areas inside a wood-framed home require fireblocking under IRC Section R302.11?",
-      "faq_a": "IRC R302.11 mandates fireblocking vertically at ceiling and floor levels, horizontally at intervals not exceeding 10 feet inside stud/furring spaces, at connections between vertical and horizontal concealed spaces (such as dropped soffits or cove ceilings), at the top and bottom of concealed spaces between stair stringers, and around pipes, ducts, and cables passing between floors.",
-      "body_html": "<p>Ask experienced framers which inspection item delays drywall hang day more than any other, and <strong>forgotten fireblocking</strong> sits near the top of the list. Once drywall covers the walls, missing blocks turn concealed cavities into roaring fire chimneys.</p><h2>1. Five Mandatory Fireblocking Checkpoints (IRC R302.11)</h2><ol><li><strong>Furred Walls &amp; Tall Chases:</strong> Block concealed vertical stud/furring spaces at floor/ceiling lines and <strong>every 10 feet horizontally</strong>.</li><li><strong>Dropped Kitchen Soffits &amp; Tub Surrounds:</strong> Never leave the gap above cabinets or behind acrylic tub surrounds open into adjacent joist bays—cap the vertical-to-horizontal intersection tightly!</li><li><strong>Under Stair Stringers (IRC R302.7 / R302.11):</strong> Block concealed spaces between stair stringers at both top and bottom ends (and protect accessible under-stair closets with <code>1/2&quot;</code> drywall).</li><li><strong>Double Walls &amp; Plumbing Chases:</strong> Cap the top of any non-standard chase wall before insulation goes in.</li><li><strong>Floor/Ceiling Penetrations:</strong> Seal annular gaps around PVC drains, PEX pipes, and Romex wires passing through top/bottom plates using approved <strong>fireblock foam/caulk</strong> or tightly packed <strong>unfaced mineral wool</strong> (not regular pink fiberglass unless tested!).</li></ol><h2>2. Approved Fireblocking Materials (IRC R302.11.1)</h2><p>Use nominal <code>2x</code> lumber (<code>1-1/2&quot;</code> thick), two layers of <code>1x</code> lumber with staggered joints, <code>23/32&quot;</code> wood structural panels (OSB/plywood), <code>1/2&quot;</code> gypsum drywall, or tightly secured mineral/glass wool batts filling the full cavity depth.</p><p>Estimate lumber takeoffs, stair framing, and drywall sheet counts accurately on site in <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "carpentry_blog",
       "slug": "exterior-wall-sheathing-vapor-permeability-housewrap-wrbs-irc-r703",
       "title": "Housewrap, WRBs &amp; Shingle-Lap Window Flashing (IRC R703): Why Reverse Tape Rots OSB",
       "hero_img": "assets/te38_waterproofing_foundation_bathroom.webp",
@@ -1642,18 +1657,6 @@
       "faq_q": "In what order should you install housewrap and flashing tape around a flanged window to prevent hidden OSB rot?",
       "faq_a": "Always follow strict gravity 'shingle fashion' layering: 1) Cut and fold the WRB flap at the top, 2) Install a sloped sill pan flashing over the bottom rough opening sill, 3) Install the window and apply side jamb flashing overlapping the sill flashing, 4) Apply top head flashing overlapping the side flashing, and 5) Fold the upper housewrap flap DOWN over the top flashing tape—never tape the bottom nailing fin to the WRB!",
       "body_html": "<p>Vinyl, fiber-cement, and wood siding are never 100% waterproof—wind-driven rain routinely sneaks behind siding joints. Your building's true rain defense is the <strong>Water-Resistive Barrier (WRB / Housewrap)</strong> directly over the OSB or plywood sheathing.</p><h2>1. Gravity Always Wins: Shingle-Style Lapping (IRC R703.2)</h2><p>Every horizontal seam in housewrap must lap upper courses <strong>at least 2 inches over lower courses</strong> (<code>6 inches</code> at vertical seams). Leaving an upper sheet tucked <em>behind</em> a lower sheet creates an upside-down pocket that funnels water straight onto bare OSB framing.</p><h2>2. Window Flashing Sequence (IRC R703.4)</h2><ol><li><strong>Sill Pan First:</strong> Create a continuous waterproof sill pan along the bottom sill plate (sloped slightly outward or with back-dam protection) before setting the window.</li><li><strong>Leave Bottom Fin Untaped:</strong> Caulk only the top and sides of the window nailing fin (leave the bottom fin uncaulked/untaped as a drainage weep path!).</li><li><strong>Sides Over Sill, Head Over Sides:</strong> Tape side jamb flanges overlapping the sill pan, then tape the head flange overlapping the side tapes.</li><li><strong>Drop Top Flap Last:</strong> Fold the pre-cut upper housewrap flap DOWN over the head flashing tape and seal the diagonal slits—never reverse-lap!</li></ol><h2>3. Vapor Permeability Matters</h2><p>Choose a WRB rated vapor-permeable (typically <strong>&gt; 5 to 50+ perms</strong>) so accidental interior humidity can dry outward, avoiding the double-vapor-barrier rot trap.</p><p>Calculate exterior OSB sheathing sheets, waste factors, and rough opening dimensions inside <strong>Framing &amp; Roof Calc: Tape 1/16</strong>.</p>"
-    },
-    {
-      "blog": "rv_camper_blog",
-      "slug": "rv-and-home-surge-protectors-ems-joules-open-ground-reverse-polarity",
-      "title": "RV Electrical Management Systems (EMS) vs. Basic Surge Strips: Stopping 104V Brownouts &amp; Miswired Pedestals",
-      "hero_img": "assets/ho13_sobretension_protectores_heladera.webp",
-      "hero_caption": "A cheap $40 campground 'surge protector' only clips lightning spikes while letting deadly 104V brownouts or 240V open-neutral pedestal faults cook your air conditioner and inverter.",
-      "summary": "Learn why full RV Electrical Management Systems (EMS) beat basic MOV surge strips: continuous low/high voltage cutoff (<104V / >132V), open ground detection, reverse polarity, and 136-second compressor delay.",
-      "keywords": "RV EMS electrical management system vs surge protector, campground open neutral 240V protection, RV low voltage 104V brownout AC burnout, MOV joules clamping",
-      "faq_q": "What can a full RV Electrical Management System (EMS) protect against that a cheap MOV surge protector cannot?",
-      "faq_a": "Basic surge protectors only absorb brief millisecond high-voltage spikes using sacrificial MOV chips; they offer ZERO protection against sustained low voltage (brownouts below 104V that overheat A/C motors), sustained high voltage (open-neutral 240V faults), miswired 50A pedestals, or open-ground hot-skin hazards—all of which an EMS disconnects automatically via internal power contactors.",
-      "body_html": "<p>Every summer across crowded campgrounds, air conditioners running simultaneously pull park pedestal voltage down from <code>120V</code> to <code>102V</code>—quietly cooking rooftop compressor windings while campers sleep inside thinking their yellow 'surge plug' kept them safe.</p><h2>1. Basic MOV Surge Strip vs. True EMS Contactor</h2><table style=\"width:100%; border-collapse:collapse; margin:16px 0;\"><thead><tr style=\"background:rgba(16,185,129,0.15); text-align:left;\"><th style=\"padding:8px; border:1px solid #334155;\">Fault Condition</th><th style=\"padding:8px; border:1px solid #334155;\">Basic MOV Surge Plug</th><th style=\"padding:8px; border:1px solid #334155;\">Full EMS (30A / 50A)</th></tr></thead><tbody><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Lightning / Switching Spike</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Yes (until MOV wears out)</td><td style=\"padding:8px; border:1px solid #334155;\">Yes (<code>2,000–4,000+ Joules</code>)</td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Brownout (&lt; <code>104V</code>)</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><strong>No — Passes deadly low volts!</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><strong>Disconnects automatically</strong></td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Open Neutral / <code>&gt; 132V</code></strong></td><td style=\"padding:8px; border:1px solid #334155;\"><strong>No — Fries electronics!</strong></td><td style=\"padding:8px; border:1px solid #334155;\"><strong>Opens relay in milliseconds</strong></td></tr><tr><td style=\"padding:8px; border:1px solid #334155;\"><strong>Open Ground / Reverse Polarity</strong></td><td style=\"padding:8px; border:1px solid #334155;\">Indicator LEDs only</td><td style=\"padding:8px; border:1px solid #334155;\"><strong>Blocks power before energizing chassis</strong></td></tr></tbody></table><h2>2. The 136-Second Compressor Delay</h2><p>A quality EMS (or home DIN-rail voltage protector) waits roughly <strong>2 to 3 minutes (136–180 seconds)</strong> after a brief campground flicker before restoring power—giving pressurized A/C and refrigerator refrigerant time to equalize so hermetic compressors never restart against locked head pressure.</p><p>Review shore-power panel safety, hot-skin testing, and compressor protection inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
     },
     {
       "blog": "carpentry_blog",
@@ -1678,18 +1681,6 @@
       "faq_q": "Why do RV holding tank heating pads alone often fail to prevent freeze damage in sub-zero camping?",
       "faq_a": "Stick-on 12V tank pads only warm the flat bottom surface of the plastic tank; they do NOT heat the exposed side walls, the PEX supply manifolds, or the exterior ABS gate valves where water sits closest to freezing wind. Without an enclosed heated underbelly or wind-blocking trailer skirting, exposed dump valves and elbow traps can freeze and crack even while the tank pad draws heavy amps.",
       "body_html": "<p>True four-season RV travel requires more than cranking up the propane furnace—sub-zero winds roaring underneath a high-clearance chassis strip heat away faster than any interior heater can replace through uninsulated floors.</p><h2>1. 12V Tank Heating Pads: Know the Amp Budget</h2><p>A standard <code>12&quot; &times; 18&quot;</code> thermostatic 12V adhesive tank pad draws roughly <strong><code>5A to 6.5A</code> (<code>60W–78W</code>)</strong> when active (turning on around <code>4°C / 40°F</code> and off near <code>18°C / 65°F</code>). Running three pads continuously (Fresh, Grey, Black) on a freezing <code>-15°C</code> windy night can burn <strong><code>150–250+ Ah</code></strong> of battery capacity—nearly impossible off-grid without shore power or massive lithium banks!</p><h2>2. The Three-Layer Freeze Defense</h2><ul><li><strong>Block the Wind First (Skirting):</strong> Even improvised foam board or insulated vinyl skirting seals the air pocket underneath the rig, cutting convective windchill heat loss dramatically and keeping underbelly temperatures <code>10°C–15°C</code> warmer than ambient air.</li><li><strong>Forced-Air Furnace Ducting:</strong> Four-season trailers route a dedicated 2-inch warm-air furnace branch directly into the sealed Coroplast underbelly—meaning every time your cabin furnace runs, warm air bathes the PEX lines and gate valves simultaneously.</li><li><strong>Wrap Exposed Valves &amp; Elbow Traps:</strong> Leave zero bare PVC or ABS elbows hanging below the underbelly uninsulated; wrap gate-valve shafts with foam pipe sleeves and heated 12V elbow tape when parked on shore power.</li></ul><p>Size off-grid LiFePO4 battery banks and winter heating wattage safely inside <strong>RV &amp; Home Leveler: Solar, HVAC</strong>.</p>"
-    },
-    {
-      "blog": "electric_blog",
-      "slug": "nec-110-14d-terminal-torque-specs-loose-lug-thermal-runaway",
-      "title": "Terminal Torque Specs (NEC 110.14(D)): Why 'Good &amp; Tight' Causes Breaker Thermal Runaway",
-      "hero_img": "assets/el08_empalmes_punteras_tif_borneras.webp",
-      "hero_caption": "Under-torqued panel lugs create localized contact resistance (I²R), turning brass screws into glowing heat elements that oxidize copper and trip breakers prematurely.",
-      "summary": "Understand NEC 110.14(D) mandatory calibrated torque tools. Learn how loose lugs trigger thermal runaway, why aluminum relaxes under thermal cycling, and over-torquing pitfalls.",
-      "keywords": "NEC 110.14(D) terminal torque requirements, calibrated torque screwdriver electrician, loose breaker lug thermal runaway, aluminum vs copper lug creep",
-      "faq_q": "What does NEC Section 110.14(D) require when tightening electrical panel and breaker terminals?",
-      "faq_a": "NEC 110.14(D) mandates that wherever a tightening torque value is specified as a numeric value on equipment labels or manufacturer instructions, installers must use an approved calibrated torque tool (torque screwdriver or wrench) to achieve that exact value—guessing 'by feel' is a direct code violation.",
-      "body_html": "<p>Pull the dead-front cover off any commercial service panel with a thermal imaging camera and one failure mode jumps off the screen immediately: glowing orange <code>95&deg;C</code> breaker lugs fed by perfectly sized copper wire. The culprit is rarely wire gauge—it is improper <strong>terminal torque</strong>.</p><h2>1. Why 'Calibrated Elbow' Guessing Fails (<code>NEC 110.14(D)</code>)</h2><p>Field studies across licensed electricians reveal hand-tightening errors routinely miss manufacturer specs by <strong>40% to 70%</strong>—both ways:</p><ul><li><strong>Under-Torqued (Loose) Lugs:</strong> Microscopic gaps shrink real metal-to-metal contact area, spiking contact resistance. By Joule's Law (<code>P = I&sup2;R</code>), current heats the lug, copper oxidizes, oxidation increases resistance further, and the lug enters runaway melting.</li><li><strong>Over-Torqued Lugs:</strong> Cranking down with a long-handle driver stretches screw threads, snaps brass set-screws, or shears fine stranded copper wires right at the lug throat.</li></ul><h2>2. The 3-Step Pro Torque Habit</h2><ol><li><strong>Read the Side Label:</strong> Typical <code>15A–20A</code> branch breakers call for <code>20–25 lb-in</code>, while <code>100A–200A</code> main lugs often demand <code>200–275 lb-in</code>—always verify the exact molded label.</li><li><strong>Wiggle &amp; Re-Torque Aluminum Feeders:</strong> Stranded aluminum compresses during initial seating; tighten to spec, gently flex the wire (never over-bend), and confirm final click torque.</li><li><strong>Use Insulated <code>1000V</code> Torque Drivers:</strong> Calibrated click-type tools protect both panels and fingertips.</li></ol><p>Verify exact wire ampacity (<code>Iz</code>), breaker selection (<code>Ib &le; In &le; Iz</code>), and copper/aluminum resistance inside <strong>Wire Size &amp; Voltage Drop Calc</strong>.</p>"
     },
     {
       "blog": "country_radio_blog",
@@ -2092,9 +2083,9 @@
   "tech_critical_threshold": 3,
   "radio_interval_days": 2,
   "last_published_per_blog": {
-    "electric_blog": "2027-01-01",
-    "carpentry_blog": "2027-01-01",
-    "rv_camper_blog": "2027-01-01",
+    "electric_blog": "2027-01-02",
+    "carpentry_blog": "2027-01-02",
+    "rv_camper_blog": "2027-01-02",
     "country_radio_blog": "2027-01-01",
     "christmas_radio_blog": "2026-12-28",
     "radios_mexico_blog": "2026-12-30"
