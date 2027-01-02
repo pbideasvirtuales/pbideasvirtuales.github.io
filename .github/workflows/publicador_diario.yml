@@ -156,7 +156,7 @@ jobs:
           rm -rf _site
           mkdir -p _site
           cp -r index.html sitemap.xml robots.txt app-ads.txt favicon* apple-touch-icon.png google*.html privacidad*.html *_blog _site/
-          for f in BingSiteAuth.xml; do [ -f "$f" ] && cp "$f" _site/ || true; done
+          for f in BingSiteAuth.xml privacy*.html; do [ -f "$f" ] && cp "$f" _site/ || true; done
 
       - name: Setup Pages
         if: steps.check_deploy.outputs.should_deploy == 'true'
